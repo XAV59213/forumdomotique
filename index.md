@@ -103,7 +103,7 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
   <div class="hero-caption">
     <div class="tag">Intégration</div>
     <h2><a href="sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html">Maison 3D</a></h2>
-    <p class="excerpt">Une photo de votre maison qui vit au rythme de la météo (projet en cours).</p>
+    <p class="excerpt">Une photo de votre maison qui vit au rythme de la météo (version v2.16.3, dépôt HACS personnalisé).</p>
     <a class="hero-btn" href="sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html">Lire l’article</a>
   </div>
 </article>
