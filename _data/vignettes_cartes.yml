@@ -669,3 +669,13 @@
   card_h: 450
   wide_w: 1200
   wide_h: 630
+
+"contenus/actualites/slzb-os-v3-4-6-mise-a-jour-stable-coordinateurs-smlight/images/couverture-slzb-os-v3-4-6.jpg":
+  card_webp: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-v3-4-6-couverture-card.webp
+  card_jpg: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-v3-4-6-couverture-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-v3-4-6-couverture-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/contenus-actualites-slzb-os-v3-4-6-couverture-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
