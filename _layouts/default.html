@@ -198,7 +198,8 @@
     {% assign skip_goatcounter = false %}
     {% if page.url contains "/brouillons/" %}{% assign skip_goatcounter = true %}{% endif %}
     {% if page.url contains "/404" %}{% assign skip_goatcounter = true %}{% endif %}
-    {% if robots_content contains "noindex" %}{% assign skip_goatcounter = true %}{% endif %}
+    {% comment %}Les archives /sujets/ en noindex (réponses courtes) gardent leur compteur de vues.{% endcomment %}
+    {% if robots_content contains "noindex" %}{% unless page.url contains "/sujets/" %}{% assign skip_goatcounter = true %}{% endunless %}{% endif %}
     {% if page.github_repo or page.permalink == '/mes-integrations/' %}
     <script src="{{ '/assets/js/github-stars.js' | relative_url }}" defer></script>
     {% endif %}
