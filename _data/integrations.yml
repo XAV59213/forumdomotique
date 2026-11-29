@@ -21,6 +21,8 @@
   image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/IMG_6431.jpeg
   page: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html
   related:
+  - title: "Guide : installer le module fil pilote NodOn SIN-4-FP-21 avec Zigbee2MQTT"
+    url: /contenus/guides/nodon-sin-4-fp-21-fil-pilote-zigbee2mqtt/article.html
   - title: Logo et icône officiels
     url: /sujets/597-logo-icone-officielle-pour-chauffage-electrique-fil-pilote-fr-dimensions-noms-de/messages.html
 - name: Free Mobile SMS XA
