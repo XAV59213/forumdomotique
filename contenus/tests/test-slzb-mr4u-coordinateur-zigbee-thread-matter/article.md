@@ -221,7 +221,7 @@ Mon setup au moment du test :
 | [**Mosquitto Broker**](https://github.com/home-assistant/addons/tree/master/mosquitto) | Add-on officiel actif (nécessaire pour Zigbee2MQTT). |
 | [**Add-on Zigbee2MQTT Edge**](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt/tree/master/zigbee2mqtt-edge) | Module complémentaire (deuxième instance pour le 2e coordinateur). |
 | **Alimentation PoE** | Injecteur PoE ou switch/routeur avec PoE (802.3at recommandé). |
-| **IP fixe pour SLZB-MR4U** | **192.168.0.17**(réservée dans le routeur pour éviter les changements au redémarrage). |
+| **IP fixe pour SLZB-MR4U** | **192.168.x.x** (réservez une IP dans votre routeur pour éviter les changements au redémarrage). |
 | **Firmware SLZB-OS** | **v3.0.8** (mise à jour OTA via web UI du device). |
 | **Sonoff Dongle-P** | [mode coordinateur (premier réseau)](https://www.zigbee2mqtt.io/devices/ZBDongle-E.html#sonoff-zbdongle-e) |
 
@@ -233,7 +233,7 @@ Je l’alimente via PoE, je vérifie le firmware dans l’interface web et je fi
 
 ![Capture d’écran du 2025-10-31 16-08-22.png](images/Capturedcrandu2025-10-3116-08-22.png "Capture d’écran du 2025-10-31 16-08-22.png")
 
-Je me connecte sur mon SLZB-06M via l’adresse <http://192.168.0.17> (dans mon cas, j’ai fixé l’IP à cette adresse) pour récupérer les informations nécessaires au paramétrage.
+Je me connecte sur mon SLZB-06M via son adresse `http://192.168.x.x` (réservez une IP dans votre routeur ; dans mon cas, j’ai fixé l’IP de cette façon) pour récupérer les informations nécessaires au paramétrage.
 
 <picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3117-32-38-640.webp 640w, images/affichage/Capturedcrandu2025-10-3117-32-38-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3117-32-38-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3117-32-38-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3117-32-38-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 17-32-38.png" width="1200" height="685" loading="lazy" title="Capture d’écran du 2025-10-31 17-32-38.png" decoding="async" class="img-opt"></picture>
 
@@ -273,7 +273,7 @@ mqtt:
   user: mqtt-user                 # RESTE IDENTIQUE A VOTRE PREMIERE INSTANCE
   password: mqtt-pass             # RESTE IDENTIQUE A VOTRE PREMIERE INSTANCE
 serial:
-  port: tcp://192.168.0.17:6638   # info A RECUPERER 
+  port: tcp://192.168.x.x:6638   # info A RECUPERER 
   adapter: ember                  # info A RECUPERER 
 ```
 
