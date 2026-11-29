@@ -6,6 +6,7 @@ date: 2025-06-07
 github_repo: grok_automation_suggester
 seo:
   title: "Grok Automation Suggester – automatisations IA | XAV59213"
+pdf: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/integration-grok_automation_suggester.pdf
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/192-%F0%9F%A7%A0-grok-automation-suggester-des-id%C3%A9es-dautomatisations-ia-directement-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/grok_automation_suggester">Dépôt HACS : Grok Automation Suggester</a></p>
