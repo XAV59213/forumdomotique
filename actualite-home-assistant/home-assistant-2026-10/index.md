@@ -1,7 +1,7 @@
 ---
 layout: ha-release
 title: "Home Assistant 2026.10 : une carte toute neuve, la condition « Déclenché par » enfin simple et l’IA connectée en un clic"
-short_title: "2026.10 : vous êtes ici 📍"
+short_title: "2026.10 : nouvelle carte et IA en un clic"
 description: "Home Assistant 2026.10 (7 octobre 2026) en français : Cloud bientôt renommé Link, carte OpenStreetMap et profil utilisateur réorganisé."
 
 excerpt_fr: "Les cartes passent aux tuiles vectorielles d’OpenStreetMap, la condition « Triggered by » se coche sans identifiants, l’IA se branche en un clic via MCP… et Home Assistant Cloud annonce son nouveau nom : Link."
