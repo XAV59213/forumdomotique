@@ -221,7 +221,7 @@ j'ai eu des erreur avec la version esp8266.bin
 
 Installer l'application WLED:
 
-Application WLED iOS ▶ [https://apps.apple.com/us/app/wled/id...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa3JPREs3YlphMl9zR28wVHk2RjFTeVpqcnFid3xBQ3Jtc0tsN19la3FhV3FINnR4VWdMWFp1aXNCN1oxZ0c1X0VobU1JWHBKVEpyaWU5NTBlaEZsTmloM3BobDc2NGhmNXNrZ1ViSml6ZGx3ZWJEZFlwZGVIQVZfdVpKUVNGREJVQ3RNUG41djlEWkppTk9rN1RFTQ&q=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fwled%2Fid1475695033&v=Z2sAVM3pwFM)
+Application WLED iOS ▶ [https://apps.apple.com/us/app/wled/id...](https://apps.apple.com/us/app/wled-official-app/id6446207239)
 
 Application WLED Google ▶ [https://play.google.com/store/apps/de...](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmMzWG5JU3NoM0c2QmxqSVNSemFZRWZsY3NBUXxBQ3Jtc0tsenZKbWhnWnNNMkp3NEktaThZSVZzTFZLejhraFcwY0VWekpDcklhNGF5b2hsZEtXZ2dHTVQ0NDNoWFBydzY4ZXhrNnloZjVoSzRUOFVGNXFhTl91YkdHYjRSSkpycHZTVGlUQkVGM192ZFhJYjZvNA&q=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.aircoookie.WLED%26hl%3Dfr_CH%26gl%3DUS%26pli%3D1&v=Z2sAVM3pwFM)
 

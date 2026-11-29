@@ -175,7 +175,7 @@ j'ai eu des erreur avec la version esp8266.bin
 
 Installer l'application WLED:
 
-Application WLED iOS ▶ [https://apps.apple.com/us/app/wled/id...](https://apps.apple.com/us/app/wled/id1475695033)
+Application WLED iOS ▶ [https://apps.apple.com/us/app/wled/id...](https://apps.apple.com/us/app/wled-official-app/id6446207239)
 
 Application WLED Google ▶ [https://play.google.com/store/apps/de...](https://play.google.com/store/apps/details?id=com.aircoookie.WLED&hl=fr_CH&gl=US&pli=1)
 

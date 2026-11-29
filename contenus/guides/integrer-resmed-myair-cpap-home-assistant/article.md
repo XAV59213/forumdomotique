@@ -75,7 +75,7 @@ L’**apnée du sommeil** touche **1 personne sur 5 après 50 ans**. Ton apparei
 
 *La page myAir : on crée un compte, ou on se connecte si on en a déjà un.*
 
-> **Astuce** : télécharge l’**app mobile myAir** pour forcer la première synchro : [iOS](https://apps.apple.com/app/myair-by-resmed/id1061494144) | [Android](https://play.google.com/store/apps/details?id=com.resmed.myair)
+> **Astuce** : télécharge l’**app mobile myAir** pour forcer la première synchro : [iOS](https://apps.apple.com/fr/app/myair-by-resmed-emea/id1485334159) | [Android](https://play.google.com/store/apps/details?id=com.resmed.myair)
 
 ### Vérification
 
