@@ -138,7 +138,7 @@ J’ouvre ici un essai en deux volets de cette serrure connectée, accompagnée 
 <li>Le calibrage s’est fait à une vitesse incroyable, sans problème, en environ une minute.</li>
 <li>Sans compte : j’ai juste installé l’application, tout se fait de là.</li>
 <li>Keypad : déjà une semaine d’utilisation, confiance absolue dans le matériel.</li>
-<li>Door Sensor : mon fils de 15 ans l’a posé, et il a réussi ; si la porte est mal fermée, j’ai une alerte au bout de 2 minutes.</li>
+<li>Door Sensor : un membre de la famille l’a posé, et il a réussi ; si la porte est mal fermée, j’ai une alerte au bout de 2 minutes.</li>
 <li>Auto Unlock : je n’y prête même plus attention, c’est mon téléphone qui s’en charge.</li>
 <li>Mode Nuit, vitesse Gentle : assez silencieux, j’ai dû refaire le test pour l’entendre.</li>
 <li>Fob : à plus de 10 mètres, ça fonctionne.</li>
@@ -622,7 +622,7 @@ Pour la pose, l’application indique de coller le Nuki Door Sensor sur l’enca
 <figcaption>Les consignes de pose dans l’application : capteur sur le cadre, aimant sur l’ouvrant, repère face à l’aimant, 0,5 à 3 cm d’écart.</figcaption>
 </figure>
 
-Mon ressenti, comme pour la pose du keypad et de la poignée : d’une rapidité extraordinaire, en gros très simple, adapté à n’importe quel type d’utilisateur, du débutant au professionnel. Pour info, j’ai laissé mon fils de 15 ans le faire et il a réussi.
+Mon ressenti, comme pour la pose du keypad et de la poignée : d’une rapidité extraordinaire, en gros très simple, adapté à n’importe quel type d’utilisateur, du débutant au professionnel. Pour info, j’ai laissé un membre de la famille le faire et il a réussi.
 
 Le Door Sensor fonctionne très bien : il remonte l’ouverture et la fermeture, et si c’est mal fermé, j’ai une alerte au bout de 2 minutes.
 
