@@ -2444,3 +2444,8 @@ $hd-brown: #3d1c04;
 .ha-dev .carousel-dot[aria-current="true"], .hd-hero .carousel-dot[aria-current="true"] { background: $hd-orange; }
 .ha-dev .carousel-dot, .hd-hero .carousel-dot { background: #ecd6c2; }
 .hd-card h3 { color: $hd-brown; }
+
+/* ——— Images d’affichage optimisées (propositions SEO du 29/11) ——— */
+img.img-opt { height: auto; }
+.ha-figure img.img-opt { width: auto; }
+.photo-slide video.ha-gallery-video { display: block; max-height: 360px; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; }

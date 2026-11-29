@@ -28,6 +28,8 @@ gallery:
   - src: images/cloud_page_bottom.webp
     caption: "Le bas de la page Cloud, avec la configuration guidée."
   - src: images/entity-id-rename.gif
+    video: images/entity-id-rename.mp4
+    poster: images/entity-id-rename-poster.jpg
     caption: "Renommer un identifiant d’entité et choisir l’ordre de ses éléments (animation)."
   - src: images/favorite-cards.webp
     caption: "Marquer ses cartes préférées dans l’onglet « By Card » du sélecteur."

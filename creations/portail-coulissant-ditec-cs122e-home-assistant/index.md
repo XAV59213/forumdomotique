@@ -36,37 +36,37 @@ En 2026, j’ai pu aller au bout : le moteur que Sam m’a donné n’avait plus
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
   <a href="images/2012-23aout-longrine-rail.jpg" data-full="images/2012-23aout-longrine-rail.jpg" data-alt="23 août 2012 : longrine en béton et rail, le long de la chaussée" aria-label="Agrandir la photo 1 : 23 août 2012 : coulage de la longrine et du rail en béton">
-    <img src="images/2012-23aout-longrine-rail.jpg" alt="23 août 2012 : longrine en béton et rail, le long de la chaussée" loading="eager">
+    <picture>  <source type="image/webp" srcset="images/affichage/2012-23aout-longrine-rail-640.webp 640w, images/affichage/2012-23aout-longrine-rail-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/2012-23aout-longrine-rail-1200.jpg" srcset="images/affichage/2012-23aout-longrine-rail-640.jpg 640w, images/affichage/2012-23aout-longrine-rail-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="23 août 2012 : longrine en béton et rail, le long de la chaussée" width="1200" height="1081" loading="eager" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>23 août 2012 : coulage de la longrine et du rail en béton</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/2012-29aout-rail-sur-longrine.jpg" data-full="images/2012-29aout-rail-sur-longrine.jpg" data-alt="29 août 2012 : le rail posé sur la longrine en béton, gravillons et chaîne de protection" aria-label="Agrandir la photo 2 : 29 août 2012 : le rail posé sur la longrine">
-    <img src="images/2012-29aout-rail-sur-longrine.jpg" alt="29 août 2012 : le rail posé sur la longrine en béton, gravillons et chaîne de protection" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/2012-29aout-rail-sur-longrine-640.webp 640w, images/affichage/2012-29aout-rail-sur-longrine-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/2012-29aout-rail-sur-longrine-1200.jpg" srcset="images/affichage/2012-29aout-rail-sur-longrine-640.jpg 640w, images/affichage/2012-29aout-rail-sur-longrine-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="29 août 2012 : le rail posé sur la longrine en béton, gravillons et chaîne de protection" width="1200" height="901" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>29 août 2012 : le rail posé sur la longrine</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/2012-30aout-soudure-cadre-garage.jpg" data-full="images/2012-30aout-soudure-cadre-garage.jpg" data-alt="30 août 2012 : cadre du portail en cours de soudure dans le garage, poste à souder au premier plan" aria-label="Agrandir la photo 3 : 30 août 2012 : soudure du cadre du portail dans le garage">
-    <img src="images/2012-30aout-soudure-cadre-garage.jpg" alt="30 août 2012 : cadre du portail en cours de soudure dans le garage, poste à souder au premier plan" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/2012-30aout-soudure-cadre-garage-640.webp 640w, images/affichage/2012-30aout-soudure-cadre-garage-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/2012-30aout-soudure-cadre-garage-1200.jpg" srcset="images/affichage/2012-30aout-soudure-cadre-garage-640.jpg 640w, images/affichage/2012-30aout-soudure-cadre-garage-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="30 août 2012 : cadre du portail en cours de soudure dans le garage, poste à souder au premier plan" width="1200" height="901" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>30 août 2012 : soudure du cadre du portail dans le garage</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/2012-6sept-portail-pose-toles.jpg" data-full="images/2012-6sept-portail-pose-toles.jpg" data-alt="6 septembre 2012 : le portail posé sur son rail, avec les premières tôles" aria-label="Agrandir la photo 4 : 6 septembre 2012 : le portail posé, avec les premières tôles">
-    <img src="images/2012-6sept-portail-pose-toles.jpg" alt="6 septembre 2012 : le portail posé sur son rail, avec les premières tôles" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/2012-6sept-portail-pose-toles-640.webp 640w, images/affichage/2012-6sept-portail-pose-toles-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/2012-6sept-portail-pose-toles-1200.jpg" srcset="images/affichage/2012-6sept-portail-pose-toles-640.jpg 640w, images/affichage/2012-6sept-portail-pose-toles-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="6 septembre 2012 : le portail posé sur son rail, avec les premières tôles" width="1200" height="901" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>6 septembre 2012 : le portail posé, avec les premières tôles</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/2012-7sept-vue-chantier.jpg" data-full="images/2012-7sept-vue-chantier.jpg" data-alt="7 septembre 2012 : vue d’ensemble du chantier, portail déjà en place" aria-label="Agrandir la photo 5 : 7 septembre 2012 : vue d’ensemble du chantier">
-    <img src="images/2012-7sept-vue-chantier.jpg" alt="7 septembre 2012 : vue d’ensemble du chantier, portail déjà en place" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/2012-7sept-vue-chantier-640.webp 640w, images/affichage/2012-7sept-vue-chantier-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/2012-7sept-vue-chantier-1200.jpg" srcset="images/affichage/2012-7sept-vue-chantier-640.jpg 640w, images/affichage/2012-7sept-vue-chantier-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="7 septembre 2012 : vue d’ensemble du chantier, portail déjà en place" width="1200" height="901" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>7 septembre 2012 : vue d’ensemble du chantier</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/2012-7sept-portail-fini-toles.jpg" data-full="images/2012-7sept-portail-fini-toles.jpg" data-alt="7 septembre 2012 : le portail terminé, avec ses tôles, vu depuis la chaussée" aria-label="Agrandir la photo 6 : 7 septembre 2012 : le portail terminé, avec ses tôles">
-    <img src="images/2012-7sept-portail-fini-toles.jpg" alt="7 septembre 2012 : le portail terminé, avec ses tôles, vu depuis la chaussée" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/2012-7sept-portail-fini-toles-640.webp 640w, images/affichage/2012-7sept-portail-fini-toles-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/2012-7sept-portail-fini-toles-1200.jpg" srcset="images/affichage/2012-7sept-portail-fini-toles-640.jpg 640w, images/affichage/2012-7sept-portail-fini-toles-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="7 septembre 2012 : le portail terminé, avec ses tôles, vu depuis la chaussée" width="1200" height="901" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>7 septembre 2012 : le portail terminé, avec ses tôles</figcaption>
 </figure>
@@ -88,13 +88,13 @@ Le moteur était là, avec son capot d’origine et son pignon. Sans la carte, l
 
 <figure class="ha-figure">
   <a href="images/moteur-depose-capot.jpg" data-full="images/moteur-depose-capot.jpg" data-alt="Moteur Ditec déposé, avec son capot vert d’origine et le pignon, vu depuis le dessous" aria-label="Agrandir : Le moteur déposé, avec son capot d’origine et le pignon.">
-    <img src="images/moteur-depose-capot.jpg" alt="Moteur Ditec déposé, avec son capot vert d’origine et le pignon, vu depuis le dessous" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/moteur-depose-capot-640.webp 640w, images/affichage/moteur-depose-capot-788.webp 788w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/moteur-depose-capot-788.jpg" srcset="images/affichage/moteur-depose-capot-640.jpg 640w, images/affichage/moteur-depose-capot-788.jpg 788w" sizes="(max-width: 42em) 92vw, 800px" alt="Moteur Ditec déposé, avec son capot vert d’origine et le pignon, vu depuis le dessous" width="788" height="609" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Le moteur déposé, avec son capot d’origine et le pignon.</figcaption>
 </figure>
 <figure class="ha-figure">
   <a href="images/moteur-sans-carte-boitier.jpg" data-full="images/moteur-sans-carte-boitier.jpg" data-alt="Moteur sans carte de commande : les fils attendent dans le boîtier blanc de raccordement" aria-label="Agrandir : Sans la carte d’origine : les fils attendent dans le boîtier blanc.">
-    <img src="images/moteur-sans-carte-boitier.jpg" alt="Moteur sans carte de commande : les fils attendent dans le boîtier blanc de raccordement" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/moteur-sans-carte-boitier-640.webp 640w, images/affichage/moteur-sans-carte-boitier-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/moteur-sans-carte-boitier-1200.jpg" srcset="images/affichage/moteur-sans-carte-boitier-640.jpg 640w, images/affichage/moteur-sans-carte-boitier-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Moteur sans carte de commande : les fils attendent dans le boîtier blanc de raccordement" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Sans la carte d’origine : les fils attendent dans le boîtier blanc.</figcaption>
 </figure>
@@ -116,31 +116,31 @@ J’ai considéré le noir et le blanc comme les deux phases du moteur.
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
   <a href="images/plaque-moteur-ditec-cs122e.jpg" data-full="images/plaque-moteur-ditec-cs122e.jpg" data-alt="Plaque signalétique du moteur Ditec CS122E : 230 V, 50 Hz, 3 A, 0,2 m/s, 1200 N" aria-label="Agrandir la photo 1 : La plaque du moteur Ditec CS122E">
-    <img src="images/plaque-moteur-ditec-cs122e.jpg" alt="Plaque signalétique du moteur Ditec CS122E : 230 V, 50 Hz, 3 A, 0,2 m/s, 1200 N" loading="eager">
+    <picture>  <source type="image/webp" srcset="images/affichage/plaque-moteur-ditec-cs122e-640.webp 640w, images/affichage/plaque-moteur-ditec-cs122e-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/plaque-moteur-ditec-cs122e-1200.jpg" srcset="images/affichage/plaque-moteur-ditec-cs122e-640.jpg 640w, images/affichage/plaque-moteur-ditec-cs122e-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Plaque signalétique du moteur Ditec CS122E : 230 V, 50 Hz, 3 A, 0,2 m/s, 1200 N" width="1200" height="1600" loading="eager" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>La plaque du moteur Ditec CS122E</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/moteur-ditec-vue-generale.jpg" data-full="images/moteur-ditec-vue-generale.jpg" data-alt="Vue d’ensemble du moteur-réducteur Ditec, capot ouvert, boîtier de raccordement et fils" aria-label="Agrandir la photo 2 : Vue d’ensemble du moteur, capot ouvert">
-    <img src="images/moteur-ditec-vue-generale.jpg" alt="Vue d’ensemble du moteur-réducteur Ditec, capot ouvert, boîtier de raccordement et fils" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/moteur-ditec-vue-generale-640.webp 640w, images/affichage/moteur-ditec-vue-generale-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/moteur-ditec-vue-generale-1200.jpg" srcset="images/affichage/moteur-ditec-vue-generale-640.jpg 640w, images/affichage/moteur-ditec-vue-generale-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Vue d’ensemble du moteur-réducteur Ditec, capot ouvert, boîtier de raccordement et fils" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Vue d’ensemble du moteur, capot ouvert</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/cables-moteur-couleurs.jpg" data-full="images/cables-moteur-couleurs.jpg" data-alt="Câbles du moteur : gaine rouge avec deux fils bleus, gaine orange avec noir, vert, blanc et terre jaune-vert" aria-label="Agrandir la photo 3 : Les couleurs des câbles du moteur">
-    <img src="images/cables-moteur-couleurs.jpg" alt="Câbles du moteur : gaine rouge avec deux fils bleus, gaine orange avec noir, vert, blanc et terre jaune-vert" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/cables-moteur-couleurs-640.webp 640w, images/affichage/cables-moteur-couleurs-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/cables-moteur-couleurs-1200.jpg" srcset="images/affichage/cables-moteur-couleurs-640.jpg 640w, images/affichage/cables-moteur-couleurs-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Câbles du moteur : gaine rouge avec deux fils bleus, gaine orange avec noir, vert, blanc et terre jaune-vert" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Les couleurs des câbles du moteur</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/fins-de-course-mecaniques.jpg" data-full="images/fins-de-course-mecaniques.jpg" data-alt="Fins de course mécaniques du moteur, fils blanc et noir, capot noir rond" aria-label="Agrandir la photo 4 : Les fins de course mécaniques">
-    <img src="images/fins-de-course-mecaniques.jpg" alt="Fins de course mécaniques du moteur, fils blanc et noir, capot noir rond" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/fins-de-course-mecaniques-640.webp 640w, images/affichage/fins-de-course-mecaniques-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/fins-de-course-mecaniques-1200.jpg" srcset="images/affichage/fins-de-course-mecaniques-640.jpg 640w, images/affichage/fins-de-course-mecaniques-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Fins de course mécaniques du moteur, fils blanc et noir, capot noir rond" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Les fins de course mécaniques</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/microrupteur-fin-de-course.jpg" data-full="images/microrupteur-fin-de-course.jpg" data-alt="Gros plan d’un microrupteur de fin de course sur le carter du moteur" aria-label="Agrandir la photo 5 : Un microrupteur de fin de course">
-    <img src="images/microrupteur-fin-de-course.jpg" alt="Gros plan d’un microrupteur de fin de course sur le carter du moteur" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/microrupteur-fin-de-course-640.webp 640w, images/affichage/microrupteur-fin-de-course-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/microrupteur-fin-de-course-1200.jpg" srcset="images/affichage/microrupteur-fin-de-course-640.jpg 640w, images/affichage/microrupteur-fin-de-course-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Gros plan d’un microrupteur de fin de course sur le carter du moteur" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Un microrupteur de fin de course</figcaption>
 </figure>
@@ -164,19 +164,19 @@ Puis les fins de course **LMT1 / GND / LMT2**, le moteur **MOTO1 / COM / MOTO2**
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
   <a href="images/carte-blx2-recue.jpg" data-full="images/carte-blx2-recue.jpg" data-alt="Carte de commande universelle BLX-2 / FY-ODM-08C reçue, avec ses borniers" aria-label="Agrandir la photo 1 : La carte BLX-2 / FY-ODM-08C, telle que je l’ai reçue">
-    <img src="images/carte-blx2-recue.jpg" alt="Carte de commande universelle BLX-2 / FY-ODM-08C reçue, avec ses borniers" loading="eager">
+    <picture>  <source type="image/webp" srcset="images/affichage/carte-blx2-recue-640.webp 640w, images/affichage/carte-blx2-recue-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/carte-blx2-recue-1200.jpg" srcset="images/affichage/carte-blx2-recue-640.jpg 640w, images/affichage/carte-blx2-recue-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Carte de commande universelle BLX-2 / FY-ODM-08C reçue, avec ses borniers" width="1200" height="1600" loading="eager" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>La carte BLX-2 / FY-ODM-08C, telle que je l’ai reçue</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/carte-blx2-borniers.jpg" data-full="images/carte-blx2-borniers.jpg" data-alt="Borniers de la carte BLX-2 : +12V, IR_IN, ONE, OPEN, STOP, CLS, LMT1, LMT2, MOTO1, COM, MOTO2, PE, N, L" aria-label="Agrandir la photo 2 : Les borniers de la carte">
-    <img src="images/carte-blx2-borniers.jpg" alt="Borniers de la carte BLX-2 : +12V, IR_IN, ONE, OPEN, STOP, CLS, LMT1, LMT2, MOTO1, COM, MOTO2, PE, N, L" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/carte-blx2-borniers-640.webp 640w, images/affichage/carte-blx2-borniers-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/carte-blx2-borniers-1200.jpg" srcset="images/affichage/carte-blx2-borniers-640.jpg 640w, images/affichage/carte-blx2-borniers-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Borniers de la carte BLX-2 : +12V, IR_IN, ONE, OPEN, STOP, CLS, LMT1, LMT2, MOTO1, COM, MOTO2, PE, N, L" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Les borniers de la carte</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/notice-schema-fy-odm-08c.jpg" data-full="images/notice-schema-fy-odm-08c.jpg" data-alt="Schéma de la notice fournie avec la carte FY-ODM-08C" aria-label="Agrandir la photo 3 : Le schéma de la notice fournie avec la carte">
-    <img src="images/notice-schema-fy-odm-08c.jpg" alt="Schéma de la notice fournie avec la carte FY-ODM-08C" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/notice-schema-fy-odm-08c-640.webp 640w, images/affichage/notice-schema-fy-odm-08c-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/notice-schema-fy-odm-08c-1200.jpg" srcset="images/affichage/notice-schema-fy-odm-08c-640.jpg 640w, images/affichage/notice-schema-fy-odm-08c-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Schéma de la notice fournie avec la carte FY-ODM-08C" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Le schéma de la notice fournie avec la carte</figcaption>
 </figure>
@@ -211,19 +211,19 @@ Avant de tout remettre en place, j’ai raccordé la carte au moteur sur l’ét
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
   <a href="images/carte-fixee-sur-chassis.jpg" data-full="images/carte-fixee-sur-chassis.jpg" data-alt="Carte BLX-2 fixée sur le châssis du moteur, gaine rouge, condensateur attaché, montage d’atelier avant remise en place" aria-label="Agrandir la photo 1 : La carte fixée sur le châssis, avec le condensateur — le montage d’atelier, avant la pose">
-    <img src="images/carte-fixee-sur-chassis.jpg" alt="Carte BLX-2 fixée sur le châssis du moteur, gaine rouge, condensateur attaché, montage d’atelier avant remise en place" loading="eager">
+    <picture>  <source type="image/webp" srcset="images/affichage/carte-fixee-sur-chassis-640.webp 640w, images/affichage/carte-fixee-sur-chassis-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/carte-fixee-sur-chassis-1200.jpg" srcset="images/affichage/carte-fixee-sur-chassis-640.jpg 640w, images/affichage/carte-fixee-sur-chassis-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Carte BLX-2 fixée sur le châssis du moteur, gaine rouge, condensateur attaché, montage d’atelier avant remise en place" width="1200" height="1600" loading="eager" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>La carte fixée sur le châssis, avec le condensateur — le montage d’atelier, avant la pose</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/carte-raccordement-moteur.jpg" data-full="images/carte-raccordement-moteur.jpg" data-alt="Carte BLX-2 sur l’établi, raccordée au moteur, boîtier de dérivation, condensateur blanc et bornes Wago" aria-label="Agrandir la photo 2 : La carte raccordée au moteur sur l’établi, avec le condensateur et les Wago">
-    <img src="images/carte-raccordement-moteur.jpg" alt="Carte BLX-2 sur l’établi, raccordée au moteur, boîtier de dérivation, condensateur blanc et bornes Wago" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/carte-raccordement-moteur-640.webp 640w, images/affichage/carte-raccordement-moteur-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/carte-raccordement-moteur-1200.jpg" srcset="images/affichage/carte-raccordement-moteur-640.jpg 640w, images/affichage/carte-raccordement-moteur-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Carte BLX-2 sur l’établi, raccordée au moteur, boîtier de dérivation, condensateur blanc et bornes Wago" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>La carte raccordée au moteur sur l’établi, avec le condensateur et les Wago</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/dominos-wago-fils-moteur.jpg" data-full="images/dominos-wago-fils-moteur.jpg" data-alt="Raccords Wago des fils moteur noir, blanc et bleu vers la carte, condensateur au premier plan" aria-label="Agrandir la photo 3 : Les raccords Wago des fils moteur vers la carte">
-    <img src="images/dominos-wago-fils-moteur.jpg" alt="Raccords Wago des fils moteur noir, blanc et bleu vers la carte, condensateur au premier plan" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/dominos-wago-fils-moteur-640.webp 640w, images/affichage/dominos-wago-fils-moteur-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/dominos-wago-fils-moteur-1200.jpg" srcset="images/affichage/dominos-wago-fils-moteur-640.jpg 640w, images/affichage/dominos-wago-fils-moteur-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Raccords Wago des fils moteur noir, blanc et bleu vers la carte, condensateur au premier plan" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Les raccords Wago des fils moteur vers la carte</figcaption>
 </figure>
@@ -274,13 +274,13 @@ Une fois le fonctionnement validé à l’atelier, j’ai posé le moteur dans s
 
 <figure class="ha-figure">
   <a href="images/moteur-dans-le-muret.jpg" data-full="images/moteur-dans-le-muret.jpg" data-alt="Moteur installé dans son logement sous le muret en parpaings, capot noir, côté extérieur" aria-label="Agrandir : Le moteur posé dans son logement, sous le muret.">
-    <img src="images/moteur-dans-le-muret.jpg" alt="Moteur installé dans son logement sous le muret en parpaings, capot noir, côté extérieur" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/moteur-dans-le-muret-640.webp 640w, images/affichage/moteur-dans-le-muret-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/moteur-dans-le-muret-1200.jpg" srcset="images/affichage/moteur-dans-le-muret-640.jpg 640w, images/affichage/moteur-dans-le-muret-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Moteur installé dans son logement sous le muret en parpaings, capot noir, côté extérieur" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Le moteur posé dans son logement, sous le muret.</figcaption>
 </figure>
 <figure class="ha-figure">
   <a href="images/photocellule-poteau-moteur.jpg" data-full="images/photocellule-poteau-moteur.jpg" data-alt="Photocellule noire fixée sur le poteau, moteur en place derrière" aria-label="Agrandir : La photocellule sur le poteau, avec le moteur juste derrière.">
-    <img src="images/photocellule-poteau-moteur.jpg" alt="Photocellule noire fixée sur le poteau, moteur en place derrière" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/photocellule-poteau-moteur-640.webp 640w, images/affichage/photocellule-poteau-moteur-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/photocellule-poteau-moteur-1200.jpg" srcset="images/affichage/photocellule-poteau-moteur-640.jpg 640w, images/affichage/photocellule-poteau-moteur-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Photocellule noire fixée sur le poteau, moteur en place derrière" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>La photocellule sur le poteau, avec le moteur juste derrière.</figcaption>
 </figure>
@@ -289,7 +289,7 @@ Voici le montage final : la carte BLX-2 dans un coffret étanche, à côté du m
 
 <figure class="ha-figure ha-figure-result">
   <a href="images/coffret-etanche-carte-installee.jpg" data-full="images/coffret-etanche-carte-installee.jpg" data-alt="Montage final : carte BLX-2 installée dans un coffret étanche, à côté du moteur, en place sous le muret" aria-label="Agrandir : Le montage final : la carte dans son coffret étanche, à côté du moteur.">
-    <img src="images/coffret-etanche-carte-installee.jpg" alt="Montage final : carte BLX-2 installée dans un coffret étanche, à côté du moteur, en place sous le muret" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/coffret-etanche-carte-installee-640.webp 640w, images/affichage/coffret-etanche-carte-installee-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/coffret-etanche-carte-installee-1200.jpg" srcset="images/affichage/coffret-etanche-carte-installee-640.jpg 640w, images/affichage/coffret-etanche-carte-installee-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Montage final : carte BLX-2 installée dans un coffret étanche, à côté du moteur, en place sous le muret" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Le montage final : la carte dans son coffret étanche, à côté du moteur.</figcaption>
 </figure>
@@ -298,7 +298,7 @@ Voici le montage final : la carte BLX-2 dans un coffret étanche, à côté du m
 
 <figure class="ha-figure">
   <a href="images/portail-installe-gyrophare.jpg" data-full="images/portail-installe-gyrophare.jpg" data-alt="Portail coulissant gris en place, poteau avec gyrophare orange, photocellule, muret, et moteur à la base" aria-label="Agrandir : Le portail en place, avec le gyrophare, la photocellule et le moteur à la base du muret.">
-    <img src="images/portail-installe-gyrophare.jpg" alt="Portail coulissant gris en place, poteau avec gyrophare orange, photocellule, muret, et moteur à la base" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/portail-installe-gyrophare-640.webp 640w, images/affichage/portail-installe-gyrophare-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/portail-installe-gyrophare-1200.jpg" srcset="images/affichage/portail-installe-gyrophare-640.jpg 640w, images/affichage/portail-installe-gyrophare-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Portail coulissant gris en place, poteau avec gyrophare orange, photocellule, muret, et moteur à la base" width="1200" height="1600" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Le portail en place, avec le gyrophare, la photocellule et le moteur à la base du muret.</figcaption>
 </figure>
@@ -332,19 +332,19 @@ Aujourd’hui, l’**inching** est bien à **0,5 s**, et le module **ne repasse 
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
   <a href="images/sonoff-mini-zbd.jpg" data-full="images/sonoff-mini-zbd.jpg" data-alt="Module Sonoff MINI-ZBD à contact sec : bornes NO, COM, NC, et alimentation N, L, DC+, DC-" aria-label="Agrandir la photo 1 : Le Sonoff MINI-ZBD, module à contact sec">
-    <img src="images/sonoff-mini-zbd.jpg" alt="Module Sonoff MINI-ZBD à contact sec : bornes NO, COM, NC, et alimentation N, L, DC+, DC-" loading="eager">
+    <picture>  <source type="image/webp" srcset="images/affichage/sonoff-mini-zbd-640.webp 640w, images/affichage/sonoff-mini-zbd-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/sonoff-mini-zbd-1200.jpg" srcset="images/affichage/sonoff-mini-zbd-640.jpg 640w, images/affichage/sonoff-mini-zbd-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Module Sonoff MINI-ZBD à contact sec : bornes NO, COM, NC, et alimentation N, L, DC+, DC-" width="1200" height="1600" loading="eager" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Le Sonoff MINI-ZBD, module à contact sec</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/z2m-appareil-portail-voiture.jpg" data-full="images/z2m-appareil-portail-voiture.jpg" data-alt="L’appareil Portail voiture dans Zigbee2MQTT : modèle SONOFF MINI-ZBD, support natif (adresses masquées)" aria-label="Agrandir la photo 2 : L’appareil Portail voiture dans Zigbee2MQTT">
-    <img src="images/z2m-appareil-portail-voiture.jpg" alt="L’appareil Portail voiture dans Zigbee2MQTT : modèle SONOFF MINI-ZBD, support natif (adresses masquées)" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/z2m-appareil-portail-voiture-640.webp 640w, images/affichage/z2m-appareil-portail-voiture-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/z2m-appareil-portail-voiture-1200.jpg" srcset="images/affichage/z2m-appareil-portail-voiture-640.jpg 640w, images/affichage/z2m-appareil-portail-voiture-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="L’appareil Portail voiture dans Zigbee2MQTT : modèle SONOFF MINI-ZBD, support natif (adresses masquées)" width="1200" height="2602" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>L’appareil Portail voiture dans Zigbee2MQTT</figcaption>
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/z2m-inching-desactive.jpg" data-full="images/z2m-inching-desactive.jpg" data-alt="Capture des premiers essais, le 15 août 2026 : Inching control encore sur DISABLE dans Zigbee2MQTT (réglage depuis modifié)" aria-label="Agrandir la photo 3 : Premiers essais, le 15 août 2026 : l’inching était encore désactivé (réglage depuis modifié)">
-    <img src="images/z2m-inching-desactive.jpg" alt="Capture des premiers essais, le 15 août 2026 : Inching control encore sur DISABLE dans Zigbee2MQTT (réglage depuis modifié)" loading="lazy">
+    <picture>  <source type="image/webp" srcset="images/affichage/z2m-inching-desactive-640.webp 640w, images/affichage/z2m-inching-desactive-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/z2m-inching-desactive-1200.jpg" srcset="images/affichage/z2m-inching-desactive-640.jpg 640w, images/affichage/z2m-inching-desactive-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture des premiers essais, le 15 août 2026 : Inching control encore sur DISABLE dans Zigbee2MQTT (réglage depuis modifié)" width="1200" height="2602" loading="lazy" decoding="async" class="img-opt"></picture>
   </a>
   <figcaption>Premiers essais, le 15 août 2026 : l’inching était encore désactivé (réglage depuis modifié)</figcaption>
 </figure>

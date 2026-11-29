@@ -197,11 +197,11 @@ Les LEDs sont discrètes mais utiles. Chaque radio possède son propre témoin l
 
 Ce qui m’a le plus frappé, c’est la sensation de stabilité dès les premières minutes. Là où un dongle USB nécessite souvent de réfléchir à son positionnement ou à la longueur de l’extension USB, ici tout paraît simple. Je l’ai branché dans mon rack, là où j’avais envie qu’il soit, sans me poser de questions.
 
-![Design sans titre(3).png](images/Designsanstitre_3_.png "Design sans titre(3).png")
+<picture>  <source type="image/webp" srcset="images/affichage/Designsanstitre_3_-640.webp 640w, images/affichage/Designsanstitre_3_-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Designsanstitre_3_-1200.jpg" srcset="images/affichage/Designsanstitre_3_-640.jpg 640w, images/affichage/Designsanstitre_3_-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Design sans titre(3).png" width="1200" height="900" loading="lazy" title="Design sans titre(3).png" decoding="async" class="img-opt"></picture>
 
-![Matter Server.png](images/MatterServer.png "Matter Server.png")
+<picture>  <source type="image/webp" srcset="images/affichage/MatterServer-640.webp 640w, images/affichage/MatterServer-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/MatterServer-1200.jpg" srcset="images/affichage/MatterServer-640.jpg 640w, images/affichage/MatterServer-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Matter Server.png" width="1200" height="900" loading="lazy" title="Matter Server.png" decoding="async" class="img-opt"></picture>
 
-![Matter Server(2).png](images/MatterServer_2_.png "Matter Server(2).png")
+<picture>  <source type="image/webp" srcset="images/affichage/MatterServer_2_-640.webp 640w, images/affichage/MatterServer_2_-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/MatterServer_2_-1200.jpg" srcset="images/affichage/MatterServer_2_-640.jpg 640w, images/affichage/MatterServer_2_-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Matter Server(2).png" width="1200" height="900" loading="lazy" title="Matter Server(2).png" decoding="async" class="img-opt"></picture>
 
 ## **Pourquoi j’ai choisi de le laisser entièrement géré par Home Assistant (et pas SLZB-OS)**
 
@@ -235,9 +235,9 @@ Je l’alimente via PoE, je vérifie le firmware dans l’interface web et je fi
 
 Je me connecte sur mon SLZB-06M via l’adresse <http://192.168.0.17> (dans mon cas, j’ai fixé l’IP à cette adresse) pour récupérer les informations nécessaires au paramétrage.
 
-![Capture d’écran du 2025-10-31 17-32-38.png](images/Capturedcrandu2025-10-3117-32-38.png "Capture d’écran du 2025-10-31 17-32-38.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3117-32-38-640.webp 640w, images/affichage/Capturedcrandu2025-10-3117-32-38-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3117-32-38-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3117-32-38-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3117-32-38-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 17-32-38.png" width="1200" height="685" loading="lazy" title="Capture d’écran du 2025-10-31 17-32-38.png" decoding="async" class="img-opt"></picture>
 
-![Capture d’écran du 2025-10-31 17-32-28.png](images/Capturedcrandu2025-10-3117-32-28.png "Capture d’écran du 2025-10-31 17-32-28.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3117-32-28-640.webp 640w, images/affichage/Capturedcrandu2025-10-3117-32-28-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3117-32-28-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3117-32-28-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3117-32-28-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 17-32-28.png" width="1200" height="685" loading="lazy" title="Capture d’écran du 2025-10-31 17-32-28.png" decoding="async" class="img-opt"></picture>
 
 ### **2. Ajout du dépôt Zigbee2MQTT Edge**
 
@@ -254,7 +254,7 @@ https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
 J’installe Zigbee2MQTT Edge sans le lancer.  
 Je passe en mode YAML et j’adapte les chemins, le port MQTT et surtout la partie “serial” pour pointer vers l’adresse TCP de la clé.
 
-![Capture d’écran du 2025-10-31 17-20-32.png](images/Capturedcrandu2025-10-3117-20-32.png "Capture d’écran du 2025-10-31 17-20-32.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3117-20-32-640.webp 640w, images/affichage/Capturedcrandu2025-10-3117-20-32-760.webp 760w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3117-20-32-760.jpg" srcset="images/affichage/Capturedcrandu2025-10-3117-20-32-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3117-20-32-760.jpg 760w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 17-20-32.png" width="760" height="884" loading="lazy" title="Capture d’écran du 2025-10-31 17-20-32.png" decoding="async" class="img-opt"></picture>
 
 ### **4. Configuration spécifique à la radio**
 
@@ -303,15 +303,15 @@ L’ensemble est stable, aucun plantage, aucun timeout. Le réseau démarre imm�
 
 ![Capture d’écran du 2025-10-31 17-42-35.png](images/Capturedcrandu2025-10-3117-42-35.png "Capture d’écran du 2025-10-31 17-42-35.png")
 
-![Capture d’écran du 2025-10-31 17-43-39.png](images/Capturedcrandu2025-10-3117-43-39.png "Capture d’écran du 2025-10-31 17-43-39.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3117-43-39-640.webp 640w, images/affichage/Capturedcrandu2025-10-3117-43-39-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3117-43-39-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3117-43-39-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3117-43-39-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 17-43-39.png" width="1200" height="723" loading="lazy" title="Capture d’écran du 2025-10-31 17-43-39.png" decoding="async" class="img-opt"></picture>
 
-![Capture d’écran du 2025-10-31 18-04-50.png](images/Capturedcrandu2025-10-3118-04-50.png "Capture d’écran du 2025-10-31 18-04-50.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3118-04-50-640.webp 640w, images/affichage/Capturedcrandu2025-10-3118-04-50-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3118-04-50-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3118-04-50-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3118-04-50-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 18-04-50.png" width="1200" height="704" loading="lazy" title="Capture d’écran du 2025-10-31 18-04-50.png" decoding="async" class="img-opt"></picture>
 
-![Capture d’écran du 2025-10-31 18-10-32.png](images/Capturedcrandu2025-10-3118-10-32.png "Capture d’écran du 2025-10-31 18-10-32.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3118-10-32-640.webp 640w, images/affichage/Capturedcrandu2025-10-3118-10-32-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3118-10-32-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3118-10-32-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3118-10-32-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 18-10-32.png" width="1200" height="704" loading="lazy" title="Capture d’écran du 2025-10-31 18-10-32.png" decoding="async" class="img-opt"></picture>
 
 ![Capture d’écran du 2025-10-31 18-12-52.png](images/Capturedcrandu2025-10-3118-12-52.png "Capture d’écran du 2025-10-31 18-12-52.png")
 
-![Capture d’écran du 2025-10-31 18-13-53.png](images/Capturedcrandu2025-10-3118-13-53.png "Capture d’écran du 2025-10-31 18-13-53.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3118-13-53-640.webp 640w, images/affichage/Capturedcrandu2025-10-3118-13-53-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3118-13-53-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3118-13-53-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3118-13-53-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 18-13-53.png" width="1200" height="685" loading="lazy" title="Capture d’écran du 2025-10-31 18-13-53.png" decoding="async" class="img-opt"></picture>
 
 ## **Appairage d’un appareil**
 
@@ -322,11 +322,11 @@ Dans Zigbee2MQTT Edge :
 
 L’appareil apparaît dans le topic MQTT avec son IEEE. C’est exactement comme un réseau Zigbee normal, sauf que le coordinateur est Ethernet et PoE, ce qui élimine les contraintes habituelles des sticks USB.
 
-![Capture d’écran du 2025-10-31 18-17-21.png](images/Capturedcrandu2025-10-3118-17-21.png "Capture d’écran du 2025-10-31 18-17-21.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3118-17-21-640.webp 640w, images/affichage/Capturedcrandu2025-10-3118-17-21-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3118-17-21-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3118-17-21-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3118-17-21-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 18-17-21.png" width="1200" height="685" loading="lazy" title="Capture d’écran du 2025-10-31 18-17-21.png" decoding="async" class="img-opt"></picture>
 
-![Capture d’écran du 2025-10-31 18-18-58.png](images/Capturedcrandu2025-10-3118-18-58.png "Capture d’écran du 2025-10-31 18-18-58.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3118-18-58-640.webp 640w, images/affichage/Capturedcrandu2025-10-3118-18-58-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3118-18-58-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3118-18-58-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3118-18-58-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 18-18-58.png" width="1200" height="420" loading="lazy" title="Capture d’écran du 2025-10-31 18-18-58.png" decoding="async" class="img-opt"></picture>
 
-![Capture d’écran du 2025-10-31 18-35-13.png](images/Capturedcrandu2025-10-3118-35-13.png "Capture d’écran du 2025-10-31 18-35-13.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-10-3118-35-13-640.webp 640w, images/affichage/Capturedcrandu2025-10-3118-35-13-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-10-3118-35-13-1200.jpg" srcset="images/affichage/Capturedcrandu2025-10-3118-35-13-640.jpg 640w, images/affichage/Capturedcrandu2025-10-3118-35-13-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2025-10-31 18-35-13.png" width="1200" height="420" loading="lazy" title="Capture d’écran du 2025-10-31 18-35-13.png" decoding="async" class="img-opt"></picture>
 
 ## **Conclusion : un coordinateur qui va clairement rester dans mon installation**
 

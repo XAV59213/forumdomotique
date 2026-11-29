@@ -211,7 +211,7 @@ Quand Aqara a annoncé la U200 avec une compatibilité **Matter et Thread native
 
 Je l’utilise avec un coordinateur Thread dédié, en l’occurrence un [**SMLight SLZB-MR4U**](https://forumdomotique.com/tests/dongles-passerelles/test-slzb-mr4u-coordinateur-zigbee-thread-matter/), déjà en place pour d’autres projets domotiques. Ce point est essentiel : un bon réseau Thread change complètement l’expérience. La communication est locale, stable et extrêmement réactive, exactement ce que j’attends pour une serrure de porte d’entrée.
 
-![aqara u200 boite clavier et cylindre](images/Capturedcrandu2025-12-1311-21-29.png "aqara u200 boite clavier et cylindre")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1311-21-29-640.webp 640w, images/affichage/Capturedcrandu2025-12-1311-21-29-682.webp 682w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1311-21-29-682.jpg" srcset="images/affichage/Capturedcrandu2025-12-1311-21-29-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1311-21-29-682.jpg 682w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 boite clavier et cylindre" width="682" height="729" loading="lazy" title="aqara u200 boite clavier et cylindre" decoding="async" class="img-opt"></picture>
 
 ## Contenu de la boîte et premières impressions
 
@@ -222,13 +222,13 @@ Le module intérieur est compact, avec une finition noire mate élégante qui s�
 
 Concernant le [**cylindre vendu séparément**](https://www.domadoo.fr/fr/accessoires-electriques/8704-aqara-cylindre-ajustable-pour-smart-lock-u200.html?domid=101), tout est fourni : cylindre ajustable, extensions pour s’adapter à différentes épaisseurs de porte, adaptateurs selon la forme de la clé, cales, plaques de fixation, vis de plusieurs tailles et même la clé Allen nécessaire au montage.
 
-![aqara u200 boite clavier et cylindre ouvert](images/Capturedcrandu2025-12-1311-05-10.png "aqara u200 boite clavier et cylindre ouvert")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1311-05-10-640.webp 640w, images/affichage/Capturedcrandu2025-12-1311-05-10-1009.webp 1009w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1311-05-10-1009.jpg" srcset="images/affichage/Capturedcrandu2025-12-1311-05-10-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1311-05-10-1009.jpg 1009w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 boite clavier et cylindre ouvert" width="1009" height="779" loading="lazy" title="aqara u200 boite clavier et cylindre ouvert" decoding="async" class="img-opt"></picture>
 
 Dans le cas d’un cylindre européen, ce qui est le plus courant en France, il est fortement recommandé d’opter pour un cylindre **débrayable**, permettant l’ouverture depuis l’extérieur même si une clé est engagée à l’intérieur.
 
 La batterie rechargeable est prête à l’emploi, et la qualité des matériaux est immédiatement rassurante. Rien ne donne une impression fragile ou approximative, et tout semble pensé pour durer.
 
-![aqara u200 boite clavier et cylindre unboxing](images/Capturedcrandu2025-12-1310-48-56.png "aqara u200 boite clavier et cylindre unboxing")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1310-48-56-640.webp 640w, images/affichage/Capturedcrandu2025-12-1310-48-56-1044.webp 1044w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1310-48-56-1044.jpg" srcset="images/affichage/Capturedcrandu2025-12-1310-48-56-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1310-48-56-1044.jpg 1044w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 boite clavier et cylindre unboxing" width="1044" height="742" loading="lazy" title="aqara u200 boite clavier et cylindre unboxing" decoding="async" class="img-opt"></picture>
 
 ## Installation : simple, rapide et rassurante
 
@@ -236,24 +236,24 @@ Je m’attendais à passer une bonne partie de l’après-midi sur l’installat
 
 Après avoir retiré l’ancien cylindre européen à l’aide d’un simple tournevis, j’ai ajusté la longueur du cylindre Aqara en ajoutant les extensions nécessaires. Bonne surprise : la bonne combinaison s’est trouvée dès le premier essai, sans avoir à mesurer précisément.
 
-![aqara u200 cylindre et serrure](images/Capturedcrandu2025-12-1311-08-14.png "aqara u200 cylindre et serrure")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1311-08-14-640.webp 640w, images/affichage/Capturedcrandu2025-12-1311-08-14-849.webp 849w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1311-08-14-849.jpg" srcset="images/affichage/Capturedcrandu2025-12-1311-08-14-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1311-08-14-849.jpg 849w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 cylindre et serrure" width="849" height="697" loading="lazy" title="aqara u200 cylindre et serrure" decoding="async" class="img-opt"></picture>
 
 Les adaptateurs s’emboîtent parfaitement sur l’extrémité du cylindre, et les cales permettent un positionnement précis sur la porte.
 
-![aqara u200 installation](images/x-l6LUTj.jpeg "aqara u200 installation")
+<picture>  <source type="image/webp" srcset="images/affichage/x-l6LUTj-640.webp 640w, images/affichage/x-l6LUTj-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/x-l6LUTj-900.jpg" srcset="images/affichage/x-l6LUTj-640.jpg 640w, images/affichage/x-l6LUTj-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 installation" width="900" height="1200" loading="lazy" title="aqara u200 installation" decoding="async" class="img-opt"></picture>
 
 Le support du module intérieur se fixe facilement, le moteur se clipse sans forcer, et l’ensemble est solidement maintenu par les vis fournies.
 
 Le pouce tournant intérieur ne présente aucun jeu, et une fois le cylindre en place, tout est parfaitement aligné.  
 Aucune vibration lorsque la porte claque, et une impression générale de solidité qui rassure immédiatement pour un usage quotidien.
 
-![aqara u200 sur porte](images/4frnqyFb.jpeg "aqara u200 sur porte")
+<picture>  <source type="image/webp" srcset="images/affichage/4frnqyFb-640.webp 640w, images/affichage/4frnqyFb-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/4frnqyFb-900.jpg" srcset="images/affichage/4frnqyFb-640.jpg 640w, images/affichage/4frnqyFb-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 sur porte" width="900" height="1200" loading="lazy" title="aqara u200 sur porte" decoding="async" class="img-opt"></picture>
 
 Le clavier extérieur, de son côté, s’installe simplement selon la configuration de la porte ou du mur. Dans mon cas, tout tient parfaitement en place.
 
-![aqara u200 clavier au mur](images/Capturedcrandu2025-12-1311-52-37.png "aqara u200 clavier au mur")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1311-52-37-632.webp 632w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1311-52-37-632.jpg" srcset="images/affichage/Capturedcrandu2025-12-1311-52-37-632.jpg 632w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 clavier au mur" width="632" height="727" loading="lazy" title="aqara u200 clavier au mur" decoding="async" class="img-opt"></picture>
 
-![aqara u200 mur clavier](images/Capturedcrandu2025-12-1311-53-47.png "aqara u200 mur clavier")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1311-53-47-640.webp 640w, images/affichage/Capturedcrandu2025-12-1311-53-47-687.webp 687w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1311-53-47-687.jpg" srcset="images/affichage/Capturedcrandu2025-12-1311-53-47-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1311-53-47-687.jpg 687w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 mur clavier" width="687" height="703" loading="lazy" title="aqara u200 mur clavier" decoding="async" class="img-opt"></picture>
 
 ## Configuration dans l’application Aqara
 
@@ -261,12 +261,12 @@ Même si l’objectif est une utilisation poussée avec Home Assistant, l’appl
 
 L’appairage se fait rapidement via Bluetooth en scannant le QR code dédié. Après la création du compte et la mise à jour du firmware, la calibration automatique se lance.
 
-![aqara u200 application android](images/aqa0.jpeg "aqara u200 application android") ![aqara u200 installation](images/aqa2.jpeg "aqara u200 installation") ![aqara u200 scan qr](images/aqa4.jpeg "aqara u200 scan qr")
+<picture>  <source type="image/webp" srcset="images/affichage/aqa0-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/aqa0-553.jpg" srcset="images/affichage/aqa0-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 application android" width="553" height="1200" loading="lazy" title="aqara u200 application android" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/aqa2-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/aqa2-553.jpg" srcset="images/affichage/aqa2-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 installation" width="553" height="1200" loading="lazy" title="aqara u200 installation" decoding="async" class="img-opt"></picture> ![aqara u200 scan qr](images/aqa4.jpeg "aqara u200 scan qr")
 
 La serrure détecte alors toute seule les fins de course, ajuste la force du moteur et se calibre sans intervention manuelle.  
 J’ai ensuite ajouté les empreintes digitales pour toute la famille, configuré des codes PIN temporaires et permanents, et ajusté des paramètres comme le verrouillage automatique ou le mode silencieux.
 
-![aqara u200 serrure application](images/aqara8.jpeg "aqara u200 serrure application") ![aqara u200 utilisateurs](images/PG_8UuAv.jpeg "aqara u200 utilisateurs")
+<picture>  <source type="image/webp" srcset="images/affichage/aqara8-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/aqara8-553.jpg" srcset="images/affichage/aqara8-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 serrure application" width="553" height="1200" loading="lazy" title="aqara u200 serrure application" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/PG_8UuAv-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/PG_8UuAv-553.jpg" srcset="images/affichage/PG_8UuAv-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 utilisateurs" width="553" height="1200" loading="lazy" title="aqara u200 utilisateurs" decoding="async" class="img-opt"></picture>
 
 La reconnaissance des empreintes est rapide et fiable, y compris avec les enfants, et l’interface reste suffisamment claire pour ne pas perdre de temps dans des réglages inutiles.
 
@@ -291,7 +291,7 @@ Tout fonctionne en local, sans dépendance permanente à un service externe, et 
 
 ![aqara u200 matter 2](images/Capturedcrandu2025-12-1312-06-03.png "aqara u200 matter 2")
 
-![aqara smart lock u200](images/Capturedcrandu2025-12-1308-46-03.png "aqara smart lock u200")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1308-46-03-640.webp 640w, images/affichage/Capturedcrandu2025-12-1308-46-03-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1308-46-03-1200.jpg" srcset="images/affichage/Capturedcrandu2025-12-1308-46-03-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1308-46-03-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara smart lock u200" width="1200" height="598" loading="lazy" title="aqara smart lock u200" decoding="async" class="img-opt"></picture>
 
 ## Automatisations concrètes avec Home Assistant
 
@@ -337,9 +337,9 @@ Lors du déverrouillage, un code PIN est systématiquement demandé, ce qui est 
 
 L’intégration dans les routines fonctionne parfaitement, que ce soit directement ou via Home Assistant.
 
-![aqara u200 alexa](images/Capturedcrandu2025-12-1409-05-36.png "aqara u200 alexa")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1409-05-36-640.webp 640w, images/affichage/Capturedcrandu2025-12-1409-05-36-718.webp 718w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1409-05-36-718.jpg" srcset="images/affichage/Capturedcrandu2025-12-1409-05-36-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1409-05-36-718.jpg 718w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 alexa" width="718" height="750" loading="lazy" title="aqara u200 alexa" decoding="async" class="img-opt"></picture>
 
-![aqara u200 smart lock 2 alexa](images/Capturedcrandu2025-12-1409-05-13.png "aqara u200 smart lock 2 alexa")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2025-12-1409-05-13-640.webp 640w, images/affichage/Capturedcrandu2025-12-1409-05-13-718.webp 718w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2025-12-1409-05-13-718.jpg" srcset="images/affichage/Capturedcrandu2025-12-1409-05-13-640.jpg 640w, images/affichage/Capturedcrandu2025-12-1409-05-13-718.jpg 718w" sizes="(max-width: 42em) 92vw, 800px" alt="aqara u200 smart lock 2 alexa" width="718" height="750" loading="lazy" title="aqara u200 smart lock 2 alexa" decoding="async" class="img-opt"></picture>
 
 ## Sécurité et situations exceptionnelles
 

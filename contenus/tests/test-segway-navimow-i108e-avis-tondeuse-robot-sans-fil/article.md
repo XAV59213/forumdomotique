@@ -185,7 +185,7 @@ Acheter sur Amazon](https://amzn.to/4clOg6z)
 
 Première impression en ouvrant le carton, c'est du sérieux. Le robot est bien calé, les accessoires rangés proprement, chaque pièce protégée individuellement. On trouve dans la boîte la tondeuse, la station de recharge, son câble d'alimentation, les piquets de fixation au sol, l'antenne GNSS avec son propre piquet et son câble de 10 mètres, les bandes velcro pour fixer le câble, des lames de rechange, l'outil Allen et deux guides rapides multilingues.
 
-![JcKvBabX.jpeg](images/JcKvBabX.jpeg "JcKvBabX.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/JcKvBabX-640.webp 640w, images/affichage/JcKvBabX-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/JcKvBabX-900.jpg" srcset="images/affichage/JcKvBabX-640.jpg 640w, images/affichage/JcKvBabX-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="JcKvBabX.jpeg" width="900" height="1200" loading="lazy" title="JcKvBabX.jpeg" decoding="async" class="img-opt"></picture>
 
 Le robot lui-même affiche des dimensions raisonnables pour ce type d'appareil, **545 × 385 × 285 mm pour 11 kg**. Le design reste sobre, gris mat dans l'ensemble avec des roues crantées oranges qui annoncent d'emblée la couleur. On sent que le constructeur a pensé à l'usage réel.
 
@@ -197,7 +197,7 @@ Sur le dessus, une grande roue numérotée fait office de réglage manuel de la 
 
 En dessous, le plateau de coupe fait **18 cm** avec trois lames qui se changent en deux minutes avec les vis fournies.
 
-![lLQN1Drx.jpeg](images/lLQN1Drx.jpeg "lLQN1Drx.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/lLQN1Drx-640.webp 640w, images/affichage/lLQN1Drx-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/lLQN1Drx-900.jpg" srcset="images/affichage/lLQN1Drx-640.jpg 640w, images/affichage/lLQN1Drx-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="lLQN1Drx.jpeg" width="900" height="1200" loading="lazy" title="lLQN1Drx.jpeg" decoding="async" class="img-opt"></picture>
 
 ### Roues crantées et franchissement : le bon choix technique
 
@@ -211,11 +211,11 @@ L'installation est le moment que j'appréhendais le plus, parce que le positionn
 
 Le principe du système **EFLS 2.0** (Exact Fusion Localization System) est simple à expliquer. Plutôt qu'un câble enterré à la périphérie du terrain, le robot se localise via une antenne GNSS déportée qui reçoit les signaux satellites, combinés à des corrections RTK pour une précision annoncée au centimètre. Les données de localisation sont ensuite croisées avec ce que voit la caméra et avec les capteurs internes du robot, d'où l'appellation "Exact Fusion".
 
-![mxHefEXr.jpeg](images/mxHefEXr.jpeg "mxHefEXr.jpeg") ![zQXISwvA.jpeg](images/zQXISwvA.jpeg "zQXISwvA.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/mxHefEXr-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/mxHefEXr-553.jpg" srcset="images/affichage/mxHefEXr-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="mxHefEXr.jpeg" width="553" height="1200" loading="lazy" title="mxHefEXr.jpeg" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/zQXISwvA-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/zQXISwvA-553.jpg" srcset="images/affichage/zQXISwvA-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="zQXISwvA.jpeg" width="553" height="1200" loading="lazy" title="zQXISwvA.jpeg" decoding="async" class="img-opt"></picture>
 
 Concrètement, il faut positionner la station de charge sur une surface plane, près d'une prise extérieure, et placer l'antenne GNSS à au moins deux mètres d'un bâtiment avec une vue bien dégagée sur le ciel. L'application Navimow propose un test de signal satellite avant même qu'on visse quoi que ce soit, ce qui évite les mauvaises surprises.
 
-![qOCWB7l4.jpeg](images/qOCWB7l4.jpeg "qOCWB7l4.jpeg") ![VfCFQ2kG.jpeg](images/VfCFQ2kG.jpeg "VfCFQ2kG.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/qOCWB7l4-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/qOCWB7l4-553.jpg" srcset="images/affichage/qOCWB7l4-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="qOCWB7l4.jpeg" width="553" height="1200" loading="lazy" title="qOCWB7l4.jpeg" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/VfCFQ2kG-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/VfCFQ2kG-553.jpg" srcset="images/affichage/VfCFQ2kG-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="VfCFQ2kG.jpeg" width="553" height="1200" loading="lazy" title="VfCFQ2kG.jpeg" decoding="async" class="img-opt"></picture>
 
 Dans mon cas, j'ai dû décaler l'antenne de 80 cm par rapport à mon premier emplacement à cause d'un grand conifère qui perturbait le signal. Le câble d'antenne fourni permet de déporter celle-ci à quatre ou cinq mètres de la station sans problème, ce qui offre une vraie marge de manœuvre pour trouver le bon emplacement.
 
@@ -223,13 +223,13 @@ Une fois l'antenne bien placée, j'ai fixé la base avec les piquets fournis, mo
 
 L'ensemble de l'installation physique prend une petite heure en prenant son temps, le positionnement de l'antenne étant la partie la plus longue. Aucun câble à enterrer, aucune tranchée à creuser, aucun piquet à planter tous les mètres le long du jardin.
 
-![9HwVGtZ8.jpeg](images/9HwVGtZ8.jpeg "9HwVGtZ8.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/9HwVGtZ8-640.webp 640w, images/affichage/9HwVGtZ8-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/9HwVGtZ8-900.jpg" srcset="images/affichage/9HwVGtZ8-640.jpg 640w, images/affichage/9HwVGtZ8-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="9HwVGtZ8.jpeg" width="900" height="1200" loading="lazy" title="9HwVGtZ8.jpeg" decoding="async" class="img-opt"></picture>
 
 ### Configuration et cartographie assistée par IA
 
 L'application Navimow est disponible sur iOS et Android. La configuration se fait d'abord en Bluetooth pour l'appairage, puis en Wi-Fi 2,4 GHz pour la liaison permanente. Petite attention pour ceux qui ont un réseau mesh, il faut s'assurer que le téléphone et le robot voient bien le même SSID pendant la configuration, sinon la procédure peut bloquer.
 
-![jDkqkpX8.jpeg](images/jDkqkpX8.jpeg "jDkqkpX8.jpeg") ![XPGodNgB.jpeg](images/XPGodNgB.jpeg "XPGodNgB.jpeg") ![8y0FMr9X.jpeg](images/8y0FMr9X.jpeg "8y0FMr9X.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/jDkqkpX8-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/jDkqkpX8-553.jpg" srcset="images/affichage/jDkqkpX8-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="jDkqkpX8.jpeg" width="553" height="1200" loading="lazy" title="jDkqkpX8.jpeg" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/XPGodNgB-568.webp 568w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/XPGodNgB-568.jpg" srcset="images/affichage/XPGodNgB-568.jpg 568w" sizes="(max-width: 42em) 92vw, 800px" alt="XPGodNgB.jpeg" width="568" height="1200" loading="lazy" title="XPGodNgB.jpeg" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/8y0FMr9X-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/8y0FMr9X-553.jpg" srcset="images/affichage/8y0FMr9X-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="8y0FMr9X.jpeg" width="553" height="1200" loading="lazy" title="8y0FMr9X.jpeg" decoding="async" class="img-opt"></picture>
 
 Une mise à jour firmware est arrivée immédiatement, affichée sur l'écran du robot en OTA. Elle prend une dizaine de minutes, il faut la laisser se dérouler avant d'aller plus loin.
 
@@ -241,13 +241,13 @@ Deux types de délimitation sont proposés. La limite standard, où le robot ton
 
 La première carte complète a pris environ 45 minutes pour mes 750 m² effectifs, avec deux zones de tonte distinctes (pelouse avant et arrière) reliées par un passage étroit le long de la maison, plus quelques zones no-mow autour du trampoline des enfants et du massif. Les zones interdites se créent en quelques touches depuis l'application, et les passages entre zones se tracent exactement comme une délimitation, en pilotant le robot d'une zone à l'autre.
 
-![PfnyhO2e.jpeg](images/PfnyhO2e.jpeg "PfnyhO2e.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/PfnyhO2e-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/PfnyhO2e-553.jpg" srcset="images/affichage/PfnyhO2e-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="PfnyhO2e.jpeg" width="553" height="1200" loading="lazy" title="PfnyhO2e.jpeg" decoding="async" class="img-opt"></picture>
 
 ### À l'usage : une fiabilité rassurante
 
 Je l'ai programmé pour tondre en fin de journée quand le jardin est vide. Il sort de sa station, suit des motifs parallèles dont on peut choisir la direction pour éviter les traces toujours dans le même sens, et rentre automatiquement quand la batterie passe sous un certain seuil.
 
-![oqUIjLzg.jpeg](images/oqUIjLzg.jpeg "oqUIjLzg.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/oqUIjLzg-553.webp 553w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/oqUIjLzg-553.jpg" srcset="images/affichage/oqUIjLzg-553.jpg 553w" sizes="(max-width: 42em) 92vw, 800px" alt="oqUIjLzg.jpeg" width="553" height="1200" loading="lazy" title="oqUIjLzg.jpeg" decoding="async" class="img-opt"></picture>
 
 La détection d'obstacles via la caméra fonctionne bien sur l'essentiel du quotidien. Jouets d'enfants oubliés, ballons, outils, petits tas de feuilles, tout est bien contourné sans arrêt d'urgence intempestif. Quand le robot détecte un obstacle, il ralentit, analyse, et contourne si la situation le permet, ou s'arrête et notifie via l'application si c'est ambigu. En revanche, sur les petites branches fines tombées après un coup de vent, il peut avoir du mal à les identifier. Un coup de souffleur ou de balai rapide avant la tonte reste une bonne habitude.
 
@@ -255,15 +255,15 @@ La coupe est nette et homogène, sans ces arrachements qu'on voit parfois sur le
 
 Le bruit reste contenu, on l'entend depuis la terrasse mais sans gêne particulière pour une conversation ou une série en arrière-plan. Comme toute tondeuse robot, il est néanmoins plus logique de programmer les cycles sur des créneaux où personne n'utilise le jardin.
 
-![IMG_6751.jpeg](images/IMG_6751.jpeg "IMG_6751.jpeg") ![IMG_6753.jpeg](images/IMG_6753.jpeg "IMG_6753.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/IMG_6751-640.webp 640w, images/affichage/IMG_6751-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/IMG_6751-900.jpg" srcset="images/affichage/IMG_6751-640.jpg 640w, images/affichage/IMG_6751-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="IMG_6751.jpeg" width="900" height="1200" loading="lazy" title="IMG_6751.jpeg" decoding="async" class="img-opt"></picture> <picture>  <source type="image/webp" srcset="images/affichage/IMG_6753-640.webp 640w, images/affichage/IMG_6753-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/IMG_6753-900.jpg" srcset="images/affichage/IMG_6753-640.jpg 640w, images/affichage/IMG_6753-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="IMG_6753.jpeg" width="900" height="1200" loading="lazy" title="IMG_6753.jpeg" decoding="async" class="img-opt"></picture>
 
-![IMG_6749.jpeg](images/IMG_6749.jpeg "IMG_6749.jpeg")
+<picture>  <source type="image/webp" srcset="images/affichage/IMG_6749-640.webp 640w, images/affichage/IMG_6749-900.webp 900w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/IMG_6749-900.jpg" srcset="images/affichage/IMG_6749-640.jpg 640w, images/affichage/IMG_6749-900.jpg 900w" sizes="(max-width: 42em) 92vw, 800px" alt="IMG_6749.jpeg" width="900" height="1200" loading="lazy" title="IMG_6749.jpeg" decoding="async" class="img-opt"></picture>
 
 ### L'intégration officielle Home Assistant : l'arrivée qu'on attendait
 
 C'est ici qu'un vrai tournant s'est opéré ces derniers mois pour les utilisateurs domotiques. Après des années de bricolage via des workarounds Google Assistant, des scripts MQTT maison ou des intégrations tierces plus ou moins stables, Segway a enfin publié une intégration officielle [**NavimowHA**](https://github.com/segwaynavimow/NavimowHA) pour Home Assistant. Le dépôt est hébergé directement par les équipes Segway sur GitHub, et les mises à jour sont désormais régulières.
 
-![Capture d’écran du 2026-03-21 14-59-35.png](images/Capturedcrandu2026-03-2114-59-35.png "Capture d’écran du 2026-03-21 14-59-35.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2026-03-2114-59-35-640.webp 640w, images/affichage/Capturedcrandu2026-03-2114-59-35-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2026-03-2114-59-35-1200.jpg" srcset="images/affichage/Capturedcrandu2026-03-2114-59-35-640.jpg 640w, images/affichage/Capturedcrandu2026-03-2114-59-35-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2026-03-21 14-59-35.png" width="1200" height="630" loading="lazy" title="Capture d’écran du 2026-03-21 14-59-35.png" decoding="async" class="img-opt"></picture>
 
 Ce qu'apporte cette intégration concrètement : une entité native `lawn_mower` dans Home Assistant, au même titre que les Mammotion Luba ou les Husqvarna Automower. Les commandes de base sont exposées (démarrer, mettre en pause, reprendre, retour à la station) avec un suivi en temps réel de l'état du robot, du niveau de batterie et de la progression du cycle. Le passage par MQTT plutôt que par un simple polling cloud rend les remontées d'état bien plus réactives qu'avec les bricolages précédents.
 
@@ -271,11 +271,11 @@ Ce qu'apporte cette intégration concrètement : une entité native `lawn_mower`
 
 ![Capture d’écran du 2026-03-21 14-57-33.png](images/Capturedcrandu2026-03-2114-57-33.png "Capture d’écran du 2026-03-21 14-57-33.png")
 
-![Capture d’écran du 2026-03-21 14-57-15.png](images/Capturedcrandu2026-03-2114-57-15.png "Capture d’écran du 2026-03-21 14-57-15.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2026-03-2114-57-15-640.webp 640w, images/affichage/Capturedcrandu2026-03-2114-57-15-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2026-03-2114-57-15-1200.jpg" srcset="images/affichage/Capturedcrandu2026-03-2114-57-15-640.jpg 640w, images/affichage/Capturedcrandu2026-03-2114-57-15-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2026-03-21 14-57-15.png" width="1200" height="639" loading="lazy" title="Capture d’écran du 2026-03-21 14-57-15.png" decoding="async" class="img-opt"></picture>
 
 L'installation se fait via HACS en quelques étapes, en ajoutant le dépôt officiel comme "custom repository" puis en recherchant Navimow dans la liste des intégrations. Après redémarrage de Home Assistant, il suffit de connecter le robot avec les identifiants du compte Navimow pour que les entités remontent automatiquement. Compatible avec la plupart des modèles i-series et H-series de la marque.
 
-![Capture d’écran du 2026-03-21 14-26-06.png](images/Capturedcrandu2026-03-2114-26-06.png "Capture d’écran du 2026-03-21 14-26-06.png")
+<picture>  <source type="image/webp" srcset="images/affichage/Capturedcrandu2026-03-2114-26-06-640.webp 640w, images/affichage/Capturedcrandu2026-03-2114-26-06-1200.webp 1200w" sizes="(max-width: 42em) 92vw, 800px">  <img src="images/affichage/Capturedcrandu2026-03-2114-26-06-1200.jpg" srcset="images/affichage/Capturedcrandu2026-03-2114-26-06-640.jpg 640w, images/affichage/Capturedcrandu2026-03-2114-26-06-1200.jpg 1200w" sizes="(max-width: 42em) 92vw, 800px" alt="Capture d’écran du 2026-03-21 14-26-06.png" width="1200" height="630" loading="lazy" title="Capture d’écran du 2026-03-21 14-26-06.png" decoding="async" class="img-opt"></picture>
 
 Ce que cela permet chez moi au quotidien, c'est d'intégrer la tondeuse à des routines qui ont du sens. Lancement automatique de la tonte si aucune pluie n'est prévue dans les deux heures qui suivent, selon ce que remonte ma station météo locale. Retour forcé à la base si la batterie descend sous un seuil. Notification mobile quand un cycle est terminé. Mise en pause automatique si un membre de la famille est détecté dans le jardin via ses capteurs de présence. Rien de révolutionnaire individuellement, mais la somme de ces petites automatisations supprime complètement la charge mentale liée à l'entretien de la pelouse.
 

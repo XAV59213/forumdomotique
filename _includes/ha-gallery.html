@@ -13,7 +13,13 @@
 {% assign gsrc = page.dir | append: g.src | relative_url %}
 <figure class="photo-slide" data-slide>
   <a href="{{ gsrc }}" data-full="{{ gsrc }}" data-alt="{{ g.caption | escape }} (Image : Home Assistant / Nabu Casa)" aria-label="Agrandir l’image {{ forloop.index | plus: 1 }} : {{ g.caption | escape }}">
+    {%- if g.video %}
+    {%- assign gvid = page.dir | append: g.video | relative_url %}
+    {%- assign gposter = page.dir | append: g.poster | relative_url %}
+    <video class="ha-gallery-video" src="{{ gvid }}" poster="{{ gposter }}" autoplay muted loop playsinline aria-label="{{ g.caption | escape }}"></video>
+    {%- else %}
     <img src="{{ gsrc }}" alt="{{ g.caption | escape }}" loading="lazy" decoding="async">
+    {%- endif %}
   </a>
   <figcaption>{{ g.caption }} <span class="credit">Image : <a href="{{ page.release_url }}">Home Assistant / Nabu Casa</a></span></figcaption>
 </figure>
