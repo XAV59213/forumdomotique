@@ -49,13 +49,15 @@ Le code source de la vitrine est public : [github.com/XAV59213/forumdomotique](h
 
 Cette vitrine utilise [GoatCounter](https://www.goatcounter.com/) pour compter les visites des pages. Cet outil ne dépose pas de cookie et ne suit pas les visiteurs d’un site à l’autre. Les statistiques servent uniquement à savoir quels articles sont lus ; elles ne sont pas utilisées à des fins publicitaires.
 
-## Dons (Buy Me a Coffee)
+## Dons et soutien
 
-Un bouton « Faire un don » peut apparaître sous certains articles. Il renvoie vers ma page [Buy Me a Coffee](https://www.buymeacoffee.com/xav59213) (identifiant `xav59213`).
+{% include soutien-projets.html %}
 
-Les dons servent uniquement à acheter du matériel pour réaliser mes tutoriels, guides et tests. Je ne fais aucun profit avec les dons, et si un jour ils dépassent ce besoin, je désactive le bouton.
+Un bouton « Faire un don » peut aussi apparaître sous certains articles. Il renvoie vers ma page <a href="https://buymeacoffee.com/xav59213" target="_blank" rel="noopener">Buy Me a Coffee</a> (identifiant `xav59213`).
 
-Ces dons sont distincts des liens affiliés décrits ci-dessous : un don va directement à mon espace Buy Me a Coffee ; une commission d’affiliation, lorsqu’elle existe, va au bénéficiaire indiqué dans l’article (le Forum Domotique, un tiers, ou moi-même si je l’indique clairement).
+Les dons, qu’ils passent par <a href="https://github.com/sponsors/XAV59213" target="_blank" rel="noopener">GitHub Sponsors</a> ou par Buy Me a Coffee, servent uniquement à acheter du matériel pour réaliser mes tutoriels, guides et tests. Je ne fais aucun profit avec les dons, et si un jour ils dépassent ce besoin, je désactive ces moyens de soutien.
+
+Ces dons sont distincts des liens affiliés décrits ci-dessous : un don va directement à mon espace GitHub Sponsors ou Buy Me a Coffee ; une commission d’affiliation, lorsqu’elle existe, va au bénéficiaire indiqué dans l’article (le Forum Domotique, un tiers, ou moi-même si je l’indique clairement).
 
 ## Liens affiliés
 
