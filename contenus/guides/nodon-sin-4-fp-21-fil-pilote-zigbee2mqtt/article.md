@@ -18,6 +18,7 @@ related:
   - /contenus/tests/test-slzb-mr4u-coordinateur-zigbee-thread-matter/article.html
   - /contenus/actualites/slzb-os-v3-4-6-mise-a-jour-stable-coordinateurs-smlight/article.html
   - /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html
+pdf: /contenus/guides/nodon-sin-4-fp-21-fil-pilote-zigbee2mqtt/nodon-sin-4-fp-21-fil-pilote-zigbee2mqtt.pdf
 ---
 
 <p class="ha-kicker">Guide · Chauffage électrique · Zigbee2MQTT</p>
