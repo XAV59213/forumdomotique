@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-12-06
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
+seo:
+  title: "LED HDD rouge sur QNAP TS-251 – réparation | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/420-led-hdd-rouge-et-plus-dacc%C3%A8s-r%C3%A9seau-sur-qnap-ts-251-r%C3%A9paration-en-10-min-avec-r%C3%A9sistance-100-%CF%89/">Lire et commenter sur Forum Domotique</a></p>
 

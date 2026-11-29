@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.2'
 seo:
+  title: "Bêta Home Assistant 2026.2 – Overview, Apps, recherche | XAV59213"
   type: NewsArticle
 ---
 La bêta **2026.2.0b0** a été publiée le **28 janvier 2026** au soir. Le **4 février**, elle était devenue la version stable, après six bêtas, dont **trois le dernier jour**. Elle teste un gros changement visible : le dashboard Home devient **Overview**, et les **add-ons deviennent des Apps**.

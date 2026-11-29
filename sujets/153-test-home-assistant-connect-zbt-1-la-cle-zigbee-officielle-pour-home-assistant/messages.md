@@ -5,6 +5,8 @@ image: /sujets/153-test-home-assistant-connect-zbt-1-la-cle-zigbee-officielle-po
 
 date: 2025-05-22
 cover_alt: "Clé USB Zigbee Sonoff avec antenne externe (ce n’est pas la clé officielle Home Assistant Connect ZBT-1)"
+seo:
+  title: "Test Home Assistant Connect ZBT-1 – clé Zigbee | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/153-test-home-assistant-connect-zbt-1-la-cl%C3%A9-zigbee-officielle-pour-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 

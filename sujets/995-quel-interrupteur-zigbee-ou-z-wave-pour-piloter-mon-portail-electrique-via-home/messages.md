@@ -1,11 +1,11 @@
 ---
 title: "Quel interrupteur Zigbee ou Z-Wave pour piloter mon portail électrique via Home Assistant ?"
-description: "Quel interrupteur Zigbee ou Z-Wave pour piloter mon portail électrique via Home Assistant ? — sujet dans Garage et Véhicules Électriques — réponse de XAV59213 le 27 novembre 2026"
+description: "Quel interrupteur Zigbee ou Z-Wave pour piloter mon portail électrique via Home Assistant ? Réponse de XAV59213 du 27 novembre 2026."
 image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-11-27
 seo:
-  title: "Quel interrupteur Zigbee ou Z-Wave pour piloter mon portail électrique via Home Assistant ? (sujet 995) | XAV59213"
+  title: "Interrupteur Zigbee ou Z-Wave pour portail | XAV59213"
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/995-quel-interrupteur-zigbee-ou-z-wave-pour-piloter-mon-portail-%C3%A9lectrique-via-home-assistant/">Lire et commenter sur Forum Domotique</a></p>

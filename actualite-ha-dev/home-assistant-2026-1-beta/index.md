@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.1'
 seo:
+  title: "Bêta Home Assistant 2026.1 – dashboard Home et usages | XAV59213"
   type: NewsArticle
 ---
 La toute première bêta de 2026 est arrivée… en 2025 : la **2026.1.0b0** a été publiée le **29 décembre 2025** au soir, en pleines fêtes. Six bêtas plus tard, le **7 janvier 2026**, elle devenait la version stable. Sur le canal bêta, c’est un cycle calme. Les nouveautés étaient déjà là dès la b0, et les bêtas suivantes ont surtout servi à **corriger les intégrations**.

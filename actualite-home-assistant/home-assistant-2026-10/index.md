@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/10/07/release-202610/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.10/
 tags: [home-assistant, mise-a-jour, 2026.10]
 seo:
+  title: "Home Assistant 2026.10 – nouvelle carte, IA en un clic | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/map-markers.webp

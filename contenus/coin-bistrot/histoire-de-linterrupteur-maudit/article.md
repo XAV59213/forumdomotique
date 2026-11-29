@@ -9,6 +9,8 @@ tags:
   - home-assistant
   - automation
   - histoires
+seo:
+  title: "L’histoire de l’interrupteur maudit – Papa Geek | XAV59213"
 ---
 
 # Quand Papa Geek Essaie de Faire Plaisir à Maman : L’Histoire de l’Interrupteur Maudit

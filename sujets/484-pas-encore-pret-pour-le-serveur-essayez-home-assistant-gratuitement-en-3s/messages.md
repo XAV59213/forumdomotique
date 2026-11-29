@@ -5,6 +5,8 @@ image: /sujets/484-pas-encore-pret-pour-le-serveur-essayez-home-assistant-gratui
 
 date: 2025-11-05
 cover_alt: "Visuel « Tester Home Assistant » avec le logo de la maison et d’un circuit"
+seo:
+  title: "Essayer Home Assistant gratuitement, sans serveur | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/484-pas-encore-pr%C3%AAt-pour-le-serveur-essayez-home%E2%80%AFassistant-gratuitement-en-3s/">Lire et commenter sur Forum Domotique</a></p>
 

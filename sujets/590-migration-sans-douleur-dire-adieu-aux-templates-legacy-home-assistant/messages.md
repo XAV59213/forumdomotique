@@ -3,6 +3,8 @@ title: "Migration sans douleur : dire adieu aux templates legacy Home Assistant"
 description: "J’ai remarqué que beaucoup de personnes galèrent un peu avec la nouvelle façon d’utiliser les templates dans Home Assistant Entre l’ancienne syntaxe…"
 image: /sujets/590-migration-sans-douleur-dire-adieu-aux-templates-legacy-home-assistant/images/og-partage.jpg
 date: 2025-12-06
+seo:
+  title: "Dire adieu aux templates legacy – Home Assistant | XAV59213"
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/590-migration-sans-douleur-dire-adieu-aux-templates-legacy-home-assistant/">Lire et commenter sur Forum Domotique</a></p>

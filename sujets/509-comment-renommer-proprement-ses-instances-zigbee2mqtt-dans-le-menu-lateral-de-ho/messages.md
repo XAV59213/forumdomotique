@@ -5,6 +5,8 @@ image: /sujets/509-comment-renommer-proprement-ses-instances-zigbee2mqtt-dans-le
 date: 2025-11-23
 canonical_url: https://xav59213.github.io/forumdomotique/contenus/coin-bistrot/renommer-instances-zigbee2mqtt/article.html
 sitemap: false
+seo:
+  title: "Renommer ses instances Zigbee2MQTT dans Home Assistant | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/509-comment-renommer-proprement-ses-instances-zigbee2mqtt-dans-le-menu-lat%C3%A9ral-de-home-assistant-et-arr%C3%AAter-davoir-dix-fois-%C2%AB-zigbee2mqtt-%C2%BB-qui-se-battent-en-duel/">Lire et commenter sur Forum Domotique</a></p>
 

@@ -1,6 +1,6 @@
 ---
 title: "Quelle Raspberry PI pendre ?"
-description: "Quelle Raspberry PI pendre ? — Un Raspberry Pi 4 Modèle B - 4GB très bien pour commencer"
+description: "Quelle Raspberry PI pendre ? — Un Raspberry Pi 4 Modèle B - 4GB très bien pour commencer. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-07-04

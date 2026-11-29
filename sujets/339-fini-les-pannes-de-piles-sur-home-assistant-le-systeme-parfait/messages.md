@@ -1,6 +1,6 @@
 ---
 title: "Fini les pannes de piles sur Home Assistant ! Le système PARFAIT"
-description: "Tu peux laisser to: vide si tu veux supprimer le mot \"Batterie\" Sur le code que tu a partagé il y a encore Pile présent"
+description: "Tu peux laisser to: vide si tu veux supprimer le mot \"Batterie\" Sur le code que tu a partagé il y a encore Pile présent. Archive de la vitrine XAV59213."
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2025-10-21

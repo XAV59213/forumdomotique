@@ -1,6 +1,6 @@
 ---
 title: "Hello tt le monde"
-description: "Hello tt le monde. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
+description: "Hello tt le monde. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique. Archive conservée sur la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-06

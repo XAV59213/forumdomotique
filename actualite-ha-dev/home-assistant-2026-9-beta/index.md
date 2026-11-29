@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.9'
 seo:
+  title: "Bêta Home Assistant 2026.9 – Modbus, Soniox et Matter | XAV59213"
   type: NewsArticle
 ---
 De la **2026.9.0b0** (26 août 2026) à la **b9** (2 septembre, quatre heures avant la version finale), ce cycle compte **dix bêtas**. Le 2 septembre, trois bêtas sont publiées en un peu plus de deux heures, avant la sortie de la version stable en fin de journée.

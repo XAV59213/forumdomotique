@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-03-21
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
+seo:
+  title: "Home Assistant Green – 2 ans de retour d’expérience | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/824-home-assistant-green-2-ans-de-retour-dexp%C3%A9rience-erreurs-et-6-conseils-pour-d%C3%A9butants/">Lire et commenter sur Forum Domotique</a></p>
 

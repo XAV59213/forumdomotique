@@ -9,6 +9,8 @@ tags:
   - home-assistant
   - zigbee2mqtt
   - astuces
+seo:
+  title: "Renommer ses instances Zigbee2MQTT – Home Assistant | XAV59213"
 ---
 
 # Comment renommer proprement ses instances Zigbee2MQTT dans le menu latéral de Home Assistant (et arrêter d’avoir dix fois « Zigbee2MQTT » qui se battent en duel)

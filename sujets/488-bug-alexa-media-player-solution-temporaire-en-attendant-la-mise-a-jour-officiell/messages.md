@@ -3,6 +3,8 @@ title: "Bug Alexa Media Player : Solution temporaire en attendant la mise à jou
 description: "Un bug récent affecté le custom component Alexa Media Player dans Home Assistant, empêchant une authentification correcte avec les services Amazon Alexa…"
 image: /sujets/488-bug-alexa-media-player-solution-temporaire-en-attendant-la-mise-a-jour-officiell/images/og-partage.jpg
 date: 2025-11-08
+seo:
+  title: "Bug Alexa Media Player – solution temporaire | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/488-bug-alexa-media-player-solution-temporaire-en-attendant-la-mise-%C3%A0-jour-officielle/">Lire et commenter sur Forum Domotique</a></p>
 

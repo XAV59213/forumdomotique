@@ -1,6 +1,6 @@
 ---
 title: "Automatisation de présence"
-description: "Automatisation de présence — Voici un bout de code que tu peux adapter"
+description: "Automatisation de présence — Voici un bout de code que tu peux adapter. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /sujets/243-automatisation-de-presence/images/og-partage.jpg
 date: 2025-07-03
 ---

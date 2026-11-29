@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/07/01/release-20267/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.7/
 tags: [home-assistant, mise-a-jour, 2026.7]
 seo:
+  title: "Home Assistant 2026.7 – les déclencheurs « par usage » | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/automation-purpose-specific-trigger.webp

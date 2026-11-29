@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-03-21
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
+seo:
+  title: "Capteur température et humidité avec écran | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/830-quel-capteur-temp%C3%A9rature-et-humidit%C3%A9-avec-%C3%A9cran-fiable-et-compatible-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 

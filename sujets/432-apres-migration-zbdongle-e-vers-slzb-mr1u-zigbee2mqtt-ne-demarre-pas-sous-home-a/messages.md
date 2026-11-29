@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-10-21
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
+seo:
+  title: "Migration ZBDongle-E vers SLZB-MR1U – Zigbee2MQTT | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/432-apr%C3%A8s-migration-zbdongle-e-vers-slzb-mr1u-zigbee2mqtt-ne-d%C3%A9marre-pas-sous-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 

@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.5'
 seo:
+  title: "Bêta Home Assistant 2026.5 – la radiofréquence arrive | XAV59213"
   type: NewsArticle
 ---
 Ouverte le **29 avril 2026**, la bêta 2026.5 a d’abord laissé passer cinq jours sans nouvelle version. La **b1** n’est arrivée que le **4 mai**, avec 42 changements d’un coup. Trois autres ont suivi, puis la stable est sortie le **6 mai**. Pour nous, utilisateurs français, c’est le cycle de **Téléinfo** pour lire le Linky en local.

@@ -12,6 +12,8 @@ tags:
   - hacs
 github_repo: freebox_homexa
 pdf: /contenus/guides/guide-utilisateur-freebox-homexa/guide-utilisateur-freebox-homexa.pdf
+seo:
+  title: "Guide utilisateur Freebox Homexa – installation | XAV59213"
 ---
 
 # Guide utilisateur Freebox Homexa : de l’installation à l’utilisation (v28.8.24)

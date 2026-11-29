@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-12-02
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
+seo:
+  title: "Interrupteurs sans fil Legrand 0648 88 – LED rouge | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/374-probl%C3%A8me-interrupteurs-sans-fil-legrand-avec-module-0648-88-plus-dallumage-led-rouge-piles-ou-appairage-perdu/">Lire et commenter sur Forum Domotique</a></p>
 

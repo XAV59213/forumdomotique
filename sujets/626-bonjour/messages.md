@@ -1,6 +1,6 @@
 ---
 title: "Bonjour !"
-description: "Bonjour ! — Avec plaisir, n’hésite pas à créer des posts sur le forum.✌️"
+description: "Bonjour ! — Avec plaisir, n’hésite pas à créer des posts sur le forum.✌️. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-22

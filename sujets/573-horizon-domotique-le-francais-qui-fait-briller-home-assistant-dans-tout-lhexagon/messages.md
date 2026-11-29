@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2025-12-01
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
+seo:
+  title: "Horizon Domotique – Home Assistant en France | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/573-horizon-domotique-le-fran%C3%A7ais-qui-fait-briller-home-assistant-dans-tout-lhexagone-et-au-del%C3%A0/">Lire et commenter sur Forum Domotique</a></p>
 

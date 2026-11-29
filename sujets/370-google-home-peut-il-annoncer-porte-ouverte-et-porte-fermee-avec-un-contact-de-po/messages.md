@@ -1,8 +1,10 @@
 ---
 title: "Google Home peut-il annoncer porte ouverte et porte fermée avec un contact de porte wifi ?"
-description: "Moi J'utilise Alexa, et je suppose que le principe est similaire pour créer une automatisation"
+description: "Moi J'utilise Alexa, et je suppose que le principe est similaire pour créer une automatisation. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /sujets/370-google-home-peut-il-annoncer-porte-ouverte-et-porte-fermee-avec-un-contact-de-po/images/og-partage.jpg
 date: 2025-10-12
+seo:
+  title: "Google Home annonce porte ouverte – contact wifi | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/370-google-home-peut-il-annoncer-porte-ouverte-et-porte-ferm%C3%A9e-avec-un-contact-de-porte-wifi/">Lire et commenter sur Forum Domotique</a></p>
 

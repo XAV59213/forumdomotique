@@ -18,6 +18,7 @@ changelog_url: https://www.home-assistant.io/changelogs/core-2026.2/
 forum_url: https://forumdomotique.com/actualites/home-assistant/home-assistant-20262-la-mise-%C3%A0-jour-de-f%C3%A9vrier-2026-rend-le-dashboard-home-par-d%C3%A9faut-et-lance-la-device-database-r12/
 tags: [home-assistant, mise-a-jour, 2026.2]
 seo:
+  title: "Home Assistant 2026.2 – dashboard Home et Apps | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/new-overview.webp

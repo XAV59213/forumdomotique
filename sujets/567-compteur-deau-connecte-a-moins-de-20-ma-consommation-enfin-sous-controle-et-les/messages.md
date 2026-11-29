@@ -5,6 +5,8 @@ image: /sujets/567-compteur-deau-connecte-a-moins-de-20-ma-consommation-enfin-so
 date: 2025-11-30
 canonical_url: https://xav59213.github.io/forumdomotique/creations/compteur-deau-connecte-moins-de-20-euros/
 sitemap: false
+seo:
+  title: "Compteur d’eau connecté à moins de 20 € – conso | XAV59213"
 ---
 <p class="ha-note">Cette page conserve l’archive du message publié sur le forum. La version relue, avec les photos en local, se trouve dans <a href="{{ '/creations/compteur-deau-connecte-moins-de-20-euros/' | relative_url }}">Mes créations</a>.</p>
 

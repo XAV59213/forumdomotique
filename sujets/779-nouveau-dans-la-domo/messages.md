@@ -1,6 +1,6 @@
 ---
 title: "Nouveau dans la domo"
-description: "Nouveau dans la domo. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
+description: "Nouveau dans la domo. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique. Archive conservée sur la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-02-22

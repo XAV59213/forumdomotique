@@ -43,6 +43,7 @@ tags:
 - canal-dev
 - '2026.12'
 seo:
+  title: "Bêta Home Assistant 2026.12 – volets et multi-appuis | XAV59213"
   type: NewsArticle
 ---
 La bêta de la dernière version de l’année est en cours. La **2026.12.0b0** a été publiée le **25 novembre 2026** au soir, suivie de la **b1** et de la **b2** le **26 novembre**. Les notes de la bêta annoncent la sortie et sa *release party* pour le **2 décembre 2026**. Rien n’est figé : comme le rappellent ces notes, certaines fonctionnalités **peuvent ne pas arriver** dans la version finale, et une intégration annoncée a d’ailleurs déjà été retirée.

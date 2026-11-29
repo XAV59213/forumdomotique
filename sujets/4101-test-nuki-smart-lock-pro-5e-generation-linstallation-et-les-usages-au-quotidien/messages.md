@@ -6,6 +6,8 @@ cover_alt: "Nuki Smart Lock Pro de 5e génération installée à l’intérieur 
 date: 2026-11-26
 canonical_url: https://xav59213.github.io/forumdomotique/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
 sitemap: false
+seo:
+  title: "Test Nuki Smart Lock Pro – installation et usages | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4101-test-nuki-smart-lock-pro-5e-g%C3%A9n%C3%A9ration-linstallation-et-les-usages-au-quotidien/">Lire et commenter sur Forum Domotique</a></p>
 

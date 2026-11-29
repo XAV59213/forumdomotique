@@ -4,6 +4,8 @@ description: "Je suis actuellement en train de déployer une intégration person
 image: /sujets/134-domotiser-la-pompe-et-leclairage-de-piscine-avec-home-assistant-possible-et-comm/images/og-partage.jpg
 date: 2025-05-14
 github_repo: piscinexa
+seo:
+  title: "Pompe et éclairage de piscine – Home Assistant | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/134-domotiser-la-pompe-et-l%C3%A9clairage-de-piscine-avec-home-assistant-possible-et-comment-faire/">Lire et commenter sur Forum Domotique</a></p>
 

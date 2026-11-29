@@ -4,6 +4,8 @@ description: "Mettre un formulaire simple sur Lovelace pour choisir un destinata
 image: /sujets/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lintegration-free-mobile/images/og-partage.jpg
 date: 2025-08-24
 github_repo: freesmsxa
+seo:
+  title: "SMS depuis le dashboard Home Assistant – Free Mobile | XAV59213"
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lint%C3%A9gration-free-mobile-sms-xa/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freesmsxa">Dépôt HACS : Free Mobile SMS XA</a></p>

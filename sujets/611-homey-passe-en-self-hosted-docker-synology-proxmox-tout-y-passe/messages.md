@@ -5,6 +5,8 @@ image: /sujets/611-homey-passe-en-self-hosted-docker-synology-proxmox-tout-y-pas
 
 date: 2025-12-18
 cover_alt: "Visuel officiel Homey self-hosted : mini-PC, Synology et écran de démonstration"
+seo:
+  title: "Homey en self-hosted – Docker, Synology, Proxmox | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/611-homey-passe-en-self-hosted-docker-synology-proxmox-tout-y-passe/">Lire et commenter sur Forum Domotique</a></p>
 

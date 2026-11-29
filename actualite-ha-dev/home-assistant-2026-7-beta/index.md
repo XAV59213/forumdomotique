@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.7'
 seo:
+  title: "Bêta Home Assistant 2026.7 – intégrations retirées | XAV59213"
   type: NewsArticle
 ---
 La **2026.7.0b0** a été publiée le **24 juin 2026**, et la version stable le **1er juillet**, après quatre bêtas correctives. C’est un tournant : les **déclencheurs et conditions par usage** quittent Labs et deviennent la norme. Pendant la bêta, Home Assistant en profite aussi pour faire un grand ménage parmi ses vieilles intégrations.

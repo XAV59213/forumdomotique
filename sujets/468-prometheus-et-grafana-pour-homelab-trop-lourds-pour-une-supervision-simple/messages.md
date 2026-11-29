@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-11-04
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
+seo:
+  title: "Prometheus et Grafana pour homelab – supervision | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/468-prometheus-et-grafana-pour-homelab-trop-lourds-pour-une-supervision-simple/">Lire et commenter sur Forum Domotique</a></p>
 

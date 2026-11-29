@@ -8,6 +8,8 @@ forum_comments: false
 tags:
   - Impression 3D
   - Home Assistant
+seo:
+  title: "Box domotique en impression 3D – Home Assistant | XAV59213"
 ---
 
 # Créer sa box domotique parfaite : de l'impression 3D à la configuration Home Assistant !

@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.11'
 seo:
+  title: "Bêta Home Assistant 2026.11 – le Marketplace arrive | XAV59213"
   type: NewsArticle
 ---
 La **2026.11.0b0** a été publiée le **28 octobre 2026**, et la version stable, « la plus grosse jamais publiée » selon ses notes, le **4 novembre**, après six bêtas correctives. Pour ceux qui publient des intégrations communautaires, comme moi, c’est **le** cycle à suivre : HACS entre dans Home Assistant sous le nom de **Marketplace**.

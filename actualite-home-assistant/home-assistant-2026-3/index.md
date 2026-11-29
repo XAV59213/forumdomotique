@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/03/04/release-20263/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.3/
 tags: [home-assistant, mise-a-jour, 2026.3]
 seo:
+  title: "Home Assistant 2026.3 – aspirateurs par pièce | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/vacuum-area-mapping.webp

@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/01/07/release-20261/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.1/
 tags: [home-assistant, mise-a-jour, 2026.1]
 seo:
+  title: "Home Assistant 2026.1 – le dashboard Home sur mobile | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/home-dashboard-mobile.webp

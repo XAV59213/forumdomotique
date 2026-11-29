@@ -7,6 +7,8 @@ section: actualites
 tags:
   - domotique
   - home-assistant
+seo:
+  title: "Home Assistant 2025.12 – Labs et tableau énergie | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/actualites/home-assistant/home-assistant-2025-12-labs-tableau-de-bord-energie/">Lire et commenter sur Forum Domotique</a></p>
 

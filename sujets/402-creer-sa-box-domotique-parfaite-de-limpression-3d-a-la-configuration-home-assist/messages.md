@@ -5,6 +5,8 @@ image: /sujets/402-creer-sa-box-domotique-parfaite-de-limpression-3d-a-la-config
 date: 2025-09-20
 canonical_url: https://xav59213.github.io/forumdomotique/creations/box-domotique-impression-3d-home-assistant/
 sitemap: false
+seo:
+  title: "Créer sa box domotique en impression 3D | XAV59213"
 ---
 <p class="ha-note">Cette page conserve l’archive du message publié sur le forum. La version relue, avec les photos en local, se trouve dans <a href="{{ '/creations/box-domotique-impression-3d-home-assistant/' | relative_url }}">Mes créations</a>.</p>
 

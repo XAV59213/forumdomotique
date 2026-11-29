@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/04/01/release-20264/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.4/
 tags: [home-assistant, mise-a-jour, 2026.4]
 seo:
+  title: "Home Assistant 2026.4 – l’infrarouge devient natif | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/infrared-proxy.webp

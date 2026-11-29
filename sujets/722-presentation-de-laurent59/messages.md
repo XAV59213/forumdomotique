@@ -1,6 +1,6 @@
 ---
 title: "Présentation de Laurent59"
-description: "Présentation de Laurent59. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
+description: "Présentation de Laurent59. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique. Archive de la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-01-30

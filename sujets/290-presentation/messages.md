@@ -1,6 +1,6 @@
 ---
 title: "Présentation"
-description: "Présentation — sujet dans Présentez-vous — ouvert le 7 août 2025"
+description: "Présentation — sujet dans Présentez-vous — ouvert le 7 août 2025. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-08-07

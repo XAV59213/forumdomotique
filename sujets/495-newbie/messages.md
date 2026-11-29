@@ -1,6 +1,6 @@
 ---
 title: "Newbie"
-description: "Newbie. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
+description: "Newbie. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-19

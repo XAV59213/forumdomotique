@@ -1,6 +1,6 @@
 ---
 title: "presentation"
-description: "presentation — Désoler du retard je remonte le temps au fur a mesure 😅"
+description: "presentation — Désoler du retard je remonte le temps au fur a mesure 😅. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-04

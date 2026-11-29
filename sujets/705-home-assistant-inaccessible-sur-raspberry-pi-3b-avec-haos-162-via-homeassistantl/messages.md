@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-01-22
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
+seo:
+  title: "Home Assistant inaccessible sur Raspberry Pi 3B+ | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/705-home-assistant-inaccessible-sur-raspberry-pi-3b-avec-haos-162-via-homeassistantlocal81234357-led-rj45-ne-clignote-pas/">Lire et commenter sur Forum Domotique</a></p>
 

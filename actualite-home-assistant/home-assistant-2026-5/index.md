@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/05/06/release-20265/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.5/
 tags: [home-assistant, mise-a-jour, 2026.5]
 seo:
+  title: "Home Assistant 2026.5 – radiofréquence et Téléinfo | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/rf-config-flow.webp

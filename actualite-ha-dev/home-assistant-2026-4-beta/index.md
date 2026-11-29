@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.4'
 seo:
+  title: "Bêta Home Assistant 2026.4 – l’infrarouge natif | XAV59213"
   type: NewsArticle
 ---
 **Onze bêtas**, de la **2026.4.0b0** (25 mars 2026) à la **b10** (1er avril, deux heures avant la version finale) : c’est le cycle le plus agité de 2026. Cette agitation s’explique : la bêta servait à construire, presque au jour le jour, la famille des **déclencheurs et conditions multi-domaines** (porte, fenêtre, mouvement, batterie, vanne, minuteur, calendrier…), en même temps que l’**infrarouge natif**.

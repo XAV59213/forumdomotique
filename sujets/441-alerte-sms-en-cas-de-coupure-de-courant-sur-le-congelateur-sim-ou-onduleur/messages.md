@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-10-11
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
+seo:
+  title: "Alerte SMS coupure de courant – SIM ou onduleur | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/441-alerte-sms-en-cas-de-coupure-de-courant-sur-le-cong%C3%A9lateur-sim-ou-onduleur/">Lire et commenter sur Forum Domotique</a></p>
 

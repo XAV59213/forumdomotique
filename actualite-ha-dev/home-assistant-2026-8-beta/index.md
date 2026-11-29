@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.8'
 seo:
+  title: "Bêta Home Assistant 2026.8 – adieu le « :8123 » | XAV59213"
   type: NewsArticle
 ---
 Avec **228 changements** répartis sur six bêtas, du **29 juillet** au **5 août 2026**, la 2026.8 est l’un des cycles bêta les plus chargés de l’année. Deux sujets le dominent : la **configuration du serveur web** qui passe dans l’interface (et la fin du « :8123 » pour les nouvelles installations Home Assistant OS), et une vaste réparation du **registre des appareils**.

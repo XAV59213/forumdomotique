@@ -3,6 +3,8 @@ title: "HA-Animated-cards : quand votre dashboard Home Assistant prend enfin vie
 description: "Il y a des projets qui arrivent au bon moment. Vous savez, ces moments où on regarde son dashboard Home Assistant, on voit qu’il fait parfaitement le job…"
 image: /sujets/678-ha-animated-cards-quand-votre-dashboard-home-assistant-prend-enfin-vie/images/og-partage.jpg
 date: 2026-01-11
+seo:
+  title: "HA-Animated-cards – un dashboard qui prend vie | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/678-ha-animated-cards-quand-votre-dashboard-home-assistant-prend-enfin-vie/">Lire et commenter sur Forum Domotique</a></p>
 

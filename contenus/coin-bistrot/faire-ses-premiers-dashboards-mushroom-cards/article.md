@@ -10,6 +10,8 @@ tags:
   - mushroom
   - dashboards
   - histoires
+seo:
+  title: "Premiers dashboards Mushroom Cards – Home Assistant | XAV59213"
 ---
 
 # Faire ses premiers dashboards vraiment sympas avec Mushroom Cards : mon retour après plusieurs mois d’utilisation intensive sur Home Assistant

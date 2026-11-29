@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/divers.jpg
 
 date: 2025-06-26
 cover_alt: "Vignette de rubrique Divers — XAV59213, Forum Domotique"
+seo:
+  title: "Anémomètre pour remonter un store banne | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/236-installation-an%C3%A9mom%C3%A8tre-pour-d%C3%A9clencher-la-remont%C3%A9-dun-store-banne/">Lire et commenter sur Forum Domotique</a></p>
 

@@ -5,6 +5,8 @@ image: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-pa
 date: 2026-11-20
 github_repo: phase_lune
 pdf: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/integration-phase_lune.pdf
+seo:
+  title: "Phase de la Lune – intégration Home Assistant | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4094-%F0%9F%8C%99-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/phase_lune">Dépôt HACS : Phase de la Lune</a></p>
 

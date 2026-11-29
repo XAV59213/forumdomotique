@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.3'
 seo:
+  title: "Bêta Home Assistant 2026.3 – aspirateurs par pièce | XAV59213"
   type: NewsArticle
 ---
 La bêta **2026.3.0b0** a été publiée le **25 février 2026**, et la version stable est sortie le **4 mars**, après cinq bêtas. C’est un cycle très « robot aspirateur » : le **nettoyage par pièce** a été ajusté d’une bêta à l’autre. Un autre changement, plus discret, compte beaucoup pour les testeurs : le **mode de récupération** en cas de retour à une version antérieure.

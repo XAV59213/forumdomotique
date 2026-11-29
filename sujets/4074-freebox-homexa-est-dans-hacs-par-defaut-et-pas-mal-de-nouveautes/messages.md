@@ -5,6 +5,8 @@ image: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouvea
 date: 2026-11-02
 github_repo: freebox_homexa
 pdf: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/integration-freebox_homexa.pdf
+seo:
+  title: "Freebox Homexa dans HACS par défaut – nouveautés | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4074-freebox-homexa-est-dans-hacs-par-d%C3%A9faut-%F0%9F%8E%89-et-pas-mal-de-nouveaut%C3%A9s/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freebox_homexa">Dépôt HACS : Freebox Homexa</a></p>
 

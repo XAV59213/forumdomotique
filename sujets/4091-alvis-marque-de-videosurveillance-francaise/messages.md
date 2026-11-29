@@ -1,11 +1,11 @@
 ---
 title: "Alvis : marque de vidéosurveillance française"
-description: "Alvis : marque de vidéosurveillance française — sujet dans Présentez-vous — réponse de XAV59213 le 22 novembre 2026"
+description: "Alvis : marque de vidéosurveillance française — sujet dans Présentez-vous — réponse de XAV59213 le 22 novembre 2026. Archive conservée sur la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2026-11-22
 seo:
-  title: "Alvis : marque de vidéosurveillance française (sujet 4091) | XAV59213"
+  title: "Alvis : vidéosurveillance française (sujet 4091) | XAV59213"
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4091-alvis-marque-de-vid%C3%A9osurveillance-fran%C3%A7aise/">Lire et commenter sur Forum Domotique</a></p>

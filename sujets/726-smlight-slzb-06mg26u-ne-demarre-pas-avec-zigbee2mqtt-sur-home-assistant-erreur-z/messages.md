@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-30
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
+seo:
+  title: "SLZB-06Mg26U ne démarre pas – Zigbee2MQTT | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/726-smlight-slzb-06mg26u-ne-d%C3%A9marre-pas-avec-zigbee2mqtt-sur-home-assistant-erreur-zigbee-herdsman/">Lire et commenter sur Forum Domotique</a></p>
 

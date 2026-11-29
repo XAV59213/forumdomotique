@@ -5,6 +5,8 @@ image: /sujets/481-aide-cablage-relais-ajax-contact-sec-pour-porte-de-garage-dou
 
 date: 2025-11-04
 cover_alt: "Schéma de raccordement d’un connecteur de portail, bornes 1 à 6 (contacts et alimentation)"
+seo:
+  title: "Relais Ajax contact sec – porte de garage NO/NC | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/481-aide-c%C3%A2blage-relais-ajax-contact-sec-pour-porte-de-garage-double-appui-et-choix-nonc/">Lire et commenter sur Forum Domotique</a></p>
 

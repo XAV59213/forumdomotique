@@ -1,6 +1,6 @@
 ---
 title: "Bonjour à toutes et tous"
-description: "Bonjour à toutes et tous. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
+description: "Bonjour à toutes et tous. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique. Archive conservée sur la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-08-07

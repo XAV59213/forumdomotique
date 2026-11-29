@@ -5,6 +5,8 @@ image: /sujets/618-comment-ajouter-la-musique-stockee-sur-le-disque-dur-de-votre
 date: 2025-12-21
 canonical_url: https://xav59213.github.io/forumdomotique/contenus/guides/freebox-smb-music-assistant/article.html
 sitemap: false
+seo:
+  title: "Musique de la Freebox dans Music Assistant | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/618-comment-ajouter-la-musique-stock%C3%A9e-sur-le-disque-dur-de-votre-freebox-%C3%A0-music-assistant-via-partage-smb/">Lire et commenter sur Forum Domotique</a></p>
 

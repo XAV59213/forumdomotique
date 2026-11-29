@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2026-01-03
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
+seo:
+  title: "SLZB-06 SMLight – interface Zigbee2MQTT absente | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/649-slzb-06-smlight-interface-zigbee2mqtt-absente-apr%C3%A8s-installation-probl%C3%A8me-mqttport-s%C3%A9rie/">Lire et commenter sur Forum Domotique</a></p>
 

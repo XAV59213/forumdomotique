@@ -5,6 +5,8 @@ image: /sujets/732-comment-demonter-la-cle-sonoff-pmg24-et-la-mettre-en-mode-app
 
 date: 2026-02-01
 cover_alt: "Clé USB Zigbee Sonoff PMG24 avec son antenne, posée sur un tapis de bureau"
+seo:
+  title: "Démonter la clé Sonoff PMG24 – mode appairage | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/732-comment-d%C3%A9monter-la-cl%C3%A9-sonoff-pmg24-et-la-mettre-en-mode-appairage-zigbee/">Lire et commenter sur Forum Domotique</a></p>
 

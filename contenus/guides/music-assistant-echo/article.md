@@ -14,6 +14,8 @@ tags:
   - echo
 forum_comments: false
 pdf: /contenus/guides/music-assistant-echo/music-assistant-echo.pdf
+seo:
+  title: "Music Assistant sur Echo Dot et Echo Show – MP3 | XAV59213"
 ---
 
 # Installer Music Assistant dans Home Assistant, et le faire jouer sur les Echo Dot et Echo Show

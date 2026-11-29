@@ -11,6 +11,7 @@ tags:
   - zigbee
   - smlight
 seo:
+  title: "SLZB-OS v3.4.6 – version stable SMLIGHT | XAV59213"
   type: NewsArticle
 related:
   - /contenus/tests/test-slzb-mr4u-coordinateur-zigbee-thread-matter/article.html

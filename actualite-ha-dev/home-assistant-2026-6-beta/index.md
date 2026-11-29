@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.6'
 seo:
+  title: "Bêta Home Assistant 2026.6 – MQTT 5 et zones | XAV59213"
   type: NewsArticle
 ---
 La **2026.6.0b0** a été publiée le **27 mai 2026**, puis la **b1** le **1er juin** avec **82 changements**, le plus gros lot d’une seule bêta du premier semestre. La version finale est sortie le **3 juin**. Ce cycle compte surtout pour ceux qui utilisent **MQTT** et les **zones**.

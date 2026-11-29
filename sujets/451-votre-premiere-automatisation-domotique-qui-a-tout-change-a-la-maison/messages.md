@@ -5,6 +5,8 @@ image: /sujets/451-votre-premiere-automatisation-domotique-qui-a-tout-change-a-l
 
 date: 2025-10-19
 cover_alt: "Fenêtre beige avec volets blancs motorisés, ouverts sur une façade crépie"
+seo:
+  title: "La première automatisation qui a tout changé | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/451-votre-premi%C3%A8re-automatisation-domotique-qui-a-tout-chang%C3%A9-%C3%A0-la-maison/">Lire et commenter sur Forum Domotique</a></p>
 

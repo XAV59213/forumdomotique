@@ -10,6 +10,8 @@ tags:
   - ESPHome
   - Home Assistant
   - Eau
+seo:
+  title: "Compteur d’eau connecté à moins de 20 € – fuites | XAV59213"
 ---
 
 # Compteur d’eau connecté à moins de 20 € : ma consommation enfin sous contrôle (et les fuites plus jamais une surprise)

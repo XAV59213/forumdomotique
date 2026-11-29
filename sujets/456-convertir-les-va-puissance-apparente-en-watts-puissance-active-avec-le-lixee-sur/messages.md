@@ -3,6 +3,8 @@ title: "Convertir les VA (Puissance apparente) en Watts (Puissance active) avec 
 description: "Le module Lixee (via le capteur sensor.linky papp) te donne la puissance apparente en VA Mais dans les dashboards Énergie, on veut des Watts (puissance…"
 image: /sujets/456-convertir-les-va-puissance-apparente-en-watts-puissance-active-avec-le-lixee-sur/images/og-partage.jpg
 date: 2025-10-21
+seo:
+  title: "Convertir les VA en watts – Lixee et Home Assistant | XAV59213"
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/456-convertir-les-va-puissance-apparente-en-watts-puissance-active-avec-le-lixee-sur-home-assistant/">Lire et commenter sur Forum Domotique</a></p>

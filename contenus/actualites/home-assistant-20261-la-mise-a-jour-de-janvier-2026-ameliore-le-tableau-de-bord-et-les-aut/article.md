@@ -9,6 +9,8 @@ tags:
   - domotique
   - home-assistant
 sitemap: false
+seo:
+  title: "Home Assistant 2026.1 – la mise à jour de janvier | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/actualites/home-assistant/home-assistant-20261-la-mise-%C3%A0-jour-de-janvier-2026-am%C3%A9liore-le-tableau-de-bord-et-les-automatisations-r11/">Lire et commenter sur Forum Domotique</a></p>
 

@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/09/02/release-20269/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.9/
 tags: [home-assistant, mise-a-jour, 2026.9]
 seo:
+  title: "Home Assistant 2026.9 – Modbus, Activité et Matter | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/security-dashboard-favorites.webp

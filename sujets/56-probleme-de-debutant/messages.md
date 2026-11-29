@@ -1,6 +1,6 @@
 ---
 title: "Problème de débutant..."
-description: "Si tu est chez free tu peux les ajouter sur freebox home et reconnu via mon intégration"
+description: "Si tu est chez free tu peux les ajouter sur freebox home et reconnu via mon intégration. Message archivé sur la vitrine XAV59213 de Forum Domotique."
 image: /sujets/56-probleme-de-debutant/images/og-partage.jpg
 date: 2025-05-23
 ---

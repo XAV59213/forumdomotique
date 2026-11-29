@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/08/05/release-20268/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.8/
 tags: [home-assistant, mise-a-jour, 2026.8]
 seo:
+  title: "Home Assistant 2026.8 – adieu le « :8123 » | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/web-server-settings.webp

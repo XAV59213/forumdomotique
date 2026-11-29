@@ -1,11 +1,13 @@
 ---
 title: "Home Assistant 2026.12 (bêta) : un dialogue de volets qu’on attrape, des boutons multi-appuis et Home Assistant Link"
-description: "La bêta Home Assistant 2026.12 : un dialogue de volets qu’on attrape, des boutons multi-appuis, Home Assistant Link, et les volets Freebox dans l’intégration officielle."
+description: "La bêta Home Assistant 2026.12 : dialogue de volets qu’on attrape, boutons multi-appuis, Home Assistant Link et volets Freebox dans l’intégration officielle."
 image: /actualite-ha-dev/home-assistant-2026-12-beta/images/cover.png
 cover_alt: "Couverture : la bêta de Home Assistant 2026.12, décembre 2026"
 date: 2026-11-26
 canonical_url: https://xav59213.github.io/forumdomotique/actualite-ha-dev/home-assistant-2026-12-beta/
 sitemap: false
+seo:
+  title: "Bêta Home Assistant 2026.12 – volets et HA Link | XAV59213"
 ---
 
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4102-home-assistant-202612-b%C3%AAta-un-dialogue-de-volets-quon-attrape-des-boutons-multi-appuis-et-home-assistant-link/">Lire et commenter sur Forum Domotique</a></p>

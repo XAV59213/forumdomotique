@@ -5,6 +5,8 @@ image: /sujets/670-robots-tondeuses-les-nouveautes-navimow-au-ces-2026-ca-devien
 
 date: 2026-01-10
 cover_alt: "Gamme de robots tondeuses Navimow présentés sur un stand au CES 2026"
+seo:
+  title: "Robots tondeuses Navimow – nouveautés du CES | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/670-robots-tondeuses-les-nouveaut%C3%A9s-navimow-au-ces-2026-%C3%A7a-devient-vraiment-s%C3%A9rieux/">Lire et commenter sur Forum Domotique</a></p>
 

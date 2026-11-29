@@ -13,6 +13,8 @@ tags:
   - raspberry-pi
   - impression-3d
 pdf: /contenus/guides/connecter-imprimante-3d-home-assistant-octoprint/connecter-imprimante-3d-home-assistant-octoprint.pdf
+seo:
+  title: "Imprimante 3D dans Home Assistant – OctoPrint | XAV59213"
 ---
 
 # Connecter son imprimante 3D à Home Assistant avec OctoPrint sur Raspberry Pi : mon retour d’expérience

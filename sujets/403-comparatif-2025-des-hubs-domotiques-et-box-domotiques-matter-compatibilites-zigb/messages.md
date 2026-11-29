@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-09-20
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
+seo:
+  title: "Comparatif des box domotiques – Matter, Zigbee, Z-Wave | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/403-comparatif-2025-des-hubs-domotiques-et-box-domotiques-matter-compatibilit%C3%A9s-zigbeez-wavethread-prix-et-conseils/">Lire et commenter sur Forum Domotique</a></p>
 

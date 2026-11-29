@@ -1,6 +1,6 @@
 ---
 title: "2026 🎉🕺🫣"
-description: "2026 🎉🕺🫣. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique."
+description: "2026 🎉🕺🫣. Publication de XAV59213 sur Forum Domotique, à propos de Home Assistant et de la domotique. Archive du forum conservée sur la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-31

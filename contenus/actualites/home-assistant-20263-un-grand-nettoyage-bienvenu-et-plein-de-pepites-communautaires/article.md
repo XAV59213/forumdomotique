@@ -9,6 +9,8 @@ tags:
   - domotique
   - home-assistant
 sitemap: false
+seo:
+  title: "Home Assistant 2026.3 – un grand nettoyage bienvenu | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/actualites/home-assistant/home-assistant-20263-un-grand-nettoyage-bienvenu-et-plein-de-p%C3%A9pites-communautaires-r13/">Lire et commenter sur Forum Domotique</a></p>
 

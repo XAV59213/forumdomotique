@@ -17,6 +17,7 @@ release_url: https://www.home-assistant.io/blog/2026/06/03/release-20266/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.6/
 tags: [home-assistant, mise-a-jour, 2026.6]
 seo:
+  title: "Home Assistant 2026.6 – sélecteur de cartes et tests | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/new-card-picker.webp

@@ -14,6 +14,8 @@ tags:
   - smb
 forum_comments: false
 pdf: /contenus/guides/freebox-smb-music-assistant/freebox-smb-music-assistant.pdf
+seo:
+  title: "Musique de la Freebox dans Music Assistant – SMB | XAV59213"
 ---
 
 # Comment ajouter la musique stockée sur le disque dur de votre Freebox à Music Assistant via partage SMB

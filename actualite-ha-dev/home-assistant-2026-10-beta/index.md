@@ -21,6 +21,7 @@ tags:
 - canal-dev
 - '2026.10'
 seo:
+  title: "Bêta Home Assistant 2026.10 – correctifs Freebox | XAV59213"
   type: NewsArticle
 ---
 La **2026.10.0b0** a été publiée le **30 septembre 2026**. Comme en mai, la b1 s’est fait attendre jusqu’au **5 octobre**, avec 67 changements. La suite a été très rapide : entre minuit et 17 h 30 le **7 octobre**, le jour de la sortie, **cinq bêtas** (b3 à b7) se sont succédé. Pour les utilisateurs Freebox, la b4 est celle qui compte.

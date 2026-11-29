@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/zigbee.jpg
 
 date: 2025-12-19
 cover_alt: "Vignette de rubrique Zigbee — XAV59213, Forum Domotique"
+seo:
+  title: "Module Zigbee 2 contacts secs – volets Nice TTBUS | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/613-quel-module-zigbee-230-v-%C3%A0-2-contacts-secs-pour-volets-roulants-nice-radio-ttbus-compatible-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 

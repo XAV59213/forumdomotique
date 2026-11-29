@@ -18,6 +18,7 @@ release_url: https://www.home-assistant.io/blog/2026/11/04/release-202611/
 changelog_url: https://www.home-assistant.io/changelogs/core-2026.11/
 tags: [home-assistant, mise-a-jour, 2026.11, hacs, marketplace]
 seo:
+  title: "Home Assistant 2026.11 – HACS devient le Marketplace | XAV59213"
   type: NewsArticle
 gallery:
   - src: images/marketplace-settings.webp

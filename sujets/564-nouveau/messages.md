@@ -1,6 +1,6 @@
 ---
 title: "Nouveau"
-description: "bienvenue à toi et à toute ton expérience. Ce sera un plaisir d’échanger et de t’orienter dans tes choix"
+description: "bienvenue à toi et à toute ton expérience. Ce sera un plaisir d’échanger et de t’orienter dans tes choix. Archive du forum conservée sur la vitrine XAV59213."
 image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-11-30
