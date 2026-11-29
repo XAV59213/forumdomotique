@@ -25,7 +25,7 @@ Chaque sujet se trouve dans un dossier, avec un fichier Markdown (`messages.md`)
 
 ## Contenu
 
-- **385 messages** de forum, répartis dans **214 sujets** (dont **50 sujets ouverts par XAV59213**)
+- **391 messages** de forum, répartis dans **220 sujets** (dont **55 sujets ouverts par XAV59213**)
 - **10 articles** rédigés par XAV59213 (actualités, guides et tests), avec ses commentaires éventuels
 - **2 articles d’autres auteurs** sur lesquels il a commenté (commentaires uniquement)
 - Le texte **[À propos](apropos-de-moi.md)** (`/a-propos/`)
