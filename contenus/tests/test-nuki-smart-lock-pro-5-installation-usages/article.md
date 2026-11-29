@@ -40,6 +40,8 @@ seo:
 
 {% include product-meta.html %}
 
+<p class="ha-note" role="note">Produit offert par Nuki pour ce test, avis indépendant. Les liens vers la boutique Nuki ne sont pas des liens affiliés. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos du matériel Nuki" tabindex="0">
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>

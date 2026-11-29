@@ -80,6 +80,8 @@ Cela faisait des années que je regardais ma facture d’eau arriver tous les si
 
 Un soir, en scrollant les forums, je tombe sur un sujet où un gars explique qu’avec un débitmètre à 9 € et un ESP32 on peut suivre sa conso en temps réel dans Home Assistant, et surtout la voir apparaître directement dans le dashboard Énergie. Je me suis dit : si ça marche vraiment, c’est le projet le plus rentable de toute ma vie domotique. Trois semaines plus tard le colis AliExpress arrive, et je me lance…
 
+**Lien affilié d’un tiers.** Les liens AliExpress du capteur de débit et de la sonde de température peuvent verser une commission à un tiers, pas à moi ni au Forum Domotique. Le prix reste le même pour vous. Détail : [mentions légales et transparence]({{ '/mentions-legales/' | relative_url }}).
+
 Capteur de débit YF-B6 : [https://fr.aliexpress.com](https://fr.aliexpress.com/item/1005007272043498.html?aff_fcid=8a37210562f44b7eaba2ccc877648d6a-1764611022455-02886-_c3Mch87h&tt=CPS_NORMAL&aff_fsk=_c3Mch87h&aff_platform=shareComponent-detail&sk=_c3Mch87h&aff_trace_key=8a37210562f44b7eaba2ccc877648d6a-1764611022455-02886-_c3Mch87h&terminal_id=8506d2f27c78403fb5d3c198fe1b8d0d&afSmartRedirect=y)
 
 Sonde T° DS18B20 (20x7.5x3.6 Head) : [https://fr.aliexpress.com/](https://fr.aliexpress.com/item/1005005488542048.html?aff_fcid=6aa8a09d290d4041b8f26125b8609ef7-1764610991776-08334-_c4PKbJ2P&tt=CPS_NORMAL&aff_fsk=_c4PKbJ2P&aff_platform=shareComponent-detail&sk=_c4PKbJ2P&aff_trace_key=6aa8a09d290d4041b8f26125b8609ef7-1764610991776-08334-_c4PKbJ2P&terminal_id=8506d2f27c78403fb5d3c198fe1b8d0d&afSmartRedirect=y)
@@ -311,6 +313,8 @@ Et comme je l’avais déjà dit à [@CedricMD](https://forumdomotique.com/profi
 > C'est comme l'énergie électrique, le fait d'avoir un oeil en "permanence" sur la consommation on arrive à modifier ça manière de faire. Éteindre certains appareils, des appareils en veilles inutilement, etc...
 >
 > Dis-moi [@XAV59213](https://forumdomotique.com/profile/106-xav59213/) où as-tu déniché ce petit boîtier pour le ESP32 ? 😉
+
+*Lien affilié d’un tiers, sans surcoût pour vous.*
 
 Capteur de débit YF-B6 : [https://s.click.aliexpress.com/e/_c3M...](https://fr.aliexpress.com/item/1005007272043498.html?aff_fcid=8a37210562f44b7eaba2ccc877648d6a-1764611022455-02886-_c3Mch87h&tt=CPS_NORMAL&aff_fsk=_c3Mch87h&aff_platform=shareComponent-detail&sk=_c3Mch87h&aff_trace_key=8a37210562f44b7eaba2ccc877648d6a-1764611022455-02886-_c3Mch87h&terminal_id=8506d2f27c78403fb5d3c198fe1b8d0d&afSmartRedirect=y)
 

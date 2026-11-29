@@ -19,6 +19,9 @@ seo:
 
 {% include product-meta.html %}
 
+<p class="ha-note" role="note">Produit offert par Jack, du Forum Domotique, pour ce test, avis indépendant.</p>
+<p class="ha-note" role="note"><strong>Lien affilié.</strong> Le Forum Domotique touche une commission, sans surcoût pour vous. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos de l’article (16)" tabindex="0">
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
@@ -173,9 +176,7 @@ Depuis deux semaines, il tourne chez moi en complément de mon coordinateur prin
 
 ### 🔗 Envie d'acheter ce produit ?
 
-Vous pouvez soutenir le forum en passant par nos liens affiliés 👇  
-**Cela ne vous coûte jamais plus cher !**  
-*Le prix reste exactement le même pour vous, mais nous recevons une petite commission qui aide à faire vivre la communauté 💜*
+**Lien affilié :** le Forum Domotique touche une commission, sans surcoût pour vous.
 
 [![Domadoo](images/logo_domadoo.png)
 <!-- source : https://forumdomotique.com/uploads/pages_media/logo_domadoo.png -->

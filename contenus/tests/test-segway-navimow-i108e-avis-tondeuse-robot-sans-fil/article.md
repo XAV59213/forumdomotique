@@ -19,6 +19,9 @@ seo:
 
 {% include product-meta.html %}
 
+<p class="ha-note" role="note">Produit gagné lors d’un jeu concours organisé par Maison Domotique, avis indépendant.</p>
+<p class="ha-note" role="note"><strong>Lien affilié.</strong> Le Forum Domotique touche une commission, sans surcoût pour vous. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos de l’article (16)" tabindex="0">
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
@@ -173,9 +176,7 @@ Après avoir remporté ce robot via un concours, j'avais envie de voir ce que do
 
 ### 🔗 Envie d'acheter ce produit ?
 
-Vous pouvez soutenir le forum en passant par nos liens affiliés 👇  
-**Cela ne vous coûte jamais plus cher !**  
-*Le prix reste exactement le même pour vous, mais nous recevons une petite commission qui aide à faire vivre la communauté 💜*
+**Lien affilié :** le Forum Domotique touche une commission, sans surcoût pour vous.
 
 [![Amazon](images/logo_amazon.png)
 <!-- source : https://forumdomotique.com/uploads/pages_media/logo_amazon.png -->
@@ -297,4 +298,4 @@ L'arrivée de l'intégration officielle Home Assistant via le dépôt NavimowHA 
 
 Je le recommande à ceux qui veulent se débarrasser définitivement du câble périmétrique, qui ont un terrain dégagé en hauteur et pas trop complexe, et qui apprécient une vraie intégration dans leur écosystème domotique. Les propriétaires de très grands terrains au-delà de 1500 m², de jardins très accidentés avec de multiples obstacles fixes, ou ceux qui vivent sous une canopée dense limitant le signal satellite iront probablement regarder du côté des modèles LiDAR ou des solutions filaires plus éprouvées.
 
-Pour tous les autres, [**avec un budget autour de 800 euros en promotion contre près de 1 000 euros au lancement**](https://amzn.to/4clOg6z), le Navimow i108E coche beaucoup de cases sans compromis majeur. Et son intégration officielle dans Home Assistant le rend particulièrement pertinent pour la communauté ForumDomotique.
+Pour tous les autres, [**avec un budget autour de 800 euros en promotion contre près de 1 000 euros au lancement**](https://amzn.to/4clOg6z), le Navimow i108E coche beaucoup de cases sans compromis majeur. *(Lien affilié : le Forum Domotique touche une commission, sans surcoût pour vous.)* Et son intégration officielle dans Home Assistant le rend particulièrement pertinent pour la communauté ForumDomotique.

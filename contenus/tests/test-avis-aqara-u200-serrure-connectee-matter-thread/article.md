@@ -19,6 +19,9 @@ seo:
 
 {% include product-meta.html %}
 
+<p class="ha-note" role="note">Produit offert par Aqara pour ce test, avis indépendant.</p>
+<p class="ha-note" role="note"><strong>Lien affilié.</strong> Le Forum Domotique touche une commission, sans surcoût pour vous. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos de l’article (16)" tabindex="0">
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
@@ -179,9 +182,7 @@ Voyons donc ce que vaut réellement la Aqara U200 **en conditions réelles**, un
 
 ### 🔗 Envie d'acheter ce produit ?
 
-Vous pouvez soutenir le forum en passant par nos liens affiliés 👇  
-**Cela ne vous coûte jamais plus cher !**  
-*Le prix reste exactement le même pour vous, mais nous recevons une petite commission qui aide à faire vivre la communauté 💜*
+**Lien affilié :** le Forum Domotique touche une commission, sans surcoût pour vous.
 
 [![Domadoo](images/logo_domadoo.png)
 <!-- source : https://forumdomotique.com/uploads/pages_media/logo_domadoo.png -->
@@ -363,6 +364,8 @@ Au quotidien, la serrure s’intègre naturellement dans la routine familiale, s
 ## Verdict
 
 Après plusieurs semaines d’utilisation, la Aqara U200 a trouvé sa place définitive sur ma porte d’entrée. Elle s’adresse à ceux qui recherchent une serrure retrofit fiable, Matter-native, et réellement pensée pour une intégration avancée dans Home Assistant avec un réseau Thread solide.
+
+*Lien affilié : le Forum Domotique touche une commission, sans surcoût pour vous.*
 
 L’ensemble prend tout son sens lorsqu’on l’associe au [**cylindre Aqara**](https://www.domadoo.fr/fr/accessoires-electriques/8704-aqara-cylindre-ajustable-pour-smart-lock-u200.html?domid=101), présenté plus haut dans l’article, et proposé séparément.
 

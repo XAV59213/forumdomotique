@@ -87,6 +87,8 @@ Je suis un débutant en la matière sur la 3D, mais grâce à un tuto ultra clai
 
 Pas besoin d'être ingénieur, tout est dispo sur Amazon, AliExpress ou Kubii. J'ai mis des liens directs pour simplifier.
 
+**Liens affiliés d’un tiers.** Plusieurs liens de ce tableau (Amazon, AliExpress, et le code Kubii) peuvent verser une commission à un tiers, pas à moi ni au Forum Domotique. Le prix reste le même pour vous. Détail : [mentions légales et transparence]({{ '/mentions-legales/' | relative_url }}).
+
 | Composant | Description | Lien / Prix Approx. | Pourquoi ? |
 | --- | --- | --- | --- |
 | **Raspberry Pi 4 (4Go ou 8Go)** | Le cerveau de la box. Prenez un kit starter pour avoir tout inclus. | [Kit 4Go chez Kubii (code ABREGE-MAKE pour -5%)](https://www.kubii.com/fr/kits-nano-ordinateurs/3011-starter-kit-raspberry-pi4-4gb-3272496302112.html) ~60€ | Puissant pour HA, tourne 24/7 sans broncher. |
