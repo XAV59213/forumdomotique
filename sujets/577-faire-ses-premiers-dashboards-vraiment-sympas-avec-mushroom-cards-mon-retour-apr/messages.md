@@ -5,6 +5,8 @@ image: /sujets/577-faire-ses-premiers-dashboards-vraiment-sympas-avec-mushroom-c
 date: 2025-12-01
 canonical_url: https://xav59213.github.io/forumdomotique/contenus/coin-bistrot/faire-ses-premiers-dashboards-mushroom-cards/article.html
 sitemap: false
+seo:
+  title: "Premiers dashboards Mushroom Cards – retour | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/577-faire-ses-premiers-dashboards-vraiment-sympas-avec-mushroom-cards-mon-retour-apr%C3%A8s-plusieurs-mois-dutilisation-intensive-sur-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 
@@ -112,7 +114,7 @@ Mushroom, c’est l’œuvre de **piitaya** sur GitHub, un développeur qui a vi
 
 Pour installer Mushroom, il faut passer par **HACS**, c’est incontournable. Si vous n’avez pas encore HACS, faites-le maintenant, vous allez gagner des années de vie. Une fois HACS en place, on va dans la section Frontend, on cherche « Mushroom », on clique sur Install. On redémarre Home Assistant (ou on recharge les ressources), et c’est tout. Aucune dépendance compliquée, aucun custom-component qui casse à chaque mise à jour. C’est propre, c’est stable, et ça fait plaisir.
 
-# Installer HACS en 2025 : L’OPTION A PUR JUS (la seule qui compte, 100 % sans terminal, testée 50 fois cette semaine)
+## Installer HACS en 2025 : L’OPTION A PUR JUS (la seule qui compte, 100 % sans terminal, testée 50 fois cette semaine)
 
 Titre : **Tu vas avoir HACS en 6 minutes chrono, même si tu pleures devant un invite de commandes.**
 
@@ -152,7 +154,7 @@ C’est terminé. T’as HACS. T’es un sorcier maintenant.
 
 Ensuite il faut charger le thème Mushroom officiel (ou un dérivé comme Mushroom Dark Red que j’utilise personnellement). Là encore, deux clics dans les paramètres de profil > Thèmes > Add theme, on colle le YAML fourni sur le repo GitHub, on rafraîchit, et on a déjà une interface qui fait beaucoup plus moderne rien qu’avec les couleurs et les coins arrondis. Une petite astuce que j’ai apprise récemment : pour activer les animations fluides sur les icônes, ajoutez simplement use_entity_picture: true dans votre configuration globale du thème. Ça rend les transitions d’état (comme une lumière qui s’allume) beaucoup plus vivantes, sans impact sur les performances.
 
-# Télécharger et installer Mushroom Cards : tout ce qu’il faut savoir avant de se lancer
+## Télécharger et installer Mushroom Cards : tout ce qu’il faut savoir avant de se lancer
 
 Maintenant que vous avez vu à quoi ressemble un dashboard Mushroom et que l’envie vous démange, on passe à l’étape concrète : comment mettre les mains dans le cambouis sans perdre trois heures à chercher pourquoi ça ne marche pas. Oui, il y a bien quelque chose à télécharger, mais rassurez-vous, c’est l’une des installations les plus propres et les plus rapides de tout l’écosystème Home Assistant. Que vous passiez par HACS (ce que 99 % d’entre nous font) ou en mode manuel, ça reste un jeu d’enfant.
 

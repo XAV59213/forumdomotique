@@ -4,13 +4,15 @@ description: "Date Countdown est une intégration personnalisée pour Home Assis
 image: /sujets/196-integration-date-countdown-suivi-devenements-personnels-dans-home-assistant/images/og-partage.jpg
 date: 2025-06-07
 github_repo: date_countdown
+seo:
+  title: "Date Countdown – vos événements dans Home Assistant | XAV59213"
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/196-%F0%9F%93%86-int%C3%A9gration-date-countdown-suivi-d%C3%A9v%C3%A9nements-personnels-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/date_countdown">Dépôt HACS : Souvenirs et Célébrations</a></p>
 
 # 📆 [Intégration] Date Countdown – Suivi d’événements personnels dans Home Assistant
 
-# 📆 Date Countdown
+## 📆 Date Countdown
 
 **Date Countdown** est une intégration personnalisée pour [Home Assistant](https://www.home-assistant.io) qui permet de suivre les jours restants avant des événements personnels tels que : anniversaires, anniversaires de mariage, promotions, mémoriaux ou événements spéciaux.
 

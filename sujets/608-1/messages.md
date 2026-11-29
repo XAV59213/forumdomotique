@@ -5,6 +5,8 @@ image: /assets/images/vignettes-themes/presentation.jpg
 
 date: 2025-12-15
 cover_alt: "Vignette de rubrique Présentation / Communauté — XAV59213, Forum Domotique"
+robots: noindex, follow
+sitemap: false
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/608-1/">Lire et commenter sur Forum Domotique</a></p>
 

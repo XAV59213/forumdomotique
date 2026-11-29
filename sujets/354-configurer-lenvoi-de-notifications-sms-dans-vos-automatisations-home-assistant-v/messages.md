@@ -4,6 +4,8 @@ description: "1. Installe et configure l’intégration Free Mobile SMS XA (HACS
 image: /sujets/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-v/images/og-partage.jpg
 date: 2025-08-24
 github_repo: freesmsxa
+seo:
+  title: "Notifications SMS des automatisations – Free Mobile | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-via-free-mobile-sms-xa/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freesmsxa">Dépôt HACS : Free Mobile SMS XA</a></p>
 
@@ -11,7 +13,7 @@ github_repo: freesmsxa
 
 **Free Mobile SMS XA** (obligatoire) → <https://github.com/XAV59213/freesmsxa>
 
-# 0) Prérequis (une fois pour toutes)
+## 0) Prérequis (une fois pour toutes)
 
 1. Installe et configure l’intégration **Free Mobile SMS XA** (HACS → Dépôts personnalisés → ajouter le dépôt → installer → redémarrer → *Paramètres → Appareils & services → Ajouter une intégration* → saisir identifiant + clé API).
 2. Vérifie dans **Outils de développement → Services** que tu as des services `notify.*` (ex. `notify.papa_sms`, `notify.maman_sms`).
@@ -20,7 +22,7 @@ github_repo: freesmsxa
 
 ---
 
-# 1) Exemple simple (UI) — Alerte température
+## 1) Exemple simple (UI) — Alerte température
 
 ## Étapes UI
 
