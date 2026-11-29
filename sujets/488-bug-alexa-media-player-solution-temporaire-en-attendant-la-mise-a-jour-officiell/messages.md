@@ -92,7 +92,7 @@ Après avoir sauvegardé le fichier :
 ### Sources
 
 - Issue officielle : [GitHub - alexa_media_player issues](https://github.com/alandtse/alexa_media_player/issues)
-- Correctif temporaire : [gitlab.com/JtMotoX/alexapy.git@fix-auth](https://gitlab.com/JtMotoX/alexapy.git@fix-auth)
+- Correctif temporaire : [gitlab.com/JtMotoX/alexapy.git@fix-auth](https://gitlab.com/JtMotoX/alexapy)
 
 ---
 

@@ -179,7 +179,7 @@ Voici un guide détaillé et étape par étape.
 1. **Ouvrez l'interface Music Assistant** :
 
    - Dans Home Assistant, allez dans la sidebar > **Music Assistant**.
-   - Ou directement via l'URL (ex. : <http://votre-ip-ha:8095> si installé en add-on).
+   - Ou directement via l'URL (ex. : `http://votre-ip-ha:8095` si installé en add-on).
 2. **Accédez aux paramètres des providers** :
 
    - Cliquez sur l'icône engrenage (Settings) en bas à gauche.

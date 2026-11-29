@@ -279,8 +279,8 @@ Joyeux Noël à toi aussi ! Merci pour les détails et la persévérance. Tu as 
 
   - **Simplicity Commander** (déjà installé, mais nous utiliserons une autre fonction pour UART).
   - **Flash Utility de RadioPulse** (ou un outil équivalent pour ISP via UART, comme **C8051F Flash Programmer** de Silicon Labs, car le MG2455 utilise un cœur 8051).
-  - Télécharge **Silicon Labs Flash Programmer** ici : [https://www.silabs.com/developers/8-bit-8051-microcontroller-software](https://www.silabs.com/developers/8-bit-8051-microcontroller-software?referrer=grok.com)
-  - Ou utilise **J-Link Commander** (inclus dans le J-Link Software Pack : [https://www.segger.com/downloads/jlink/](https://www.segger.com/downloads/jlink/?referrer=grok.com)).
+  - Télécharge **Silicon Labs Flash Programmer** ici : [https://www.silabs.com/developers/8-bit-8051-microcontroller-software](https://www.silabs.com/software-and-tools/8-bit-8051-microcontroller-software-studio)
+  - Ou utilise **J-Link Commander** (inclus dans le J-Link Software Pack : [https://www.segger.com/downloads/jlink/](https://www.segger.com/downloads/jlink/)).
 - **Documentation** : Si tu as la doc exacte du LM2455 mentionnant UART1 ISP, vérifie si elle précise un débit (baud rate) ou un protocole spécifique (ex. : 9600, 115200 bps).
 
 #### 2. Identifier les pins UART1
@@ -375,8 +375,8 @@ Pour entrer en mode ISP via UART1, il faut souvent activer le bootloader. Cela p
 ### Ressources supplémentaires
 
 - **Doc RadioPulse MG2455** : Si tu as un lien vers la doc mentionnant UART1 ISP, partage-le, je vérifierai les détails (baud rate, pin ISP, etc.).
-- **Silicon Labs 8051 ISP** : [https://www.silabs.com/documents/public/application-notes/AN117.pdf](https://www.silabs.com/documents/public/application-notes/AN117.pdf?referrer=grok.com) (guide pour programmer les puces 8051 via UART).
-- **J-Link UART** : [https://wiki.segger.com/J-Link_UART](https://wiki.segger.com/J-Link_UART?referrer=grok.com) (instructions pour utiliser l’UART du J-Link).
+- **Silicon Labs 8051 ISP** : [https://www.silabs.com/documents/public/application-notes/AN117.pdf](https://www.silabs.com/documents/public/application-notes/an117.pdf) (guide pour programmer les puces 8051 via UART).
+- **J-Link UART** : [https://wiki.segger.com/J-Link_UART](https://kb.segger.com/J-Link_Virtual_COM_Port) (instructions pour utiliser l’UART du J-Link).
 
 ### Conclusion
 

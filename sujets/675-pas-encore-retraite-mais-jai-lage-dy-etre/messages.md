@@ -388,7 +388,7 @@ Et ça boucle. Le "Secondary" = le firmware RCP (Multi-PAN) qui tourne sur le EF
 
 **Étape 2 : Re-flasher le firmware Multi-PAN (solution la plus fiable)** Utilise un flasher web récent et compatible 2026 (darkxst est toujours la référence communautaire, même si Sonoff a ses propres outils) :
 
-- Va sur : [https://darkxst.github.io/silabs-firmware-builder/](https://darkxst.github.io/silabs-firmware-builder/?referrer=grok.com) (ouvre dans Chrome/Edge)
+- Va sur : [https://darkxst.github.io/silabs-firmware-builder/](https://darkxst.github.io/silabs-firmware-builder/) (ouvre dans Chrome/Edge)
 - Sélectionne ton modèle : **Sonoff Zigbee 3.0 USB Dongle Plus V2** (ou E)
 - Choisis **rcp-uart-802154-** (MultiPAN RCP) – prends la version la plus récente (souvent v4.6.x ou plus haut en 2026)
 - Baudrate : 460800

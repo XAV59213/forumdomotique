@@ -27,7 +27,7 @@ Salut [@CDRN](https://forumdomotique.com/profile/617-cdrn/) !
 
 Ta liste est super complète, t’as bien bossé.
 
-Pour le HDMI : pas besoin si tu configures en headless via Ethernet/WiFi, utilise Raspberry Pi Imager pour préconfigurer une fois l’image installée sur ta sd ou ton ssd ta pas besoin d’écran juste attendre la fin de l’installation puis tu te connectes direct [http://ton-ip:8123](http://ton)
+Pour le HDMI : pas besoin si tu configures en headless via Ethernet/WiFi, utilise Raspberry Pi Imager pour préconfigurer une fois l’image installée sur ta sd ou ton ssd ta pas besoin d’écran juste attendre la fin de l’installation puis tu te connectes direct `http://ton-ip:8123`
 
 Pour l’installation, j’avais fait un post.
 

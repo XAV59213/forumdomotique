@@ -56,7 +56,7 @@ Même si tu es en Ethernet, **le firmware du dongle doit être en mode Z-Stack 3
 
 ### 1. **Accède à l’interface web du SLZB-MR2**
 
-- Ouvre ton navigateur : <http://IP-DU-DONGLE> ou <http://slzb-mr2.local>
+- Ouvre ton navigateur : `http://IP-DU-DONGLE` ou <http://slzb-mr2.local>
 
 ### 2. **Vérifie et change le mode Zigbee**
 

@@ -75,8 +75,8 @@ automation:
 **Explications :**
 
 - **Trigger** : L'automatisation se déclenche lorsque l'état du device_tracker passe de not_home (absent) à home (présent).
-- **Action** : La lumière du salon ([light.salon](https://light.salon)) s'allume.
-- Remplacez device_tracker.votre_téléphone par l'entité réelle de votre téléphone et [light.salon](https://light.salon) par l'entité de votre lumière.
+- **Action** : La lumière du salon (`light.salon`) s'allume.
+- Remplacez device_tracker.votre_téléphone par l'entité réelle de votre téléphone et `light.salon` par l'entité de votre lumière.
 
 ### 4. Recommandations supplémentaires
 

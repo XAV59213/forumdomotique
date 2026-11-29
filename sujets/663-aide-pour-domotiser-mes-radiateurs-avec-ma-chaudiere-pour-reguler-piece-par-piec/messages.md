@@ -37,7 +37,7 @@ Je ne suis pas un pro du chauffage (et pour des raisons de sécurité, je te con
 1. **Préparation (à faire par toi ou le pro)** :
 
    - Vérifie ton modèle exact (ex. : B1HA, B1HE, etc.) sur la plaque signalétique de la chaudière.
-   - Télécharge le manuel spécifique sur le site Viessmann ([viessmann.fr](https://viessmann.fr) ou [viessmann.com](https://viessmann.com)). Cherche "Vitodens 100-W [ton modèle] – Instructions de service" (souvent en PDF gratuit). Par exemple, pour la Vitodens 100-W B1HA, c'est dispo ici : [lien vers manuel FR](https://www.viessmann.fr/heizung/content/dam/public-brands/fr/pdfs/doc/b1ha/vitodens_100-b1ha_oi_fr.pdf?referrer=grok.com).
+   - Télécharge le manuel spécifique sur le site Viessmann ([viessmann.fr](https://viessmann.fr) ou [viessmann.com](https://viessmann.com)). Cherche "Vitodens 100-W [ton modèle] – Instructions de service" (souvent en PDF gratuit). Par exemple, pour la Vitodens 100-W B1HA, c'est dispo ici : [lien vers manuel FR](https://www.viessmann.ca/content/dam/public-brands/ca/pdfs/doc/b1ha/vitodens_100-b1ha_oi_fr.pdf).
    - Assure-toi que la chaudière est éteinte (coupure générale) avant toute manip.
 2. **Accès au mode paramétrage (par le chauffagiste)** :
 

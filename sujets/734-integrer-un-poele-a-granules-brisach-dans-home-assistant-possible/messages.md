@@ -75,7 +75,7 @@ D’après les infos disponibles (GitHub de l’intégration custom par Vincent 
 
 - Une entité **climate** (type thermostat) pour ton poêle : → Tu peux lire et modifier la **température cible** (setpoint / consigne ambiante). → Allumage / extinction, mode (confort, silence, etc.), état actuel (température pièce mesurée par la sonde du poêle, puissance, etc.).
 
-C’est donc cette entité [climate.XXX](https://climate.XXX) (le nom dépend de ton poêle) que tu vas piloter.
+C’est donc cette entité `climate.XXX` (le nom dépend de ton poêle) que tu vas piloter.
 
 ### 2. Récupérer la température extérieure dans Home Assistant
 
