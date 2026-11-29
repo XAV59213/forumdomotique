@@ -861,6 +861,21 @@ body.lightbox-open { overflow: hidden; }
 .site-footer-nav a:hover { text-decoration: underline; }
 .site-footer-credits { margin: 0; color: #6a7a74; font-size: 0.86rem; }
 .site-footer a { color: #1a5a8a; }
+.site-footer-soutien {
+  margin: 0.7rem 0 0;
+  color: #6a7a74;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.site-footer-soutien a {
+  color: #1a5a8a;
+  font-weight: 600;
+  text-decoration: none;
+}
+.site-footer-soutien a:hover { text-decoration: underline; }
+@media (max-width: 42em) {
+  .site-footer-soutien { font-size: 0.95rem; line-height: 1.55; }
+}
 
 .btn-demand {
   display: inline-flex;
