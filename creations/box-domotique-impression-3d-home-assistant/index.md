@@ -87,24 +87,22 @@ Je suis un débutant en la matière sur la 3D, mais grâce à un tuto ultra clai
 
 Pas besoin d'être ingénieur, tout est dispo sur Amazon, AliExpress ou Kubii. J'ai mis des liens directs pour simplifier.
 
-**Liens affiliés d’un tiers.** Plusieurs liens de ce tableau (Amazon, AliExpress, et le code Kubii) peuvent verser une commission à un tiers, pas à moi ni au Forum Domotique. Le prix reste le même pour vous. Détail : [mentions légales et transparence]({{ '/mentions-legales/' | relative_url }}).
-
 | Composant | Description | Lien / Prix Approx. | Pourquoi ? |
 | --- | --- | --- | --- |
 | **Raspberry Pi 4 (4Go ou 8Go)** | Le cerveau de la box. Prenez un kit starter pour avoir tout inclus. | [Kit 4Go chez Kubii (code ABREGE-MAKE pour -5%)](https://www.kubii.com/fr/kits-nano-ordinateurs/3011-starter-kit-raspberry-pi4-4gb-3272496302112.html) ~60€ | Puissant pour HA, tourne 24/7 sans broncher. |
-| **Carte SD (32Go min)** | Pour installer Home Assistant. | Incluse dans le kit ou [Amazon](https://amzn.to/4d0LdPx) ~10€ | Stockage rapide et fiable. |
-| **Alimentation RPi** | 5V/3A USB-C. | Incluse dans le kit ou [Amazon](https://amzn.to/3J74C3c) ~10€ | Évite les crashes dus à une alim foireuse. |
-| **Dongle Zigbee** | Pour connecter vos capteurs (Sonoff, IKEA...). | [AliExpress](https://s.click.aliexpress.com/e/_DFelMZ7) ~15€ | Le must pour une domotique sans fil low-cost. |
+| **Carte SD (32Go min)** | Pour installer Home Assistant. | Incluse dans le kit ou [Amazon](https://www.amazon.fr/dp/B09X7C7LL1) ~10€ | Stockage rapide et fiable. |
+| **Alimentation RPi** | 5V/3A USB-C. | Incluse dans le kit ou [Amazon](https://www.amazon.fr/dp/B07TZ89BT7) ~10€ | Évite les crashes dus à une alim foireuse. |
+| **Dongle Zigbee** | Pour connecter vos capteurs (Sonoff, IKEA...). | [AliExpress](https://fr.aliexpress.com/item/1005003755299716.html) ~15€ | Le must pour une domotique sans fil low-cost. |
 | **Boîtier 3D** | Fichiers STL gratuits. | [Printables](https://www.printables.com/fr/model/835545-box-domotique-2024-version-zigbee-matter) Gratuit | Personnalisable, avec support pour RPi et dongle. |
-| **Inserts filetés M2.5** | Pour fixer le RPi et la plaque avant. | [Amazon](https://amzn.to/49tjlR5) ~5€ (paquet) | Fixation solide sans abîmer le plastique. |
-| **Vis M2.5x5mm** | Pour l'assemblage. | [AliExpress](https://s.click.aliexpress.com/e/_DEMfZAh) ~2€ | Petites mais costaudes. |
-| **Aimants 10x2mm** | Pour coller la box au mur. | [Amazon](https://amzn.to/3vzhM6f) ~5€ | Montage facile, sans percer partout. |
-| **Colle forte** | Pour fixer les aimants. | [Amazon](https://amzn.to/4aO1rJP) ~5€ | Une goutte suffit, attention aux doigts ! |
-| **Rallonge USB-A** | Pour déporter le dongle Zigbee. | [Amazon](https://amzn.to/49qIprN) ~5€ | Évite les interférences radio. |
-| **Bandeau LED WS2812B (60 LEDs/m)** | Pour un éclairage ambiance. Optionnel mais cool. | [AliExpress](https://s.click.aliexpress.com/e/_DEYI9jT) ~10€ | Intégrable à HA pour des automatisations fun. |
-| **ESP8266 D1 Mini** | Contrôleur pour les LEDs via WLED. | [AliExpress](https://s.click.aliexpress.com/e/_DcyKdeZ) ~3€ | Facile à flasher, compatible HA. |
-| **Adaptateur NVMe + SSD M.2** | Pour booster le stockage (optionnel). | [Adaptateur Ali](https://s.click.aliexpress.com/e/_Ddrh19f) + [SSD Amazon](https://amzn.to/4aGBeg7) ~30€ | HA plus fluide si vous avez beaucoup de devices. |
-| **Ventilo 5V 40mm** | Refroidissement (conseillé). | [Amazon](https://amzn.to/3Ja3KLq) ~5€ | Le RPi chauffe, ça prolonge la vie de la box. |
+| **Inserts filetés M2.5** | Pour fixer le RPi et la plaque avant. | [Amazon](https://www.amazon.fr/dp/B0B2DMWFT2) ~5€ (paquet) | Fixation solide sans abîmer le plastique. |
+| **Vis M2.5x5mm** | Pour l'assemblage. | [AliExpress](https://fr.aliexpress.com/item/1005005392282439.html) ~2€ | Petites mais costaudes. |
+| **Aimants 10x2mm** | Pour coller la box au mur. | [Amazon](https://www.amazon.fr/dp/B06X977K8L) ~5€ | Montage facile, sans percer partout. |
+| **Colle forte** | Pour fixer les aimants. | [Amazon](https://www.amazon.fr/dp/B008F7YG3C) ~5€ | Une goutte suffit, attention aux doigts ! |
+| **Rallonge USB-A** | Pour déporter le dongle Zigbee. | [Amazon](https://www.amazon.fr/dp/B092D2J4WZ) ~5€ | Évite les interférences radio. |
+| **Bandeau LED WS2812B (60 LEDs/m)** | Pour un éclairage ambiance. Optionnel mais cool. | [AliExpress](https://fr.aliexpress.com/item/32476317187.html) ~10€ | Intégrable à HA pour des automatisations fun. |
+| **ESP8266 D1 Mini** | Contrôleur pour les LEDs via WLED. | [AliExpress](https://fr.aliexpress.com/item/1005005121150737.html) ~3€ | Facile à flasher, compatible HA. |
+| **Adaptateur NVMe + SSD M.2** | Pour booster le stockage (optionnel). | [Adaptateur Ali](https://fr.aliexpress.com/item/1005005805372248.html) + [SSD Amazon](https://www.amazon.fr/dp/B0822Y6N1C) ~30€ | HA plus fluide si vous avez beaucoup de devices. |
+| **Ventilo 5V 40mm** | Refroidissement (conseillé). | [Amazon](https://www.amazon.fr/dp/B00NEMGCIA) ~5€ | Le RPi chauffe, ça prolonge la vie de la box. |
 | **Dissipateur thermique** | Petit bonus. | [AliExpress](https://fr.aliexpress.com/item/4000252442732.htm) ~2€ | Pas obligatoire mais why not. |
 | **Plaque acrylique 3mm** | Pour la face avant (ou imprimez-la). | [Plexiglass sur mesure](https://plexiglasssurmesure.fr/produit/plaque-plexiglass-givre-3mm/) ~10€ | Look pro, protège les composants. |
 
