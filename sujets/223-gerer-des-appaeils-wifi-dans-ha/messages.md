@@ -1,5 +1,5 @@
 ---
-title: "gérer des appaeils wifi dans HA"
+title: "gérer des appareils wifi dans HA"
 description: "il y a plusieurs modules et plusieurs façon pour les camera Instructions on how to integrate IP cameras within Home Assistant Home Assistant integration…"
 image: /sujets/223-gerer-des-appaeils-wifi-dans-ha/images/default-social.png
 date: 2025-06-18
@@ -10,18 +10,18 @@ date: 2025-06-18
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos de l’article (3)" tabindex="0">
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
-  <a href="images/default-social.png" data-full="images/default-social.png" data-alt="Photo 1 — gérer des appaeils wifi dans HA" aria-label="Agrandir la photo 1 : Photo 1 — gérer des appaeils wifi dans HA">
-    <img src="images/default-social.png" alt="Photo 1 — gérer des appaeils wifi dans HA" loading="eager">
+  <a href="images/default-social.png" data-full="images/default-social.png" data-alt="Photo 1 — gérer des appareils wifi dans HA" aria-label="Agrandir la photo 1 : Photo 1 — gérer des appareils wifi dans HA">
+    <img src="images/default-social.png" alt="Photo 1 — gérer des appareils wifi dans HA" loading="eager">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/hikvision_next.png" data-full="images/hikvision_next.png" data-alt="Photo 2 — gérer des appaeils wifi dans HA" aria-label="Agrandir la photo 2 : Photo 2 — gérer des appaeils wifi dans HA">
-    <img src="images/hikvision_next.png" alt="Photo 2 — gérer des appaeils wifi dans HA" loading="lazy">
+  <a href="images/hikvision_next.png" data-full="images/hikvision_next.png" data-alt="Photo 2 — gérer des appareils wifi dans HA" aria-label="Agrandir la photo 2 : Photo 2 — gérer des appareils wifi dans HA">
+    <img src="images/hikvision_next.png" alt="Photo 2 — gérer des appareils wifi dans HA" loading="lazy">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/frigate-hass-integration.png" data-full="images/frigate-hass-integration.png" data-alt="Photo 3 — gérer des appaeils wifi dans HA" aria-label="Agrandir la photo 3 : Photo 3 — gérer des appaeils wifi dans HA">
-    <img src="images/frigate-hass-integration.png" alt="Photo 3 — gérer des appaeils wifi dans HA" loading="lazy">
+  <a href="images/frigate-hass-integration.png" data-full="images/frigate-hass-integration.png" data-alt="Photo 3 — gérer des appareils wifi dans HA" aria-label="Agrandir la photo 3 : Photo 3 — gérer des appareils wifi dans HA">
+    <img src="images/frigate-hass-integration.png" alt="Photo 3 — gérer des appareils wifi dans HA" loading="lazy">
   </a>
 </figure>
 </div>
@@ -32,7 +32,7 @@ date: 2025-06-18
 <p class="carousel-hint">Faites défiler les photos, ou ouvrez-les pour les agrandir (si JavaScript est activé).</p>
 </section>
 
-# gérer des appaeils wifi dans HA
+# gérer des appareils wifi dans HA
 
 - **Catégorie :** [Installation et Configuration](https://forumdomotique.com/forums/8-installation-et-configuration/)
 - **Sujet :** https://forumdomotique.com/forums/topic/223-g%C3%A9rer-des-appaeils-wifi-dans-ha/
