@@ -15,6 +15,7 @@ seo:
 related:
   - /contenus/tests/test-slzb-mr4u-coordinateur-zigbee-thread-matter/article.html
   - /contenus/guides/guide-du-smlight-slzb-mr4u-installation-multi-radio-dedie-a-lopen-border-router-pour-matte/article.html
+forum_url: https://forumdomotique.com/forums/topic/4106-slzb-os-v346-la-mise-%C3%A0-jour-stable-des-coordinateurs-smlight/
 ---
 
 <p class="ha-kicker">Actualité · SMLIGHT · SLZB-OS</p>

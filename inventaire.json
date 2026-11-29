@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-27T18:37:07.972716+01:00",
+  "generated": "2026-11-29T12:06:44.786296+01:00",
   "author": "XAV59213",
   "profile": "https://forumdomotique.com/profile/106-xav59213/",
-  "forum_posts": 390,
-  "forum_topics": 219,
-  "topics_started": 54,
+  "forum_posts": 391,
+  "forum_topics": 220,
+  "topics_started": 55,
   "cms_articles": 10,
   "other_commented_articles": 2,
   "cms_comments": 37,
@@ -2456,6 +2456,17 @@
       "folder": "sujets/995-quel-interrupteur-zigbee-ou-z-wave-pour-piloter-mon-portail-electrique-via-home",
       "n_images": 0,
       "started_by_xavier": false
+    },
+    {
+      "topic_id": "4106",
+      "title": "SLZB-OS v3.4.6 : la mise à jour stable des coordinateurs SMLIGHT",
+      "category": "Zigbee",
+      "n_posts": 1,
+      "first_date": "2026-11-29T11:03:34Z",
+      "url": "https://forumdomotique.com/forums/topic/4106-slzb-os-v346-la-mise-%C3%A0-jour-stable-des-coordinateurs-smlight/",
+      "folder": "sujets/4106-slzb-os-v346-la-mise-a-jour-stable-des-coordinateurs-smlight",
+      "n_images": 0,
+      "started_by_xavier": true
     }
   ],
   "cms": [
