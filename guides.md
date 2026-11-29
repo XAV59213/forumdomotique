@@ -1,6 +1,6 @@
 ---
 title: "Guides"
-description: "Guides Home Assistant pas à pas de XAV59213 : bien démarrer, Zigbee sans neutre, SLZB-MR4U, Freebox Homexa, Music Assistant, OctoPrint et sauvegardes."
+description: "Guides Home Assistant pas à pas de XAV59213 : bien démarrer, fil pilote NodOn, Zigbee sans neutre, SLZB-MR4U, Freebox Homexa, Music Assistant et sauvegardes."
 image: /assets/images/og-default.png
 date: 2026-11-20
 permalink: /guides/
