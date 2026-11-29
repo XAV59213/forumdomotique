@@ -1,10 +1,13 @@
 ---
 title: "Mes intégrations GitHub / HACS"
-description: "Les intégrations Home Assistant de XAV59213 : Freebox Homexa, chauffage fil pilote, SMS Free, jours fériés, piscine et d’autres dépôts HACS."
+description: "Mes intégrations Home Assistant sur HACS : Freebox Homexa, chauffage fil pilote, SMS Free Mobile, jours fériés, saints du jour, Lune, Starship et piscine."
 
 image: /assets/images/og-default.png
 date: 2026-11-20
 permalink: /mes-integrations/
+seo:
+  title: "Intégrations Home Assistant HACS en français | XAV59213"
+  type: CollectionPage
 ---
 
 # Mes intégrations GitHub / HACS

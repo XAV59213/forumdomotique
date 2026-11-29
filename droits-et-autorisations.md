@@ -5,6 +5,9 @@ permalink: /droits-et-autorisations/
 image: /assets/images/og-default.png
 date: 2026-11-20
 don: false
+seo:
+  title: "Droits d’auteur et autorisations d’utilisation | XAV59213"
+  type: WebPage
 ---
 
 # Droits et autorisations

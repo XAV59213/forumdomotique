@@ -1,6 +1,6 @@
 ---
 title: "Test Segway Navimow i108E : un mois avec la tondeuse robot sans câble périmétrique"
-description: "La tondeuse robot sans fil périmétrique est l'une des évolutions les plus intéressantes de ces dernières années pour qui veut automatiser l'entretien du…"
+description: "Un mois avec la tondeuse robot Segway Navimow i108E sans câble périmétrique : antenne GNSS RTK, carte de 750 m², qualité de tonte et Home Assistant."
 image: /contenus/tests/test-segway-navimow-i108e-avis-tondeuse-robot-sans-fil/images/cover-navimow-i108e.jpg
 date: 2026-03-29
 section: tests
@@ -11,6 +11,8 @@ tags:
   - domotique
 audience_key: test-navimow
 pdf: /contenus/tests/test-segway-navimow-i108e-avis-tondeuse-robot-sans-fil/test-segway-navimow-i108e-avis-tondeuse-robot-sans-fil.pdf
+seo:
+  title: "Test Segway Navimow i108E : tondeuse robot sans câble"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/tests/accessoires/test-segway-navimow-i108e-avis-tondeuse-robot-sans-fil/">Lire et commenter sur Forum Domotique</a></p>
 

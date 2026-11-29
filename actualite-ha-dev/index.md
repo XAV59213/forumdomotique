@@ -5,6 +5,9 @@ image: /actualite-ha-dev/home-assistant-2026-12-beta/images/cover.png
 cover_alt: "Couverture : Actualité HA développement, la bêta de Home Assistant 2026.12"
 date: 2026-11-26
 permalink: /actualite-ha-dev/
+seo:
+  title: "Bêtas Home Assistant 2026 expliquées en français | XAV59213"
+  type: CollectionPage
 ---
 
 # Actualité HA développement

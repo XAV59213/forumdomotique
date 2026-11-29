@@ -1,9 +1,12 @@
 ---
 title: "Mes créations"
-description: "Mes projets fabriqués de A à Z : impression 3D, capteurs, montage et configuration Home Assistant, racontés pas à pas depuis le début."
+description: "Mes projets domotique faits maison de A à Z : portail coulissant motorisé, compteur d’eau connecté, box imprimée en 3D, montage et configuration Home Assistant."
 image: /creations/portail-coulissant-ditec-cs122e-home-assistant/images/portail-couverture-og.jpg
 date: 2026-11-21
 permalink: /creations/
+seo:
+  title: "Mes créations domotique DIY avec Home Assistant | XAV59213"
+  type: CollectionPage
 ---
 
 # Mes créations <span class="az-badge">A à Z</span>

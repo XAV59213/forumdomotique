@@ -4,6 +4,9 @@ description: "Partenariats et presse de XAV59213 : tests de matériel de maison 
 image: /assets/images/og-partenariats-presse.png
 date: 2026-11-21
 permalink: /partenariats-presse/
+seo:
+  title: "Partenariats et presse : proposer un test | XAV59213"
+  type: WebPage
 ---
 
 # Partenariats & presse

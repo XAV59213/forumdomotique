@@ -1,9 +1,12 @@
 ---
 title: "Réponses aux utilisateurs"
-description: "Les réponses de XAV59213 dans les sujets ouverts par d’autres membres de Forum Domotique, clairement séparées de ses intégrations GitHub et de ses tests produits."
+description: "Les réponses de XAV59213 dans les sujets ouverts par d’autres membres de Forum Domotique, séparées de ses intégrations GitHub et de ses tests produits."
 image: /assets/images/og-default.png
 date: 2026-11-20
 permalink: /reponses-utilisateurs/
+seo:
+  title: "Réponses aux membres de Forum Domotique | XAV59213"
+  type: CollectionPage
 ---
 
 # Réponses aux utilisateurs

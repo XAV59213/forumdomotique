@@ -5,6 +5,9 @@ image: /contenus/coin-bistrot/lexique-home-assistant/images/cover-coin-bistrot-o
 cover_alt: "Comptoir de bistrot chaleureux, une tablette affiche un tableau de bord de maison connectée à côté d’un café et d’objets connectés."
 date: 2026-11-24
 permalink: /coin-bistrot-de-la-domotique/
+seo:
+  title: "Coin bistrot de la domotique : lexique et astuces | XAV59213"
+  type: CollectionPage
 ---
 
 # Coin bistrot de la domotique

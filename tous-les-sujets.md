@@ -3,6 +3,9 @@ title: "Tous les sujets et articles de XAV59213"
 description: "Index des publications de XAV59213, classé par rubrique : intégrations HACS, tests produits, guides et actualités, puis réponses aux utilisateurs."
 image: /assets/images/og-default.png
 date: 2026-11-20
+seo:
+  title: "Tous les sujets et articles domotique de XAV59213"
+  type: CollectionPage
 ---
 
 # Tous les sujets et articles

@@ -1,6 +1,6 @@
 ---
 title: "Mon portail coulissant Ditec sur Home Assistant : carte universelle, cellules et Sonoff Zigbee"
-description: "Portail coulissant fabriqué en 2012, motorisé en 2026 avec un Ditec CS122E donné par Sam, une carte BLX-2 et un Sonoff Zigbee dans Home Assistant."
+description: "Portail fait maison en 2012, motorisé en 2026 : moteur Ditec CS122E, carte universelle BLX-2, photocellules et module Sonoff Zigbee piloté par Home Assistant."
 
 image: /creations/portail-coulissant-ditec-cs122e-home-assistant/images/portail-couverture-og.jpg
 cover_alt: "Portail coulissant en tôle de XAV59213, motorisé avec gyrophare, devant la maison"
@@ -16,6 +16,8 @@ tags:
   - Zigbee2MQTT
   - Portail
   - Sonoff
+seo:
+  title: "Portail coulissant Ditec CS122E piloté par Home Assistant"
 ---
 
 # Mon portail coulissant Ditec sur Home Assistant : carte universelle, cellules et Sonoff Zigbee

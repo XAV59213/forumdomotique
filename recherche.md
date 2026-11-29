@@ -3,6 +3,8 @@ title: "Rechercher sur le site"
 description: "Recherchez parmi les guides, les tests, les intégrations, les actualités, le Coin bistrot, les créations et les sujets archivés de XAV59213."
 image: /assets/images/og-default.png
 permalink: /recherche/
+seo:
+  type: WebPage
 ---
 
 # Rechercher sur le site

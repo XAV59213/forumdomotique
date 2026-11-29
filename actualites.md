@@ -1,6 +1,6 @@
 ---
 title: "Actualités"
-description: "Actualités Home Assistant rédigées par XAV59213 sur Forum Domotique : mises à jour, nouveautés et points remarquables de chaque version."
+description: "Actualités domotique de XAV59213 : versions de Home Assistant, mises à jour des coordinateurs Zigbee et Thread, nouveautés et points clés expliqués en français."
 image: /assets/images/og-default.png
 date: 2026-11-20
 permalink: /actualites/
@@ -10,6 +10,9 @@ permalink: /actualites/
 une_urls:
   - /sujets/536-zigbee-40-revolution-iot-adieu-les-pannes-bonjour-la-magie-connectee/messages.html
   - /sujets/676-le-drame-invisible-quand-ton-wi-fi-tue-ton-zigbee-en-silence/messages.html
+seo:
+  title: "Actualités domotique et Home Assistant en français | XAV59213"
+  type: CollectionPage
 ---
 
 # Actualités

@@ -1,6 +1,6 @@
 ---
 title: "Test du SMLight SLZB-MR4U : un coordinateur Zigbee + Thread/Matter qui simplifie vraiment la vie"
-description: "J’ai installé pas mal de dongles Zigbee au fil des années, souvent en jonglant entre les limites de portée, les conflits radio et les essais plus ou moins…"
+description: "Mon test du SMLight SLZB-MR4U : deux radios indépendantes Zigbee et Thread/Matter, Ethernet PoE ou USB-C, installation et usage dans Home Assistant."
 image: /contenus/tests/test-slzb-mr4u-coordinateur-zigbee-thread-matter/images/cover-slzb-mr4u.jpg
 date: 2025-11-17
 section: tests
@@ -11,6 +11,8 @@ tags:
   - zigbee
 audience_key: test-slzb-mr4u
 pdf: /contenus/tests/test-slzb-mr4u-coordinateur-zigbee-thread-matter/test-slzb-mr4u-coordinateur-zigbee-thread-matter.pdf
+seo:
+  title: "Test SMLight SLZB-MR4U : coordinateur Zigbee et Thread"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/tests/dongles-passerelles/test-slzb-mr4u-coordinateur-zigbee-thread-matter/">Lire et commenter sur Forum Domotique</a></p>
 

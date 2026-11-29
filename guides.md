@@ -1,9 +1,12 @@
 ---
 title: "Guides"
-description: "Guides et tutoriels de XAV59213 pour Home Assistant : installation Zigbee, Matter, sauvegardes, et pas à pas publiés sur Forum Domotique."
+description: "Guides Home Assistant pas à pas de XAV59213 : bien démarrer, Zigbee sans neutre, SLZB-MR4U, Freebox Homexa, Music Assistant, OctoPrint et sauvegardes."
 image: /assets/images/og-default.png
 date: 2026-11-20
 permalink: /guides/
+seo:
+  title: "Guides Home Assistant pas à pas en français | XAV59213"
+  type: CollectionPage
 ---
 
 # Guides

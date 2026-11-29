@@ -1,11 +1,14 @@
 ---
 title: "À propos — XAV59213"
-description: "Xavier, alias XAV59213 : intégrations Home Assistant, tests de produits connectés en conditions réelles, et page Partenariats & presse."
+description: "Qui est XAV59213 ? Créateur d’intégrations Home Assistant sur HACS, testeur de produits connectés en conditions réelles et membre actif de Forum Domotique."
 image: /images-profil/xav59213-blister-collector-og.jpg
 cover_alt: "Avatar illustré de XAV59213 en figurine de collection, présentée dans un blister façon Starter Pack, avec une maison, un Raspberry Pi, une clé Zigbee et un tableau de bord."
 date: 2026-11-22
 permalink: /a-propos/
 don: false
+seo:
+  title: "À propos de XAV59213 : intégrations HA et tests domotique"
+  type: AboutPage
 ---
 
 # Xavier, alias XAV59213

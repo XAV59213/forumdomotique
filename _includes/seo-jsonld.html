@@ -89,3 +89,37 @@
 }
 </script>
 {%- endif -%}
+{%- if page.url == "/mes-integrations/" and site.data.integrations %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Intégrations Home Assistant de XAV59213",
+  "url": {{ ld_url | jsonify }},
+  "numberOfItems": {{ site.data.integrations.size }},
+  "itemListElement": [
+    {%- for item in site.data.integrations %}
+    {
+      "@type": "ListItem",
+      "position": {{ forloop.index }},
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": {{ item.name | jsonify }},
+        "description": {{ item.blurb | strip | jsonify }},
+        "url": {{ "https://github.com/XAV59213/" | append: item.repo | jsonify }},
+        "applicationCategory": "HomeApplication",
+        "applicationSubCategory": "Intégration Home Assistant (HACS)",
+        "operatingSystem": "Home Assistant",
+        {%- if item.image %}
+        "image": {{ item.image | absolute_url | jsonify }},
+        {%- endif %}
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "author": { "@type": "Person", "name": "XAV59213", "url": {{ ld_home | jsonify }} }
+      }
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}
+</script>
+{%- endif -%}

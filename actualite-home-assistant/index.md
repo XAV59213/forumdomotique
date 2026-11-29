@@ -5,6 +5,9 @@ description: "Chaque version mensuelle de Home Assistant expliquée en français
 image: /actualite-home-assistant/home-assistant-2026-11/images/cover.png
 date: 2026-11-20
 permalink: /actualite-home-assistant/
+seo:
+  title: "Actualité Home Assistant 2026 : chaque version en français"
+  type: CollectionPage
 ---
 
 # Actualité Home Assistant

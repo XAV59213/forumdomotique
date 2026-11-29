@@ -4,6 +4,9 @@ description: "Tests et avis de XAV59213 : Nuki Smart Lock Pro 5e génération, t
 image: /assets/images/og-default.png
 date: 2026-11-20
 permalink: /tests-produits/
+seo:
+  title: "Tests produits domotique et avis Home Assistant | XAV59213"
+  type: CollectionPage
 ---
 
 # Tests produits

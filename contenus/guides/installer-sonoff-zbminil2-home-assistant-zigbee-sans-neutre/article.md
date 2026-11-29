@@ -1,6 +1,6 @@
 ---
 title: "Installer et configurer le SONOFF ZBMINIL2 ZigBee sur Home Assistant : guide complet (poussoir, va-et-vient, interrupteur simple)"
-description: "Dans le monde de la domotique, les modules ZigBee comme le SONOFF ZBMINIL2 offrent une flexibilité incroyable pour moderniser vos interrupteurs existants…"
+description: "Guide complet pour installer le SONOFF ZBMINIL2 Zigbee sans neutre dans Home Assistant avec Zigbee2MQTT : mode poussoir, va-et-vient et interrupteur simple."
 image: /contenus/guides/installer-sonoff-zbminil2-home-assistant-zigbee-sans-neutre/images/sonoff-zbminil2-couverture.jpg
 cover_alt: "Bannière du guide SONOFF ZBMINIL2 : le module à gauche, sur fond bleu nuit, avec le texte « Rendez vos interrupteurs intelligents avec le SONOFF ZBMINIL2 et Home Assistant » et le logo Zigbee."
 date: 2025-10-12
@@ -10,6 +10,8 @@ tags:
   - zigbee
 audience_key: guide-zbminil2
 pdf: /contenus/guides/installer-sonoff-zbminil2-home-assistant-zigbee-sans-neutre/installer-sonoff-zbminil2-home-assistant-zigbee-sans-neutre.pdf
+seo:
+  title: "SONOFF ZBMINIL2 sans neutre dans Home Assistant : guide"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/guides-tutoriels/home-assistant/installer-sonoff-zbminil2-home-assistant-zigbee-sans-neutre/">Lire et commenter sur Forum Domotique</a></p>
 
