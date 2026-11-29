@@ -16,6 +16,10 @@ sitemap: false
 **Nouvelle version.** Ce guide est aussi publié dans la rubrique Guides : [Guide utilisateur Freebox Homexa]({{ '/contenus/guides/guide-utilisateur-freebox-homexa/article.html' | relative_url }}).
 </div>
 
+<div class="ha-callout info" markdown="1">
+**Médias d’origine indisponibles.** Les 4 images et le PDF joints au message d’origine étaient hébergés sur litter.catbox.moe, un hébergeur temporaire : ils ont expiré. Ils sont remplacés ici par des visuels équivalents et un PDF reconstitué.
+</div>
+
 # Guide utilisateur Freebox Homexa — de l’installation à l’utilisation (v28.8.24)
 
 <!-- Bannière reconstituée (l’original hx4wox.jpg est introuvable) à partir des visuels du dépôt et des photos d’appairage. -->
