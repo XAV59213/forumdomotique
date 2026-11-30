@@ -197,7 +197,8 @@
     {% include site-footer.html %}
     {% assign skip_goatcounter = false %}
     {% if page.url contains "/brouillons/" %}{% assign skip_goatcounter = true %}{% endif %}
-    {% if page.url contains "/404" %}{% assign skip_goatcounter = true %}{% endif %}
+    {% comment %}Uniquement la page d’erreur /404.html, pas l’archive /sujets/404-…{% endcomment %}
+    {% if page.url == "/404.html" or page.url == "/404" %}{% assign skip_goatcounter = true %}{% endif %}
     {% comment %}Les archives /sujets/ en noindex (réponses courtes) gardent leur compteur de vues.{% endcomment %}
     {% if robots_content contains "noindex" %}{% unless page.url contains "/sujets/" %}{% assign skip_goatcounter = true %}{% endunless %}{% endif %}
     {% if page.github_repo or page.permalink == '/mes-integrations/' %}
