@@ -76,7 +76,7 @@
 - name: Maison 3D
   repo: maison3d
   official: false
-  blurb: Une photo de votre maison qui vit au rythme de la météo (version v2.16.3, dépôt HACS personnalisé).
+  blurb: Une photo de votre maison qui vit au rythme de la météo (version v2.16.4, dépôt HACS personnalisé).
   image: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/images/maison3d-reference.webp
   page: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html
 - name: Piscinexa
