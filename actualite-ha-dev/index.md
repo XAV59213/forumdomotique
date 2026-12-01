@@ -28,7 +28,7 @@ seo:
 
 Les douze cycles de l’année 2025, de la refonte des sauvegardes (2025.1) à l’arrivée de Labs (2025.12), relus à partir des notes officielles et des listes de changements GitHub.
 
-{% include ha-dev-cards.html items=cycles_2025 label="Tous les cycles bêta de 2025" %}
+{% include ha-dev-cards.html items=cycles_2025 label="Tous les cycles bêta de 2025" carousel=true %}
 
 ## Stable, bêta ou dev : quel canal choisir ?
 

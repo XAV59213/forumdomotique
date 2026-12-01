@@ -146,7 +146,13 @@ Mes dépôts GitHub / HACS, clairement séparés des réponses dans les sujets d
 Chaque mise à jour mensuelle de Home Assistant expliquée en français : nouveautés, intégrations, breaking changes et conseils.
 
 {% assign ha_releases = site.pages | where: "section", "actualite-ha" | sort: "date" | reverse %}
-{% include ha-cards.html items=ha_releases label="Actualité Home Assistant" carousel=true %}
+{% assign ha_releases_2026 = ha_releases | where_exp: "p", "p.version contains '2026.'" %}
+{% assign ha_releases_2025 = ha_releases | where_exp: "p", "p.version contains '2025.'" %}
+{% include ha-cards.html items=ha_releases_2026 label="Actualité Home Assistant 2026" carousel=true %}
+
+### Versions de 2025
+
+{% include ha-cards.html items=ha_releases_2025 label="Versions Home Assistant de 2025" carousel=true %}
 
 <p class="ha-more"><a class="hero-btn" href="{{ '/actualite-home-assistant/' | relative_url }}">Toutes les versions de Home Assistant →</a></p>
 
@@ -155,7 +161,13 @@ Chaque mise à jour mensuelle de Home Assistant expliquée en français : nouvea
 Les bêtas de Home Assistant suivies depuis le canal de développement : ce qui arrive en test, ce qui change d’une bêta à l’autre et les points à surveiller avant la version finale.
 
 {% assign ha_dev = site.pages | where: "section", "actualite-ha-dev" | sort: "date" | reverse %}
-{% include ha-dev-cards.html items=ha_dev label="Actualité HA développement" carousel=true %}
+{% assign ha_dev_2026 = ha_dev | where_exp: "p", "p.version contains '2026.'" %}
+{% assign ha_dev_2025 = ha_dev | where_exp: "p", "p.version contains '2025.'" %}
+{% include ha-dev-cards.html items=ha_dev_2026 label="Actualité HA développement 2026" carousel=true %}
+
+### Cycles bêta de 2025
+
+{% include ha-dev-cards.html items=ha_dev_2025 label="Cycles bêta Home Assistant de 2025" carousel=true %}
 
 <p class="ha-more hd-more"><a class="hero-btn" href="{{ '/actualite-ha-dev/' | relative_url }}">Tous les cycles bêta →</a></p>
 

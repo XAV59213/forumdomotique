@@ -28,7 +28,7 @@ seo:
 
 <p class="section-lead">L’année 2025 de Home Assistant, version par version : sauvegardes automatiques, tableaux de bord par pièce, arrivée d’AI Task, nouveau tableau de bord Home, et pour finir Labs en décembre. Chaque article reprend les notes officielles et détaille les versions correctives.</p>
 
-{% include ha-cards.html items=releases_2025 label="Toutes les versions de 2025" %}
+{% include ha-cards.html items=releases_2025 label="Toutes les versions de 2025" carousel=true %}
 
 <p class="ha-note">📰 À relire aussi : <a href="{{ '/contenus/actualites/home-assistant-2025-12-labs-tableau-de-bord-energie/article.html' | relative_url }}">mon actualité sur la 2025.12, ses Labs et son tableau de bord énergie</a>, publiée fin novembre 2025.</p>
 
