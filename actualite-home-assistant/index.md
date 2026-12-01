@@ -24,7 +24,7 @@ seo:
 
 {% include ha-cards.html items=releases label="Toutes les versions de 2026" %}
 
-## 2025
+## Toutes les versions de 2025
 
 <p class="section-lead">L’année 2025 de Home Assistant, version par version : sauvegardes automatiques, tableaux de bord par pièce, arrivée d’AI Task, nouveau tableau de bord Home, et pour finir Labs en décembre. Chaque article reprend les notes officielles et détaille les versions correctives.</p>
 
