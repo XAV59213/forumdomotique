@@ -11,7 +11,7 @@ seo:
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/596-chauffage-%C3%A9lectrique-fil-pilote-fr-enfin-une-int%C3%A9gration-qui-parle-fran%C3%A7ais/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/chauffage">Dépôt HACS : Chauffage Électrique Fil Pilote FR</a></p>
 
 
-<section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos de l’article (7)" tabindex="0">
+<section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos de l’article (8)" tabindex="0">
 <div class="carousel-track" data-track>
 <figure class="photo-slide" data-slide>
   <a href="images/IMG_6431.jpeg" data-full="images/IMG_6431.jpeg" data-alt="Photo 1 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 1 : Photo 1 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
@@ -24,28 +24,33 @@ seo:
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/config-thermostat.jpg" data-full="images/config-thermostat.jpg" data-alt="Photo 3 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 3 : Photo 3 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
-    <img src="images/config-thermostat.jpg" alt="Photo 3 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
+  <a href="images/carte-gestion-chauffage-central.jpg" data-full="images/carte-gestion-chauffage-central.jpg" data-alt="La carte Gestion Chauffage Central dans Home Assistant" aria-label="Agrandir la photo 3 : La carte Gestion Chauffage Central dans Home Assistant">
+    <img src="images/carte-gestion-chauffage-central.jpg" alt="La carte Gestion Chauffage Central dans Home Assistant" loading="lazy">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/config-thermostat-2.jpg" data-full="images/config-thermostat-2.jpg" data-alt="Photo 4 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 4 : Photo 4 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
-    <img src="images/config-thermostat-2.jpg" alt="Photo 4 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
+  <a href="images/config-thermostat.jpg" data-full="images/config-thermostat.jpg" data-alt="Photo 4 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 4 : Photo 4 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
+    <img src="images/config-thermostat.jpg" alt="Photo 4 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/config-thermostat-3.jpg" data-full="images/config-thermostat-3.jpg" data-alt="Photo 5 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 5 : Photo 5 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
-    <img src="images/config-thermostat-3.jpg" alt="Photo 5 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
+  <a href="images/config-thermostat-2.jpg" data-full="images/config-thermostat-2.jpg" data-alt="Photo 5 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 5 : Photo 5 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
+    <img src="images/config-thermostat-2.jpg" alt="Photo 5 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/config-thermostat-4.jpg" data-full="images/config-thermostat-4.jpg" data-alt="Photo 6 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 6 : Photo 6 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
-    <img src="images/config-thermostat-4.jpg" alt="Photo 6 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
+  <a href="images/config-thermostat-3.jpg" data-full="images/config-thermostat-3.jpg" data-alt="Photo 6 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 6 : Photo 6 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
+    <img src="images/config-thermostat-3.jpg" alt="Photo 6 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
-  <a href="images/config-thermostat-5.jpg" data-full="images/config-thermostat-5.jpg" data-alt="Photo 7 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 7 : Photo 7 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
-    <img src="images/config-thermostat-5.jpg" alt="Photo 7 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
+  <a href="images/config-thermostat-4.jpg" data-full="images/config-thermostat-4.jpg" data-alt="Photo 7 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 7 : Photo 7 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
+    <img src="images/config-thermostat-4.jpg" alt="Photo 7 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
+  </a>
+</figure>
+<figure class="photo-slide" data-slide>
+  <a href="images/config-thermostat-5.jpg" data-full="images/config-thermostat-5.jpg" data-alt="Photo 8 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" aria-label="Agrandir la photo 8 : Photo 8 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !">
+    <img src="images/config-thermostat-5.jpg" alt="Photo 8 — Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle français !" loading="lazy">
   </a>
 </figure>
 </div>
@@ -152,6 +157,18 @@ C’est la partie qui pose le plus de questions, alors je détaille. On ajoute l
 Tout se modifie ensuite via **Configurer** sur l’intégration. Le module peut être une entité `select` (Zigbee2MQTT) ou `climate` (ZHA).
 
 ### 🎨 Ajouter la carte
+
+Voici à quoi ressemble la carte une fois ajoutée au tableau de bord :
+
+<figure>
+  <a href="images/carte-gestion-chauffage-central.jpg">
+    <picture>
+      <source type="image/webp" srcset="images/carte-gestion-chauffage-central.webp">
+      <img src="images/carte-gestion-chauffage-central.jpg" alt="La carte Gestion Chauffage Central dans Home Assistant, avec le thermostat, les personnes présentes, l’alerte de détecteur de fenêtre et la liste des radiateurs" width="1200" height="1998" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  <figcaption>La carte Gestion Chauffage Central dans Home Assistant</figcaption>
+</figure>
 
 **Tableau de bord > Modifier > Ajouter une carte**, puis cherchez **« Chauffage Fil Pilote »**. En YAML, une seule ligne suffit :
 
