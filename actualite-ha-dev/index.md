@@ -1,26 +1,34 @@
 ---
-title: "Actualité HA développement : les bêtas de Home Assistant 2026 expliquées en français"
-description: "Chaque cycle bêta de Home Assistant depuis janvier 2026 suivi en français par XAV59213 : nouveautés en test, correctifs entre bêtas et changements cassants."
+title: "Actualité HA développement : les bêtas de Home Assistant 2026 et 2025 expliquées en français"
+description: "Chaque cycle bêta de Home Assistant de 2026 et de 2025 suivi en français par XAV59213 : nouveautés en test, correctifs entre bêtas et changements cassants."
 image: /actualite-ha-dev/home-assistant-2026-12-beta/images/cover.png
 cover_alt: "Couverture : Actualité HA développement, la bêta de Home Assistant 2026.12"
 date: 2026-11-26
 permalink: /actualite-ha-dev/
 seo:
-  title: "Bêtas Home Assistant 2026 expliquées en français | XAV59213"
+  title: "Bêtas Home Assistant 2026 et 2025 en français | XAV59213"
   type: CollectionPage
 ---
 
 # Actualité HA développement
 
-<p class="section-lead">Je suis sur le <strong>canal de développement</strong> de Home Assistant : j’installe les versions de test avant tout le monde. Cette rubrique suit chaque <strong>cycle bêta mensuel</strong> depuis janvier 2026 : ce qui arrive en test, ce qui est corrigé (ou retiré) d’une bêta à l’autre, les <strong>changements cassants annoncés</strong> et ce qui change pour les développeurs d’intégrations. Toutes les informations viennent des sources officielles (GitHub, notes de la bêta, blog des contributeurs), citées et liées dans chaque article.</p>
+<p class="section-lead">Je suis sur le <strong>canal de développement</strong> de Home Assistant : j’installe les versions de test avant tout le monde. Cette rubrique suit chaque <strong>cycle bêta mensuel</strong> de 2026, et revient aussi sur les douze cycles de 2025 : ce qui arrive en test, ce qui est corrigé (ou retiré) d’une bêta à l’autre, les <strong>changements cassants annoncés</strong> et ce qui change pour les développeurs d’intégrations. Toutes les informations viennent des sources officielles (GitHub, notes de la bêta, blog des contributeurs), citées et liées dans chaque article.</p>
 
 {% assign cycles = site.pages | where: "section", "actualite-ha-dev" | sort: "date" | reverse %}
+{% assign cycles_2026 = cycles | where_exp: "p", "p.version contains '2026.'" %}
+{% assign cycles_2025 = cycles | where_exp: "p", "p.version contains '2025.'" %}
 
-{% include ha-dev-hero.html items=cycles label="Les derniers cycles bêta de Home Assistant" %}
+{% include ha-dev-hero.html items=cycles_2026 label="Les derniers cycles bêta de Home Assistant" %}
 
 ## Tous les cycles bêta de 2026
 
-{% include ha-dev-cards.html items=cycles label="Tous les cycles bêta" %}
+{% include ha-dev-cards.html items=cycles_2026 label="Tous les cycles bêta de 2026" %}
+
+## Tous les cycles bêta de 2025
+
+Les douze cycles de l’année 2025, de la refonte des sauvegardes (2025.1) à l’arrivée de Labs (2025.12), relus à partir des notes officielles et des listes de changements GitHub.
+
+{% include ha-dev-cards.html items=cycles_2025 label="Tous les cycles bêta de 2025" %}
 
 ## Stable, bêta ou dev : quel canal choisir ?
 
