@@ -19,7 +19,7 @@ seo:
 
 <p class="section-lead">Les notes de version et actualités Home Assistant publiées sur Forum Domotique, ainsi que les publications mises en avant. L’<strong>actualité à la une</strong> est la plus récente, sauf si une ou plusieurs publications sont mises en avant.</p>
 
-<p class="ha-note">📰 Retrouvez aussi chaque version 2026 expliquée en détail dans la section <a href="{{ '/actualite-home-assistant/' | relative_url }}">Actualité Home Assistant</a>.</p>
+<p class="ha-note">📰 Retrouvez aussi chaque version 2025 et 2026 expliquée en détail dans la section <a href="{{ '/actualite-home-assistant/' | relative_url }}">Actualité Home Assistant</a>.</p>
 
 {% assign news_legacy = site.pages | where: "section", "actualites" | where_exp: "item", "item.canonical_url == nil" %}
 {% assign news_ha = site.pages | where: "section", "actualite-ha" %}
