@@ -22,7 +22,7 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
   <div class="hero-caption">
     <div class="tag">Test produit</div>
     <h2><a href="contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html">Test Nuki Smart Lock Pro 5e génération</a></h2>
-    <p class="excerpt">Installation, Keypad, Door Sensor, Fob, Auto Unlock et détection de vol : mon premier volet d’essai, au quotidien.</p>
+    <p class="excerpt">Installation, Keypad, Door Sensor, Fob, Auto Unlock et détection de vol : mon premier volet d’essai, au quotidien. Code promo -15 % en décembre.</p>
     <a class="hero-btn" href="contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html">Lire le test</a>
   </div>
 </article>

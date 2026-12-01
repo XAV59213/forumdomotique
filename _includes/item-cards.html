@@ -37,6 +37,7 @@
       <div class="tag">{{ p.section }}</div>
       {% endif %}
       <h3>{{ p.product | default: p.title }}</h3>
+      {% if p.promo_mention %}<p class="promo-mention promo-mention-card">{{ p.promo_mention }}</p>{% endif %}
       <p>{{ p.description }}</p>
       {% if p.date %}<p class="card-date">{{ p.date | date: "%d/%m/%Y" }}</p>{% endif %}
       {% include auteur.html class="auteur-card" %}

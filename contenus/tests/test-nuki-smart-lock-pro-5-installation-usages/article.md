@@ -6,6 +6,7 @@ cover_alt: "Nuki Smart Lock Pro de 5e génération installée à l’intérieur 
 date: 2026-11-25
 section: tests
 featured: true
+promo_mention: "Code promo -15 % en décembre"
 product: "Smart Lock Pro 5e génération"
 brand: Nuki
 tags:
@@ -41,6 +42,23 @@ seo:
 {% include product-meta.html %}
 
 <p class="ha-note" role="note">Produit offert par Nuki pour ce test, avis indépendant. Les liens vers la boutique Nuki ne sont pas des liens affiliés. Détail : <a href="{{ '/mentions-legales/' | relative_url }}">mentions légales et transparence</a>.</p>
+
+<aside class="code-promo" aria-labelledby="code-promo-nuki-titre">
+  <h2 id="code-promo-nuki-titre">Code promo réservé aux lecteurs de Forum Domotique</h2>
+  <figure class="code-promo-visuel">
+    <picture>
+      <source type="image/webp" srcset="{{ '/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/code-promo-nuki-15-decembre-2026.webp' | relative_url }}">
+      <img src="{{ '/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/code-promo-nuki-15-decembre-2026.jpg' | relative_url }}" alt="Code promo forumdomotique15 : 15 % de remise sur les Nuki Smart Lock Go, Pro et Ultra, du 1er au 31 décembre 2026, avec la Smart Lock Pro installée, anneau lumineux bleu allumé." width="1200" height="630" loading="lazy" decoding="async">
+    </picture>
+  </figure>
+  <p class="code-promo-code"><span>Code</span> <strong>forumdomotique15</strong></p>
+  <ul>
+    <li>15&nbsp;% de remise sur les serrures Nuki Smart Lock Go, Pro et Ultra (modèles seuls, version européenne)</li>
+    <li>valable du 1er au 31 décembre 2026</li>
+    <li>utilisable une fois par personne, non cumulable avec d’autres réductions, limité à 1&nbsp;000 utilisations</li>
+  </ul>
+  <p class="code-promo-shop">Pour la Smart Lock Pro, le code s’utilise sur la <a href="https://nuki.io/fr-fr/produits/smart-lock-pro-5eme-gen" rel="noopener noreferrer">boutique officielle Nuki</a>.</p>
+</aside>
 
 <section class="carousel photo-carousel" data-carousel data-lightbox aria-roledescription="carrousel" aria-label="Photos du matériel Nuki" tabindex="0">
 <div class="carousel-track" data-track>
