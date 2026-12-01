@@ -26,6 +26,8 @@ layout: default
 
   {% if stable %}
   <p class="hd-stable-link">✅ Cette bêta est devenue la version stable <strong>{{ page.version }}</strong> : <a href="{{ stable.url | relative_url }}">lire l’article complet de la rubrique Actualité HA</a>.</p>
+  {% elsif final %}
+  <p class="hd-stable-link">✅ Cette bêta est devenue la version stable <strong>{{ page.version }}</strong> le {{ final.date_fr }} : <a href="{{ page.release_url }}">notes officielles de la version (en anglais)</a>.</p>
   {% else %}
   <p class="hd-stable-link hd-ongoing">🧪 Bêta en cours : cet article suit les versions de test publiées jusqu’au {{ last_beta.date_fr }}. Les fonctionnalités peuvent encore changer avant la version finale.</p>
   {% endif %}

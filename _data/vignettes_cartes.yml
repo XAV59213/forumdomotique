@@ -1,5 +1,125 @@
 # Vignettes redimensionnées pour les cartes et carrousels (générées, originaux intacts).
 
+"actualite-ha-dev/home-assistant-2025-1-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-1-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-1-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-1-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-1-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-10-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-10-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-10-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-10-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-10-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-11-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-11-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-11-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-11-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-11-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-12-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-12-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-12-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-12-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-12-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-2-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-2-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-2-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-2-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-2-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-3-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-3-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-3-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-3-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-3-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-4-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-4-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-4-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-4-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-4-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-5-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-5-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-5-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-5-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-5-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-6-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-6-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-6-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-6-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-6-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-7-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-7-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-7-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-7-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-7-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-8-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-8-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-8-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-8-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-8-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
+"actualite-ha-dev/home-assistant-2025-9-beta/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-9-beta-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-9-beta-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-9-beta-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2025-9-beta-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630
+
 "actualite-ha-dev/home-assistant-2026-1-beta/images/cover.png":
   card_webp: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2026-1-beta-images-cover-png-card.webp
   card_jpg: /assets/images/vignettes-cartes/actualite-ha-dev-home-assistant-2026-1-beta-images-cover-png-card.jpg
