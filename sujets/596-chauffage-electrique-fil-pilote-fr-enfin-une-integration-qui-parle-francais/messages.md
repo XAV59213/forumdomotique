@@ -25,7 +25,7 @@ seo:
 </figure>
 <figure class="photo-slide" data-slide>
   <a href="images/carte-gestion-chauffage-central.jpg" data-full="images/carte-gestion-chauffage-central.jpg" data-alt="La carte Gestion Chauffage Central dans Home Assistant" aria-label="Agrandir la photo 3 : La carte Gestion Chauffage Central dans Home Assistant">
-    <img src="images/carte-gestion-chauffage-central.jpg" alt="La carte Gestion Chauffage Central dans Home Assistant" loading="lazy">
+    <img src="images/carte-gestion-chauffage-central.jpg" alt="La carte Gestion Chauffage Central dans Home Assistant" width="1410" height="2348" loading="lazy">
   </a>
 </figure>
 <figure class="photo-slide" data-slide>
@@ -160,11 +160,11 @@ Tout se modifie ensuite via **Configurer** sur l’intégration. Le module peut 
 
 Voici à quoi ressemble la carte une fois ajoutée au tableau de bord :
 
-<figure>
+<figure class="apercu-carte">
   <a href="images/carte-gestion-chauffage-central.jpg">
     <picture>
       <source type="image/webp" srcset="images/carte-gestion-chauffage-central.webp">
-      <img src="images/carte-gestion-chauffage-central.jpg" alt="La carte Gestion Chauffage Central dans Home Assistant, avec le thermostat, les personnes présentes, l’alerte de détecteur de fenêtre et la liste des radiateurs" width="1200" height="1998" loading="lazy" decoding="async">
+      <img src="images/carte-gestion-chauffage-central.jpg" alt="La carte Gestion Chauffage Central dans Home Assistant, avec le thermostat, les personnes présentes, l’alerte de détecteur de fenêtre et la liste des radiateurs" width="1410" height="2348" loading="lazy" decoding="async">
     </picture>
   </a>
   <figcaption>La carte Gestion Chauffage Central dans Home Assistant</figcaption>

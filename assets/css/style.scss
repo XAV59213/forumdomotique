@@ -2045,6 +2045,43 @@ figure.creation-video-figure figcaption {
   }
 }
 
+/* Les pages de sujets n’ont pas .article-body. Sans height:auto, les attributs
+   width/height du HTML étirent l’image (max-width:100% du thème Cayman). */
+.main-content figure:not(.photo-slide):not(.bistrot-cover):not(.apropos-figure):not(.creation-video-figure) img {
+  height: auto;
+}
+
+/* Capture portrait (carte Lovelace, etc.) : largeur lisible sur téléphone, ratio conservé. */
+.main-content figure.apercu-carte,
+.article-body figure.apercu-carte {
+  max-width: 380px;
+  width: 100%;
+  margin: 1.1rem auto 1.5rem;
+}
+.main-content figure.apercu-carte a,
+.main-content figure.apercu-carte picture,
+.article-body figure.apercu-carte a,
+.article-body figure.apercu-carte picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+.main-content figure.apercu-carte img,
+.article-body figure.apercu-carte img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* Carrousel : ne jamais déformer une capture portrait dans le cadre. */
+.photo-slide img {
+  object-fit: contain;
+}
+
 /* ——— Coin bistrot de la domotique ——— */
 .feature-card .tag-bistrot,
 .tag-bistrot {
