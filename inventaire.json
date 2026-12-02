@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-01T19:49:31.478577+01:00",
+  "generated": "2026-12-02T19:10:48.000000+01:00",
   "author": "XAV59213",
   "profile": "https://forumdomotique.com/profile/106-xav59213/",
-  "forum_posts": 392,
-  "forum_topics": 221,
+  "forum_posts": 393,
+  "forum_topics": 222,
   "topics_started": 56,
   "cms_articles": 10,
   "other_commented_articles": 2,
@@ -2478,6 +2478,17 @@
       "folder": "sujets/4108-code-promo-nuki-15-pour-les-lecteurs-de-forum-domotique-jusquau-31-decembre-2026",
       "n_images": 0,
       "started_by_xavier": true
+    },
+    {
+      "topic_id": "4105",
+      "title": "Commande intelligente de volet roulant ?",
+      "category": "Café Domotique",
+      "n_posts": 1,
+      "first_date": "2026-12-02T18:07:00Z",
+      "url": "https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/",
+      "folder": "sujets/4105-commande-intelligente-de-volet-roulant",
+      "n_images": 0,
+      "started_by_xavier": false
     }
   ],
   "cms": [
