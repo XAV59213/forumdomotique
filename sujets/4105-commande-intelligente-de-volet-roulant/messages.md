@@ -1,9 +1,9 @@
 ---
 title: "Commande intelligente de volet roulant ?"
-description: "Commande intelligente de volet roulant ? Réponse de XAV59213 du 2 décembre 2026, avec un exemple d’automatisation Home Assistant qui ferme les volets 30 minutes après le coucher du soleil."
+description: "Commande intelligente de volet roulant ? Réponses de XAV59213 des 30 novembre et 2 décembre 2026, avec un conseil matériel Zigbee et un exemple d’automatisation Home Assistant qui ferme les volets 30 minutes après le coucher du soleil."
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
-date: 2026-12-02
+date: 2026-11-30
 seo:
   title: "Commande intelligente de volet roulant (sujet 4105) | XAV59213"
 cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
@@ -15,21 +15,39 @@ cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 - **Catégorie :** [Café Domotique](https://forumdomotique.com/forums/85-caf%C3%A9-domotique/)
 - **Sujet :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/
 - **Auteur du premier message du sujet :** un autre membre (XAV59213 a répondu dans ce sujet)
-- **Messages de XAV59213 archivés dans cette page :** 1
-- **Message archivé de XAV59213 :** 2 décembre 2026 à 19:07 (Europe/Paris)
+- **Messages de XAV59213 archivés dans cette page :** 2
+- **Premier message de XAV59213 :** 30 novembre 2026 à 17:31 (Europe/Paris)
+- **Dernier message de XAV59213 :** 2 décembre 2026 à 19:07 (Europe/Paris)
 
 ---
 
 ## Question d’origine (résumé)
 
-Un autre membre, domi59, a ouvert ce sujet pour remplacer un module de volet roulant et piloter l’ouverture et la fermeture de façon plus moderne, y compris selon le soleil. Ce message répond à une question de suivi de domi59 : il souhaite que les volets s’actionnent aussi pendant une absence prolongée, en tenant compte des heures de lever et de coucher du soleil.
+Un autre membre, domi59, a ouvert ce sujet pour remplacer un module de volet roulant et piloter l’ouverture et la fermeture de façon plus moderne, y compris selon le soleil. Le premier message de XAV59213 lui conseille une solution Zigbee et Home Assistant. Le second répond à une question de suivi de domi59 : il souhaite que les volets s’actionnent aussi pendant une absence prolongée, en tenant compte des heures de lever et de coucher du soleil.
 
 ---
 
-## Message 1 — 2 décembre 2026 à 19:07 (Europe/Paris)
+## Message 1 — 30 novembre 2026 à 17:31 (Europe/Paris)
+
+- **Identifiant :** `5604`
+- **Lien :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/?do=findComment&comment=5604
+
+Bonjour Dom,
+
+De mon côté je passe principalement en Zigbee chez moi. Je ne veux plus de modules WiFi ni d’interrupteurs WiFi, et surtout je privilégie le local (pas de dépendance au cloud).
+
+Donc pour ton volet Somfy, je te conseille plutôt un module Zigbee (type NodOn SIN-4-RS-20 ou Nous B4Z) avec une clé Zigbee (SMLIGHT par exemple) + Home Assistant. C’est plus fiable, plus réactif, et tout reste en local.
+
+Pour la luminosité aussi : un capteur Zigbee comme l’**Aqara Light Sensor T1 (GZCGQ11LM)**. Il remonte les lux en local et les automatisations se font dans Home Assistant.
+
+Le DieseRC (WiFi/Tuya) fera le job basique, mais ce n’est plus le type de solution que je recommande.
+
+---
+
+## Message 2 — 2 décembre 2026 à 19:07 (Europe/Paris)
 
 - **Identifiant :** `5613`
-- **Lien :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/#findComment-5613
+- **Lien :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/?do=findComment&comment=5613
 
 Bonjour domi59,
 
