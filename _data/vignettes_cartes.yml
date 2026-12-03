@@ -938,3 +938,13 @@
   card_h: 450
   wide_w: 1200
   wide_h: 630
+
+"actualite-home-assistant/home-assistant-2026-12/images/cover.png":
+  card_webp: /assets/images/vignettes-cartes/actualite-home-assistant-home-assistant-2026-12-images-cover-png-card.webp
+  card_jpg: /assets/images/vignettes-cartes/actualite-home-assistant-home-assistant-2026-12-images-cover-png-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/actualite-home-assistant-home-assistant-2026-12-images-cover-png-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/actualite-home-assistant-home-assistant-2026-12-images-cover-png-wide.jpg
+  card_w: 800
+  card_h: 450
+  wide_w: 1200
+  wide_h: 630

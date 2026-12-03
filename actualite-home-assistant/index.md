@@ -2,8 +2,8 @@
 title: "Actualité Home Assistant : toutes les mises à jour 2025 et 2026 expliquées en français"
 description: "Chaque version mensuelle de Home Assistant expliquée en français par XAV59213 : nouveautés, intégrations, breaking changes et conseils de mise à jour."
 
-image: /actualite-home-assistant/home-assistant-2026-11/images/cover.png
-date: 2026-11-20
+image: /actualite-home-assistant/home-assistant-2026-12/images/cover.png
+date: 2026-12-02
 permalink: /actualite-home-assistant/
 seo:
   title: "Actualité Home Assistant 2026 : chaque version en français"

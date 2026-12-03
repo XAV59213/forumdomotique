@@ -2,8 +2,8 @@
 layout: ha-dev
 title: 'Bêta Home Assistant 2026.12 : un dialogue de volets qu’on attrape, des boutons multi-appuis et Home Assistant Link'
 short_title: 'Bêta 2026.12 : volets dessinés et boutons multi-appuis'
-description: 'La bêta de Home Assistant 2026.12 en cours en français : dialogue des volets redessiné, boutons multi-appuis, voix nouvelle génération, Freebox et Météo-France.'
-excerpt_fr: 'Bêta en cours : le dialogue des volets dessine votre volet, les boutons gèrent double appui et appui long, la voix nouvelle génération arrive dans Labs, et Cloud devient Link. Pour nous : volets Freebox et alerte Météo-France à vérifier.'
+description: 'La bêta de Home Assistant 2026.12 (25 novembre – 2 décembre 2026) en français : dialogue des volets, boutons multi-appuis, correctifs des huit bêtas.'
+excerpt_fr: 'Le cycle bêta de la dernière version de l’année : dialogue des volets dessiné, boutons multi-appuis, voix nouvelle génération et Home Assistant Link. Pendant la bêta, Bambu Lab est retirée, les stores Somfy RTS d’Overkiz deviennent des stores à inclinaison et les correctifs pleuvent (94 changements dans la b3).'
 image: /actualite-ha-dev/home-assistant-2026-12-beta/images/cover.png
 cover_alt: 'Couverture : la bêta de Home Assistant 2026.12, décembre 2026'
 date: 2026-11-25
@@ -11,9 +11,9 @@ section: actualite-ha-dev
 cycle: 2026-12
 version: '2026.12'
 month: Décembre 2026
-planned_fr: 2 décembre 2026
-release_url: https://rc.home-assistant.io/blog/2026/11/25/release-202612/
-official_title: '2026.12 Beta: Under cover 🪟'
+release_url: https://www.home-assistant.io/blog/2026/12/02/release-202612/
+official_title: '2026.12: Under cover 🪟'
+changelog_url: https://www.home-assistant.io/changelogs/core-2026.12/
 forum_url: https://forumdomotique.com/forums/topic/4102-home-assistant-202612-b%C3%AAta-un-dialogue-de-volets-quon-attrape-des-boutons-multi-appuis-et-home-assistant-link/
 gallery:
 - src: images/cover-more-info.webp
@@ -46,7 +46,7 @@ seo:
   title: "Bêta Home Assistant 2026.12 – volets et multi-appuis | XAV59213"
   type: NewsArticle
 ---
-La bêta de la dernière version de l’année est en cours. La **2026.12.0b0** a été publiée le **25 novembre 2026** au soir, suivie de la **b1** et de la **b2** le **26 novembre**. Les notes de la bêta annoncent la sortie et sa *release party* pour le **2 décembre 2026**. Rien n’est figé : comme le rappellent ces notes, certaines fonctionnalités **peuvent ne pas arriver** dans la version finale, et une intégration annoncée a d’ailleurs déjà été retirée.
+La **2026.12.0b0** a été publiée le **25 novembre 2026** au soir, et la version stable, dernière de l’année, le **2 décembre 2026** à 19 h 57 (heure de Paris), après **sept bêtas correctives** et **215 changements**. Comme le rappelaient les notes de la bêta, rien n’était figé : l’intégration **Bambu Lab**, annoncée au départ, a été retirée dès la b1, et la version finale compte **15 nouvelles intégrations** au lieu des 16 annoncées. Voici ce qui était en test, puis ce qui a bougé d’une bêta à l’autre.
 
 <div class="ha-callout info" markdown="1">
 **En bref**
@@ -54,10 +54,11 @@ La bêta de la dernière version de l’année est en cours. La **2026.12.0b0** 
 - 🔘 **Boutons** : double, triple ou quadruple appui, appui long qui se répète, relâchement, pour toutes les marques qui suivent la nouvelle norme.
 - 🗣️ **Voix nouvelle génération** dans Labs, minuteurs vocaux visibles dans Home Assistant, lecteur de caméra unifié, batteries **mesurées** dans le tableau Énergie.
 - 🔗 **Home Assistant Cloud devient Home Assistant Link**, sans rien à faire de votre côté.
+- 🔁 **Pendant la bêta** : Bambu Lab retirée (b1), volets MQTT avec inclinaison (b2), une b3 de 94 changements, les stores Somfy RTS d’Overkiz passés en stores à inclinaison (b4), et une série de correctifs Shelly (b6).
 - 🇫🇷 Pour nous : les **volets roulants Freebox** arrivent, et l’**état de l’alerte Météo-France** change (à vérifier dans vos automatisations).
 </div>
 
-## 🧪 Ce qui est en test
+## 🧪 Ce qui était en test
 
 ### 🪟 Un dialogue de volets qu’on attrape
 
@@ -67,7 +68,7 @@ Le dialogue commun à tous les volets (stores, volets, rideaux, portes de garage
 
 ### 🔘 Des boutons qui en font plus
 
-Le déclencheur **Bouton appuyé** fonctionne désormais aussi avec les télécommandes et interrupteurs muraux, avec un **nombre d’appuis** : double, triple ou quadruple. Deux nouveaux déclencheurs arrivent : **Bouton maintenu**, qui peut se répéter à intervalle tant que le bouton est maintenu (pour faire varier une lumière pas à pas), et **Fin du maintien**, au relâchement. Une condition **Le bouton est maintenu** les accompagne. C’est une première étape : pour l’instant, Universal Devices ISY/IoX gère tout, Lutron Caséta et OpenDisplay en partie. Les automatisations existantes ne changent pas tant qu’on n’utilise pas ces options.
+Le déclencheur **Bouton appuyé** fonctionne désormais aussi avec les télécommandes et interrupteurs muraux, avec un **nombre d’appuis** : double, triple ou quadruple. Deux nouveaux déclencheurs arrivent : **Bouton maintenu**, qui peut se répéter à intervalle tant que le bouton est maintenu (pour faire varier une lumière pas à pas), et **Fin du maintien**, au relâchement. Une condition **Le bouton est maintenu** les accompagne. C’est une première étape : dans la version finale, ZHA (pour la plupart des télécommandes Zigbee) et Universal Devices ISY/IoX gèrent tout, Lutron Caséta et OpenDisplay le seul « Bouton appuyé ». Les automatisations existantes ne changent pas tant qu’on n’utilise pas ces options.
 
 ### 🗣️ Voix nouvelle génération (Labs) et minuteurs vocaux
 
@@ -99,7 +100,7 @@ Le changement annoncé en octobre est officiel : même service, nouveau nom et n
 
 ### 🧩 Intégrations
 
-Les notes de la bêta annoncent **16 nouvelles intégrations**, dont Electrolux (développée par Electrolux, pour AEG et Frigidaire aussi), E3/DC, Powersensor, Intesis Modbus, Tile BLE (traceurs Tile en local), Trimlight, plusieurs intégrations **infrarouges** (BenQ, Croma, Daikin, Fujitsu, NAD, Sony) et la Liste de minuteurs.
+Les notes de la bêta annonçaient **16 nouvelles intégrations** (15 dans la version finale, Bambu Lab ayant été retirée), dont Electrolux (développée par Electrolux, pour AEG et Frigidaire aussi), E3/DC, Powersensor, Intesis Modbus, Tile BLE (traceurs Tile en local), Trimlight, plusieurs intégrations **infrarouges** (BenQ, Croma, Daikin, Fujitsu, NAD, Sony) et la Liste de minuteurs.
 
 Parmi les améliorations, deux nous concernent directement. La **Freebox** peut désormais **piloter les volets roulants** appairés à une Freebox Delta ou Freebox Home, et affiche le trafic de ses ports LAN. **Overkiz** pilote les fours et gère les sèche-serviettes Atlantic à niveaux de chauffe.
 
@@ -111,21 +112,34 @@ Deux intégrations sont retirées : **Crownstone**, dont le service cloud a ferm
 
 **b2 (26 novembre, 18 h 25, 18 changements).** Les volets MQTT gagnent les **angles et positions d’inclinaison** [#194600](https://github.com/home-assistant/core/pull/194600). **Météo-France** atteint le niveau **or** de l’échelle de qualité [#194410](https://github.com/home-assistant/core/pull/194410). Overkiz ne se recharge plus quand une passerelle redémarrée réannonce ses appareils [#193278](https://github.com/home-assistant/core/pull/193278), et abandonne la découverte Zeroconf sans code PIN de passerelle [#194723](https://github.com/home-assistant/core/pull/194723). Une automatisation YAML avec une clé nulle ne bloque plus le chargement [#194740](https://github.com/home-assistant/core/pull/194740). Toutes les pages de la liste des agendas Google sont chargées [#194791](https://github.com/home-assistant/core/pull/194791), et les échecs de mise à jour du firmware SMLIGHT sont signalés [#193741](https://github.com/home-assistant/core/pull/193741).
 
+**b3 (30 novembre, 13 h 19, 94 changements).** La plus grosse bêta du cycle, essentiellement corrective. Les lamelles BleBox à 180° se ferment vers la **butée la plus proche** [#194689](https://github.com/home-assistant/core/pull/194689). Les **actions de code PIN Schlage** sont réservées aux administrateurs [#195204](https://github.com/home-assistant/core/pull/195204), et Velbus masque un éventuel mot de passe dans ses diagnostics [#195272](https://github.com/home-assistant/core/pull/195272). Les règles de pare-feu UniFi sont regroupées sous un appareil enfant par règle [#194557](https://github.com/home-assistant/core/pull/194557). Le minuteur de mise en veille de Music Assistant est retiré (*revert*) [#194896](https://github.com/home-assistant/core/pull/194896). MQTT met en cache les messages reçus par sujet et par encodage [#194841](https://github.com/home-assistant/core/pull/194841). Le thermostat Matter ne prend plus 0 °C pour une valeur inconnue [#194800](https://github.com/home-assistant/core/pull/194800), la consigne tado reste synchronisée avec l’état de la zone [#192820](https://github.com/home-assistant/core/pull/192820), et la luminosité Twinkly sous 1 % n’éteint plus la lumière [#192824](https://github.com/home-assistant/core/pull/192824). Le serveur MCP prend en charge PKCE et les indicateurs de ressource OAuth2 [#195129](https://github.com/home-assistant/core/pull/195129). On note aussi des correctifs webOS, Samsung TV, SmartThings, Fibaro, Shelly et Overkiz.
+
+**b4 (2 décembre, 0 h 54, 47 changements).** Un changement de comportement important pour les possesseurs de stores Somfy : les **stores vénitiens Somfy RTS à inclinaison seule** d’Overkiz deviennent des **stores à inclinaison** [#194732](https://github.com/home-assistant/core/pull/194732) (voir les changements cassants plus bas), et les volets Overkiz sans retour d’état sont en état supposé [#194737](https://github.com/home-assistant/core/pull/194737). Les déclencheurs de boutons s’appuient sur les capacités des entités pour filtrer le sélecteur [#194794](https://github.com/home-assistant/core/pull/194794). Le **volet template** gagne les options de position d’inclinaison [#194770](https://github.com/home-assistant/core/pull/194770), et Qbus ferme ses lamelles vers la butée la plus proche [#195343](https://github.com/home-assistant/core/pull/195343). Telegram bot déprécie par défaut les téléchargements SSL non vérifiés [#195700](https://github.com/home-assistant/core/pull/195700). Côté voix, l’interruption de la vérification du mot d’activation est enregistrée dans les traces Assist [#195373](https://github.com/home-assistant/core/pull/195373), et le satellite Wyoming redémarre son pipeline après une erreur [#192999](https://github.com/home-assistant/core/pull/192999). Le frontend passe en 20261125.2 [#195624](https://github.com/home-assistant/core/pull/195624).
+
+**b5 (2 décembre, 1 h 35, 1 changement).** Une simple mise à jour de bibliothèque (pydantic 2.14.4) [#194911](https://github.com/home-assistant/core/pull/194911).
+
+**b6 (2 décembre, 12 h 49, 6 changements).** Quatre correctifs **Shelly** : identifiant unique des boutons de code infrarouge [#195894](https://github.com/home-assistant/core/pull/195894), erreurs RPC à l’arrêt du scanner Bluetooth [#195952](https://github.com/home-assistant/core/pull/195952) et lors des événements de connexion [#195972](https://github.com/home-assistant/core/pull/195972), diagnostics d’un appareil non initialisé [#195967](https://github.com/home-assistant/core/pull/195967). ZHA passe en 2.5.2 [#195925](https://github.com/home-assistant/core/pull/195925) et le frontend en 20261125.3 [#195996](https://github.com/home-assistant/core/pull/195996).
+
+**b7 (2 décembre, 17 h 16, 10 changements).** Le volume d’Assist fonctionne avec les lecteurs qui ne connaissent que les pas de volume [#195924](https://github.com/home-assistant/core/pull/195924), l’état du lecteur multimédia universel est corrigé après rechargement [#195717](https://github.com/home-assistant/core/pull/195717), les réglages audio du satellite Wyoming sont transmis au pipeline [#195887](https://github.com/home-assistant/core/pull/195887), et l’effacement des exclusions de Nmap Tracker est corrigé [#195684](https://github.com/home-assistant/core/pull/195684). Frontend 20261125.4 [#196029](https://github.com/home-assistant/core/pull/196029).
+
+**2026.12.0 (2 décembre, 19 h 57).** La version stable, avec selon la release GitHub **5 111 pull requests de 626 personnes** et 15 nouvelles intégrations.
+
 ## ⚠️ Changements cassants annoncés
 
-La liste est longue (plus de trente entrées). Voici celles qui méritent le plus d’attention :
+La liste finale est longue (une quarantaine d’entrées). Voici celles qui méritent le plus d’attention :
 
 - **Météo-France** : l’état du capteur d’alerte était toujours en français (Vert, Jaune, Orange, Rouge). Il devient **green, yellow, orange ou red**, et s’affiche dans votre langue dans l’interface. **Mettez à jour vos automatisations, scripts et templates** qui testent cet état.
 - **Matter** : les prises multiples nommées par l’appareil deviennent des **appareils enfants**. Les identifiants d’entité ne changent pas, mais le `friendly_name` oui. Les volets Matter de type volet roulant prennent la classe *shutter*.
 - **Zigbee (ZHA)** : même logique d’appareils enfants pour les interrupteurs multi-canaux, les multiprises et les doubles variateurs. Les identifiants restent les mêmes, mais les noms affichés changent.
 - **Z-Wave** : plusieurs modules de volets prennent la classe de ce qu’ils pilotent (volet, store, portail…) au lieu de *window*. Il faut aussi au minimum **zwave-js-server 3.12.0**, soit l’app Z-Wave JS en version 1.11.0 ou plus.
 - **Supervisor** : la commande WebSocket `supervisor/api` est réservée aux administrateurs. L’app communautaire Home Assistant Matter Hub doit être en **version 2.1.0** ou plus.
+- **Overkiz** (ajouté pendant la bêta, b4) : les stores vénitiens **Somfy RTS** à inclinaison seule n’ont plus d’actions Ouvrir / Fermer / Stop ; utilisez `cover.open_cover_tilt`, `cover.close_cover_tilt` et `cover.stop_cover_tilt`, ou les nouveaux boutons d’inclinaison pas à pas.
 - **Recorder et SQL** : un `%` suivi de deux chiffres hexadécimaux dans le nom de la base de données ou le chemin SQLite est désormais décodé. Écrivez `%25` pour garder un `%`.
 - **AccuWeather** (attributs en minuscules), **AprilAire** (migration d’adresse MAC impossible à annuler), **SmartThings** (plus de connexion par Home Assistant Cloud pour les nouvelles installations), **System Bridge** (actions réservées aux administrateurs), **Tuya** (unités vides supprimées, ce qui peut interrompre des statistiques).
 
 ## 👩‍💻 Côté développeurs
 
-Les notes de la bêta signalent 12 billets du blog des contributeurs, notamment :
+Les notes de la version signalent 14 billets du blog des contributeurs, notamment :
 - [Les apps perdent quatre capacités Linux par défaut](https://contributors.home-assistant.io/blog/2026/11/06/apps-fewer-default-capabilities/)
 - [Les volets peuvent décrire leur position d’inclinaison](https://contributors.home-assistant.io/blog/2026/11/25/cover-tilt-position/)
 - [Les cartes de dashboard peuvent être livrées en ZIP](https://contributors.home-assistant.io/blog/2026/11/24/dashboard-cards-zip-files/)
@@ -137,12 +151,16 @@ Les notes de la bêta signalent 12 billets du blog des contributeurs, notamment 
 
 Pour les intégrations personnalisées, un formulaire qui renvoie un type de résultat sous forme de texte simple (`"form"`, `"abort"`) au lieu de l’énumération `FlowResultType` **échoue désormais** avec une erreur `TypeError`.
 
+## 🧭 Pour le canal bêta
+
+Si vous avez des stores vénitiens **Somfy RTS** pilotés par Overkiz, c’est le changement arrivé en cours de route à ne pas manquer : vérifiez vos automatisations qui appellent `cover.open_cover` ou `cover.close_cover` sur ces stores. Et si vous testez la voix nouvelle génération, les traces Assist indiquent désormais quand la vérification du mot d’activation a été interrompue.
+
 <div class="ha-avis" markdown="1">
 **💬 Mon avis**
 
-Sur le papier, cette bêta est faite pour moi : des volets mieux pensés, des **volets Freebox** enfin pilotables, et des boutons qui gèrent le double appui et l’appui long. Je garde un œil sur le changement de l’alerte Météo-France, qui peut casser des automatisations si on ne l’anticipe pas. Je compléterai cet article au fil des prochaines bêtas.
+Ce cycle a tenu ses promesses : le dialogue des volets et les **volets Freebox** sont bien arrivés dans la version finale, et les boutons multi-appuis aussi, avec ZHA parmi les premières intégrations compatibles. La b3, avec ses 94 changements, montre tout le travail de finition qu’il reste à faire entre une bêta et une version stable. Mon point de vigilance n’a pas changé : l’alerte Météo-France passe en `green` / `yellow` / `orange` / `red`, à vérifier avant de mettre à jour.
 </div>
 
-Vous êtes sur la bêta 2026.12 ? Partagez vos retours sur le forum, en indiquant le numéro de bêta.
+Vous avez suivi la bêta 2026.12 ? Partagez vos retours sur le forum, en indiquant le numéro de bêta.
 
 <p class="ha-signature">— XAV59213</p>

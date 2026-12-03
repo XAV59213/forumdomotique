@@ -10,7 +10,6 @@ cover_alt: "Couverture : nouveautés de Home Assistant 2026.11, novembre 2026"
 date: 2026-11-04
 release_date: 2026-11-04
 section: actualite-ha
-featured: true
 version: "2026.11"
 month: "Novembre 2026"
 official_title: "2026.11: A lot in store!"

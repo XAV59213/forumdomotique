@@ -3,7 +3,7 @@ title: "Actualité HA développement : les bêtas de Home Assistant 2026 et 2025
 description: "Chaque cycle bêta de Home Assistant de 2026 et de 2025 suivi en français par XAV59213 : nouveautés en test, correctifs entre bêtas et changements cassants."
 image: /actualite-ha-dev/home-assistant-2026-12-beta/images/cover.png
 cover_alt: "Couverture : Actualité HA développement, la bêta de Home Assistant 2026.12"
-date: 2026-11-26
+date: 2026-12-02
 permalink: /actualite-ha-dev/
 seo:
   title: "Bêtas Home Assistant 2026 et 2025 en français | XAV59213"
