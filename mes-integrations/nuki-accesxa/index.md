@@ -239,7 +239,7 @@ C’est l’invitation de Xavier : l’intégration avance vite, et elle sera me
 
 - **Un bug, une idée, une demande de fonction ?** [Ouvre une issue](https://github.com/XAV59213/nuki_accesxa/issues/new/choose) (des modèles sont fournis, en français ou en anglais). Avant de créer une issue, regarde la FAQ et le dépannage du README, et les [issues existantes](https://github.com/XAV59213/nuki_accesxa/issues).
 - **Tu codes ?** Propose une [pull request](https://github.com/XAV59213/nuki_accesxa/pulls) : le guide [CONTRIBUTING](https://github.com/XAV59213/nuki_accesxa/blob/main/CONTRIBUTING.md) demande une fonction ou un correctif par demande, avec ses tests et le `CHANGELOG.md` à jour.
-- **Une question d’usage ?** Le [Forum Domotique](https://forumdomotique.com/) est plus adapté qu’une issue.
+- **Une question d’usage ?** Le sujet [Nuki Accès XA : le Keypad, enfin géré par Home Assistant](https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/) sur le Forum Domotique est plus adapté qu’une issue.
 
 <div class="ha-note">
 <p>🔒 <strong>Dans une issue, n’écris jamais</strong> : ton jeton d’API Nuki, un code PIN, un nom de personne, une adresse réelle ou l’identifiant d’une serrure. Utilise plutôt le téléchargement des <strong>diagnostics</strong> de l’intégration, dont les valeurs sont masquées.</p>
@@ -251,6 +251,9 @@ Ce texte présente Nuki Accès XA dans Mes intégrations. Un second volet du tes
 
 - Le [test de la Nuki Smart Lock Pro 5<sup>e</sup> génération](https://xav59213.github.io/forumdomotique/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html) : installation et usages au quotidien, avec le Keypad 2 NFC, le Door Sensor et le Fob.
 - Le [code promo lecteurs `forumdomotique15`](https://forumdomotique.com/forums/topic/4108-code-promo-nuki-%E2%88%9215-pour-les-lecteurs-de-forum-domotique-jusquau-31-d%C3%A9cembre-2026/) (−15 % sur la boutique Nuki, jusqu’au 31 décembre 2026). Voir aussi les [mentions légales]({{ '/mentions-legales/' | relative_url }}) du site.
+- Le [sujet sur Forum Domotique](https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/) : présentation de Nuki Accès XA, pour en discuter.
 - Le dépôt : [github.com/XAV59213/nuki_accesxa](https://github.com/XAV59213/nuki_accesxa), le [journal des versions](https://github.com/XAV59213/nuki_accesxa/blob/main/CHANGELOG.md) et le [README en anglais](https://github.com/XAV59213/nuki_accesxa/blob/main/README.en.md).
 
-<p class="ha-signature">Un retour d’expérience avec Nuki Accès XA ? Racontez-le sur le <a href="https://forumdomotique.com/">Forum Domotique</a>.</p>
+<p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
+
+<p class="ha-signature">Un retour d’expérience avec Nuki Accès XA ? Racontez-le sur le <a href="https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/">Forum Domotique</a>.</p>
