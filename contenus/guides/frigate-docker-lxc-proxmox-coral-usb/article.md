@@ -548,9 +548,9 @@ Ce que je retiens : la simplicité pour mettre à jour Frigate. Le 2 décembre 2
 
 Frigate dans Docker, dans un LXC Proxmox, avec un Coral USB : un peu plus de travail au départ, mais ensuite, **une mise à jour, c’est un numéro de version et une commande**, avec la configuration et les enregistrements qui restent en place. Et avec des failles critiques corrigées coup sur coup en 0.18.2 puis 0.18.3, c’est une vraie tranquillité d’esprit. Garde juste en tête la règle d’or : **le port 5000 reste sur le réseau local, jamais sur la box**.
 
-Des questions ou un retour sur ton installation ? Viens en parler sur Forum Domotique.
+Des questions ou un retour sur ton installation ? Viens en parler [sur Forum Domotique](https://forumdomotique.com/forums/topic/4116-frigate-sur-proxmox-enfin-une-mise-%C3%A0-jour-en-une-commande/).
 
-<p class="forum-cta"><a href="https://forumdomotique.com/">Forum Domotique</a></p>
+<p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4116-frigate-sur-proxmox-enfin-une-mise-%C3%A0-jour-en-une-commande/">Lire et commenter sur Forum Domotique</a></p>
 
 <h2 id="sources">Sources</h2>
 

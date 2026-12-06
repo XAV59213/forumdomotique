@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-02T19:14:11.000000+01:00",
+  "generated": "2026-12-06T13:14:12.000000+01:00",
   "author": "XAV59213",
   "profile": "https://forumdomotique.com/profile/106-xav59213/",
-  "forum_posts": 394,
-  "forum_topics": 222,
-  "topics_started": 56,
+  "forum_posts": 395,
+  "forum_topics": 223,
+  "topics_started": 57,
   "cms_articles": 10,
   "other_commented_articles": 2,
   "cms_comments": 37,
@@ -2489,6 +2489,17 @@
       "folder": "sujets/4105-commande-intelligente-de-volet-roulant",
       "n_images": 0,
       "started_by_xavier": false
+    },
+    {
+      "topic_id": "4116",
+      "title": "Frigate sur Proxmox : enfin une mise à jour en une commande",
+      "category": "Tutoriels, Guides & Astuces des Membres",
+      "n_posts": 1,
+      "first_date": "2026-12-06T12:12:19Z",
+      "url": "https://forumdomotique.com/forums/topic/4116-frigate-sur-proxmox-enfin-une-mise-%C3%A0-jour-en-une-commande/",
+      "folder": "sujets/4116-frigate-sur-proxmox-enfin-une-mise-a-jour-en-une-commande",
+      "n_images": 0,
+      "started_by_xavier": true
     }
   ],
   "cms": [
