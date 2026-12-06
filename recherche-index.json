@@ -14,6 +14,9 @@ robots: noindex, follow
   {%- if p.url contains "/sujets/" and p.url contains "messages" -%}
     {%- assign include_page = true -%}
   {%- endif -%}
+  {%- if p.github_repo -%}
+    {%- assign include_page = true -%}
+  {%- endif -%}
   {%- if p.sitemap == false -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if p.robots contains "noindex" -%}{%- assign include_page = false -%}{%- endif -%}
   {%- if p.layout == "redirect" -%}{%- assign include_page = false -%}{%- endif -%}

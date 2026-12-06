@@ -78,6 +78,10 @@
   {% if page.url contains "/sujets/" and page.url contains "messages" %}
     {% assign is_article = true %}
   {% endif %}
+  {% if page.github_repo %}
+    {% assign is_article = true %}
+    {% assign is_editorial = true %}
+  {% endif %}
   <body{% if page.home or is_article %} class="{% if page.home %}is-home{% endif %}{% if page.home and is_article %} {% endif %}{% if is_article %}has-page-views{% endif %}"{% endif %}>
     <a class="skip-link" href="#content">Aller au contenu</a>
 

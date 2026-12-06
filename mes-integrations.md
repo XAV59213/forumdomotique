@@ -1,6 +1,6 @@
 ---
 title: "Mes intégrations GitHub / HACS"
-description: "Mes intégrations Home Assistant sur HACS : Freebox Homexa, chauffage fil pilote, SMS Free Mobile, jours fériés, saints du jour, Lune, Starship et piscine."
+description: "Mes intégrations Home Assistant sur HACS : Freebox Homexa, chauffage fil pilote, SMS Free Mobile, jours fériés, saints du jour, Lune, Starship, piscine et Nuki Accès XA."
 
 image: /assets/images/og-default.png
 date: 2026-11-20

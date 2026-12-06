@@ -105,3 +105,14 @@
   official: false
   blurb: Prochain et dernier lancement SpaceX, compte à rebours et position de Starman.
     Le README signale que l’API SpaceX d’origine n’est plus mise à jour.
+
+- name: Nuki Accès XA
+  repo: nuki_accesxa
+  official: false
+  blurb: Codes Keypad Nuki pour la maison principale et les locations, via l’API
+    Nuki Web (version 0.12.0, dépôt HACS personnalisé).
+  image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
+  page: /mes-integrations/nuki-accesxa/
+  related:
+  - title: "Test : Nuki Smart Lock Pro 5e génération"
+    url: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
