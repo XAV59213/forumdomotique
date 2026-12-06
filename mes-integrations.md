@@ -22,6 +22,7 @@ seo:
     {% if item.image %}
     {% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="lazy" kind="card" %}
     {% endif %}
+    {% if item.nouveau %}<span class="card-nouveau">Nouveau</span>{% endif %}
     <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS personnalisé{% endif %}</div>
     <h3>{% if item.page %}<a href="{{ item.page | relative_url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</h3>
     <p>{{ item.blurb }}</p>

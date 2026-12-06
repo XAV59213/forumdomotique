@@ -120,7 +120,7 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
 
 Mes dépôts GitHub / HACS, clairement séparés des réponses dans les sujets d’autres membres. <a href="{{ '/mes-integrations/' | relative_url }}">Voir toutes mes intégrations</a>.
 
-<section class="carousel card-carousel" data-carousel aria-roledescription="carrousel" aria-label="Mes intégrations" tabindex="0">
+<section class="carousel card-carousel" data-carousel data-autoplay="6000" aria-roledescription="carrousel" aria-label="Mes intégrations" tabindex="0">
 <div class="carousel-track" data-track>
 {% for item in site.data.integrations %}
   {% if item.page %}
@@ -128,7 +128,10 @@ Mes dépôts GitHub / HACS, clairement séparés des réponses dans les sujets d
   {% else %}
   <a class="feature-card" href="https://github.com/XAV59213/{{ item.repo }}" data-slide>
   {% endif %}
+    {% if item.image %}
     {% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="lazy" kind="card" %}
+    {% endif %}
+    {% if item.nouveau %}<span class="card-nouveau">Nouveau</span>{% endif %}
     <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS{% endif %}</div>
     <h3>{{ item.name }}</h3>
     <p>{{ item.blurb }}</p>

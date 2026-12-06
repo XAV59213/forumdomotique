@@ -263,6 +263,7 @@ sitemap: false
   margin: 1rem 0 2rem;
 }
 .feature-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   padding: 0 0 1.05rem;
@@ -274,6 +275,23 @@ sitemap: false
   box-shadow: 0 2px 8px rgba(16, 40, 30, 0.07);
   overflow: hidden;
   transition: box-shadow 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+}
+.card-nouveau {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  z-index: 2;
+  display: inline-block;
+  background: #159957;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
 }
 .feature-card:hover {
   border-color: #159957;
