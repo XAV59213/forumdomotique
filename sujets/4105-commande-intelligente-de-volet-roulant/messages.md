@@ -1,6 +1,6 @@
 ---
 title: "Commande intelligente de volet roulant ?"
-description: "Commande intelligente de volet roulant ? Réponses de XAV59213 des 30 novembre et 2 décembre 2026, avec un conseil matériel Zigbee et un exemple d’automatisation Home Assistant qui ferme les volets 30 minutes après le coucher du soleil."
+description: "Commande intelligente de volet roulant ? Réponses de XAV59213 des 30 novembre, 2 et 6 décembre 2026 : conseil matériel Zigbee, exemple d’automatisation au coucher du soleil, et explications sur ce qu’est Home Assistant et ce qu’il coûte."
 image: /assets/images/vignettes-themes/home-assistant.jpg
 
 date: 2026-11-30
@@ -15,15 +15,15 @@ cover_alt: "Vignette de rubrique Home Assistant — XAV59213, Forum Domotique"
 - **Catégorie :** [Café Domotique](https://forumdomotique.com/forums/85-caf%C3%A9-domotique/)
 - **Sujet :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/
 - **Auteur du premier message du sujet :** un autre membre (XAV59213 a répondu dans ce sujet)
-- **Messages de XAV59213 archivés dans cette page :** 2
+- **Messages de XAV59213 archivés dans cette page :** 3
 - **Premier message de XAV59213 :** 30 novembre 2026 à 17:31 (Europe/Paris)
-- **Dernier message de XAV59213 :** 2 décembre 2026 à 19:07 (Europe/Paris)
+- **Dernier message de XAV59213 :** 6 décembre 2026 à 14:21 (Europe/Paris)
 
 ---
 
 ## Question d’origine (résumé)
 
-Un autre membre, domi59, a ouvert ce sujet pour remplacer un module de volet roulant et piloter l’ouverture et la fermeture de façon plus moderne, y compris selon le soleil. Le premier message de XAV59213 lui conseille une solution Zigbee et Home Assistant. Le second répond à une question de suivi de domi59 : il souhaite que les volets s’actionnent aussi pendant une absence prolongée, en tenant compte des heures de lever et de coucher du soleil.
+Un autre membre, domi59, a ouvert ce sujet pour remplacer un module de volet roulant et piloter l’ouverture et la fermeture de façon plus moderne, y compris selon le soleil. Le premier message de XAV59213 lui conseille une solution Zigbee et Home Assistant. Le second répond à une question de suivi de domi59 : il souhaite que les volets s’actionnent aussi pendant une absence prolongée, en tenant compte des heures de lever et de coucher du soleil. Le troisième précise ce qu’est Home Assistant et ce qu’il coûte.
 
 ---
 
@@ -79,6 +79,28 @@ Avant d’aller plus loin, j’ai besoin de deux précisions pour bien te consei
 
 1. Sur quel module de volet roulant pars-tu (marque et modèle, Zigbee, Wi-Fi ou autre) ? Ou bien tu n’as pas encore choisi ?
 2. As-tu l’intention d’utiliser Home Assistant, ou plutôt une autre box ou l’application du fabricant ?
+
+Au plaisir,
+— XAV59213
+
+---
+
+## Message 3 — 6 décembre 2026 à 14:21 (Europe/Paris)
+
+- **Identifiant :** `5623`
+- **Lien :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/?do=findComment&comment=5623
+
+Bonjour Dom59,
+
+Oui, Home Assistant est un logiciel de domotique, et il est entièrement gratuit et libre (open source). Il réunit dans une seule application tous les appareils de la maison, quelle que soit leur marque : volets, éclairage, chauffage, caméras, capteurs… et c’est lui qui fait tourner les automatisations, comme celle que j’ai partagée pour fermer les volets au coucher du soleil.
+
+Le seul coût, c’est la machine qui le fait tourner en permanence à la maison. Si tu es chez Free avec une Freebox qui accepte les machines virtuelles, tu peux l’installer directement dessus, sans rien acheter de plus. Sinon, un Raspberry Pi fait très bien l’affaire : j’ai raconté toute ma démarche dans mon tuto [Créer sa box domotique parfaite : de l’impression 3D à la configuration Home Assistant](https://forumdomotique.com/forums/topic/402-cr%C3%A9er-sa-box-domotique-parfaite-de-limpression-3d-%C3%A0-la-configuration-home-assistant/). Selon tes modules, il faut parfois ajouter une clé Zigbee. Il existe aussi un abonnement, Home Assistant Link, mais il est facultatif : il sert surtout à piloter la maison à distance très simplement, et il finance le projet.
+
+Tout fonctionne en local, sans dépendre d’un cloud de fabricant, et c’est justement ce qui permet à tes volets de suivre le soleil même quand tu es absent pendant longtemps.
+
+Et si tu veux voir à quoi ça ressemble avant d’investir quoi que ce soit, [@CedricMD](https://forumdomotique.com/profile/7-cedricmd/) a mis à disposition une maison de démonstration : tu peux tester Home Assistant gratuitement, en quelques secondes, sur [testhomeassistant.fr](https://testhomeassistant.fr). Il en parle dans son article [Pas encore prêt pour le serveur ? Essayez Home Assistant gratuitement en 3s !](https://forumdomotique.com/forums/topic/484-pas-encore-pr%C3%AAt-pour-le-serveur-essayez-home%E2%80%AFassistant-gratuitement-en-3s/)
+
+Si tu veux te lancer, je peux t’indiquer par quoi commencer.
 
 Au plaisir,
 — XAV59213
