@@ -3,7 +3,7 @@
   official: false
   nouveau: true
   blurb: Codes Keypad Nuki pour la maison principale et les locations, via l’API
-    Nuki Web (version 0.12.0, dépôt HACS personnalisé).
+    Nuki Web (version 0.13.1, dépôt HACS personnalisé).
   image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
   page: /mes-integrations/nuki-accesxa/
   related:

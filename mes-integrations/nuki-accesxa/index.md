@@ -1,7 +1,7 @@
 ---
 title: "Nuki Accès XA : l’intégration Home Assistant (HACS) pour gérer les accès de votre Nuki"
 short_title: "Nuki Accès XA"
-description: "Nuki Accès XA, intégration HACS 0.12.0 : codes Keypad par séjour, profils d’accès, cartes Lovelace et blueprints via l’API Nuki Web. Installation, limites et appel à contribuer."
+description: "Nuki Accès XA, intégration HACS 0.13.1 : codes Keypad par séjour, profils d’accès, cartes Lovelace et blueprints via l’API Nuki Web. Installation, limites et appel à contribuer."
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
@@ -39,7 +39,7 @@ Créer un code pour un voyageur, le supprimer au départ, savoir qui est passé 
 <p><strong>En bref (état au 6 décembre 2026) :</strong></p>
 <ul>
 <li><strong>Nom :</strong> Nuki Accès XA, domaine <code>nuki_accesxa</code>, dépôt <a href="https://github.com/XAV59213/nuki_accesxa">XAV59213/nuki_accesxa</a>.</li>
-<li><strong>Dernière version publiée :</strong> <a href="https://github.com/XAV59213/nuki_accesxa/releases/tag/v0.12.0">0.12.0</a> (6 décembre 2026, 14 h 52, heure de Paris), licence MIT, Home Assistant <strong>2026.8.0 ou plus récent</strong>.</li>
+<li><strong>Dernière version publiée :</strong> <a href="https://github.com/XAV59213/nuki_accesxa/releases/tag/v0.13.1">0.13.1</a> (6 décembre 2026, 18 h 57, heure de Paris), licence MIT, Home Assistant <strong>2026.8.0 ou plus récent</strong>.</li>
 <li><strong>Matériel prévu :</strong> Nuki Smart Lock Pro (5<sup>e</sup> génération) avec un Keypad 2 NFC. Les autres serrures et l’Opener du compte sont pris en charge, d’après la documentation du dépôt.</li>
 <li><strong>Installation :</strong> comme <strong>dépôt personnalisé</strong> dans HACS (elle n’est pas encore dans la liste par défaut).</li>
 <li><strong>État :</strong> « quasiment terminée », et ouverte aux contributions.</li>
@@ -66,7 +66,7 @@ Nuki documente la création et la suppression d’un code Keypad par programme a
 
 ## Ce que fait Nuki Accès XA
 
-Tout ce qui suit est décrit dans le [README du dépôt](https://github.com/XAV59213/nuki_accesxa#readme) (version 0.12.0) et retrouvé dans le code : assistant de configuration, services, cartes et blueprints.
+Tout ce qui suit est décrit dans le [README du dépôt](https://github.com/XAV59213/nuki_accesxa#readme) (version 0.13.1) et retrouvé dans le code : assistant de configuration, services, cartes et blueprints.
 
 ### Pour une location
 
