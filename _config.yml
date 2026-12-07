@@ -30,13 +30,16 @@ author:
   name: XAV59213
   url: https://forumdomotique.com/profile/106-xav59213/
 social:
-  name: XAV59213
+  name: Xavier Descamps
   links:
     - https://github.com/XAV59213
     - https://forumdomotique.com/profile/106-xav59213/
+    - https://www.linkedin.com/in/xavier-descamps-06926a220
+    - https://www.facebook.com/xavdesca
+    - https://x.com/des84155
+twitter:
+  username: des84155
 logo: /assets/images/logo-xav.png
-# Pas de compte X renseigné : on n’émet pas twitter.username
-# (un username vide produisait twitter:site="@" et un créateur incorrect).
 # Après vérification Search Console / Bing, décommenter et coller les codes :
 # webmaster_verifications:
 #   google: "COLLEZ_ICI_LE_CODE_GOOGLE"
