@@ -6,6 +6,9 @@ date: 2025-05-08
 github_repo: piscinexa
 depot: piscinexa
 pdf: /sujets/133-projet-piscine-besoin-de-testeur/integration-piscinexa.pdf
+short_title: "Piscinexa"
+seo:
+  title: "Piscinexa : gestion de piscine dans Home Assistant | XAV59213"
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/133-projet-piscine-besoin-de-testeur/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/piscinexa">Dépôt HACS : Piscinexa</a></p>
 

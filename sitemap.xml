@@ -15,7 +15,7 @@ permalink: /sitemap.xml
   {% unless skip %}
   <url>
     <loc>{{ p.url | absolute_url }}</loc>
-    {% if p.date %}<lastmod>{{ p.date | date_to_xmlschema }}</lastmod>{% else %}<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>{% endif %}
+    {% assign p_lastmod = p.last_modified_at | default: p.date %}{% if p_lastmod %}<lastmod>{{ p_lastmod | date_to_xmlschema }}</lastmod>{% else %}<lastmod>{{ site.time | date_to_xmlschema }}</lastmod>{% endif %}
   </url>
   {% endunless %}
 {% endfor %}

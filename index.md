@@ -2,7 +2,7 @@
 title: "XAV59213 — Forum Domotique"
 description: "Moi c’est XAV59213. Je partage mes intégrations Home Assistant (HACS), tests, guides et actualités sur Forum Domotique : Freebox, chauffage, SMS, piscine."
 image: /assets/images/og-default.png
-date: 2026-11-20
+last_modified_at: 2026-12-07
 home: true
 ---
 
@@ -132,7 +132,7 @@ Mes dépôts GitHub / HACS, clairement séparés des réponses dans les sujets d
     {% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="lazy" kind="card" %}
     {% endif %}
     {% if item.nouveau %}<span class="card-nouveau">Nouveau</span>{% endif %}
-    <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS{% endif %}</div>
+    <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS{% endif %}{% if item.version %} · version {{ item.version }}{% endif %}</div>
     <h3>{{ item.name }}</h3>
     <p>{{ item.blurb }}</p>
     {% include auteur.html class="auteur-card" %}

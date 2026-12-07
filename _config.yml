@@ -27,10 +27,11 @@ relative_links:
 # Le flux Atom complet est généré par feed.xml (jekyll-feed n’est pas
 # utilisé : il produisait un /feed-posts.xml vide, faute de dossier _posts/).
 author:
-  name: XAV59213
-  url: https://forumdomotique.com/profile/106-xav59213/
-social:
   name: Xavier Descamps
+  url: https://forumdomotique.com/profile/106-xav59213/
+# Pas de social.name : jekyll-seo-tag s’en servirait comme nom du site (WebSite).
+# Le nom civil est réservé au bloc Person (Xavier Descamps, alias XAV59213).
+social:
   links:
     - https://github.com/XAV59213
     - https://forumdomotique.com/profile/106-xav59213/

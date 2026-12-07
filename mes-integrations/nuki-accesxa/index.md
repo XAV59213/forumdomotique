@@ -5,6 +5,7 @@ description: "Nuki Accès XA, intégration HACS 0.13.1 : codes Keypad par séjou
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
+last_modified_at: 2026-12-07
 github_repo: nuki_accesxa
 depot: nuki_accesxa
 permalink: /mes-integrations/nuki-accesxa/
@@ -18,6 +19,7 @@ tags:
 seo:
   title: "Nuki Accès XA : intégration HACS pour les codes Keypad Nuki | XAV59213"
 ---
+{% assign nuki_version = site.data.integrations | where: "repo", "nuki_accesxa" | map: "version" | first %}
 
 <p class="ha-kicker">Mes intégrations · HACS · Home Assistant · Nuki</p>
 
@@ -66,7 +68,7 @@ Nuki documente la création et la suppression d’un code Keypad par programme a
 
 ## Ce que fait Nuki Accès XA
 
-Tout ce qui suit est décrit dans le [README du dépôt](https://github.com/XAV59213/nuki_accesxa#readme) (version 0.13.1) et retrouvé dans le code : assistant de configuration, services, cartes et blueprints.
+Tout ce qui suit est décrit dans le [README du dépôt](https://github.com/XAV59213/nuki_accesxa#readme) (version {{ nuki_version }}) et retrouvé dans le code : assistant de configuration, services, cartes et blueprints.
 
 ### Pour une location
 

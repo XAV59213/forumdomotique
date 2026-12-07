@@ -3,7 +3,7 @@ title: "Mes intégrations GitHub / HACS"
 description: "Mes intégrations Home Assistant sur HACS : Freebox Homexa, chauffage fil pilote, SMS Free Mobile, jours fériés, saints du jour, Lune, Starship, piscine et Nuki Accès XA."
 
 image: /assets/images/og-default.png
-date: 2026-11-20
+last_modified_at: 2026-12-07
 permalink: /mes-integrations/
 seo:
   title: "Intégrations Home Assistant HACS en français | XAV59213"
@@ -23,7 +23,7 @@ seo:
     {% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="lazy" kind="card" %}
     {% endif %}
     {% if item.nouveau %}<span class="card-nouveau">Nouveau</span>{% endif %}
-    <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS personnalisé{% endif %}</div>
+    <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS personnalisé{% endif %}{% if item.version %} · version {{ item.version }}{% endif %}</div>
     <h3>{% if item.page %}<a href="{{ item.page | relative_url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</h3>
     <p>{{ item.blurb }}</p>
     {% include auteur.html class="auteur-card" %}
