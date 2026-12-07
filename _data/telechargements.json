@@ -5,8 +5,8 @@
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 5411,
-  "total_label": "5 411",
+  "total": 5405,
+  "total_label": "5 405",
   "official_hacs": 8,
   "depots": {
     "nuki_accesxa": {
@@ -152,30 +152,6 @@
       "release_count": 12,
       "asset_count": 5,
       "releases_url": "https://github.com/XAV59213/grok_automation_suggester/releases"
-    },
-    "alexa_devices_custom": {
-      "repo": "alexa_devices_custom",
-      "name": "Alexa Devices Custom",
-      "page": "",
-      "official": false,
-      "has_downloads": true,
-      "downloads": 4,
-      "label": "4",
-      "release_count": 8,
-      "asset_count": 2,
-      "releases_url": "https://github.com/XAV59213/alexa_devices_custom/releases"
-    },
-    "spacexha": {
-      "repo": "spacexha",
-      "name": "SpaceX Lancements et Starman",
-      "page": "",
-      "official": false,
-      "has_downloads": true,
-      "downloads": 2,
-      "label": "2",
-      "release_count": 4,
-      "asset_count": 2,
-      "releases_url": "https://github.com/XAV59213/spacexha/releases"
     }
   },
   "liste": [
@@ -279,15 +255,6 @@
       "releases_url": "https://github.com/XAV59213/grok_automation_suggester/releases"
     },
     {
-      "repo": "alexa_devices_custom",
-      "name": "Alexa Devices Custom",
-      "page": "",
-      "official": false,
-      "downloads": 4,
-      "label": "4",
-      "releases_url": "https://github.com/XAV59213/alexa_devices_custom/releases"
-    },
-    {
       "repo": "maison3d",
       "name": "Maison 3D",
       "page": "/sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html",
@@ -295,15 +262,6 @@
       "downloads": 3,
       "label": "3",
       "releases_url": "https://github.com/XAV59213/maison3d/releases"
-    },
-    {
-      "repo": "spacexha",
-      "name": "SpaceX Lancements et Starman",
-      "page": "",
-      "official": false,
-      "downloads": 2,
-      "label": "2",
-      "releases_url": "https://github.com/XAV59213/spacexha/releases"
     }
   ]
 }

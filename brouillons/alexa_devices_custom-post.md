@@ -1,4 +1,5 @@
 ---
+published: false
 title: "alexa_devices_custom — PAS DE POST RECOMMANDÉ pour l’instant — décision de Xavier"
 description: "Le README le décrit comme « un clone de l’intégration native alexa devices » (« All credits to the original authors ») : ce n’est pas une création…"
 image: /assets/images/og-default.png

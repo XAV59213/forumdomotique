@@ -106,16 +106,3 @@
     de vos entités, avec un prompt personnalisable.
   image: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/images/Capturedcrandu2025-06-0711-23-20.png
   page: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/messages.html
-- name: Alexa Devices Custom
-  repo: alexa_devices_custom
-  official: false
-  blurb: Une copie personnalisée de l’intégration Alexa Devices de Home Assistant
-    (capteurs, annonces vocales, mode Ne pas déranger).
-  image: /assets/images/integrations/couverture-alexa-devices-custom.jpg
-- name: SpaceX Lancements et Starman
-  repo: spacexha
-  official: false
-  blurb: Prochain et dernier lancement SpaceX, compte à rebours et position de Starman.
-    Le README signale que l’API SpaceX d’origine n’est plus mise à jour.
-  image: /assets/images/integrations/couverture-spacex-lancements-starman.jpg
-
