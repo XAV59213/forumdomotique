@@ -106,3 +106,22 @@ Au plaisir,
 — XAV59213
 
 ---
+
+## Message 4 — 7 décembre 2026 à 19:36 (Europe/Paris)
+
+- **Identifiant :** `5631`
+- **Lien :** https://forumdomotique.com/forums/topic/4105-commande-intelligente-de-volet-roulant/?do=findComment&comment=5631
+
+Bonjour Dom,
+
+Merci pour ton retour, je comprends tout à fait : pour un seul volet, Home Assistant peut paraître un peu lourd, surtout quand le temps manque.
+
+Le DieseRC que tu as commandé pourra déjà te donner la commande depuis le téléphone, et tu pourras toujours te lancer plus tard si tu en as envie. Quand tu auras un moment, n'hésite pas, je serai là pour t'indiquer par où commencer.
+
+Au plaisir,
+— XAV59213
+
+🏠 Ma vitrine : [xav59213.github.io/forumdomotique](https://xav59213.github.io/forumdomotique/)
+🔌 [Mes intégrations](https://xav59213.github.io/forumdomotique/mes-integrations/) · 📘 [Tutos et guides](https://xav59213.github.io/forumdomotique/guides/) · ☕ [Le coin bistrot](https://xav59213.github.io/forumdomotique/coin-bistrot-de-la-domotique/)
+
+---
