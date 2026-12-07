@@ -1957,8 +1957,8 @@ figure.creation-video-figure figcaption {
   color: #123;
 }
 .downloads-headline strong {
-  font-weight: 700;
-  color: #155799;
+  font-weight: 600;
+  color: inherit;
 }
 .downloads-list {
   list-style: none;
@@ -1977,7 +1977,7 @@ figure.creation-video-figure figcaption {
 }
 .downloads-list li:last-child { border-bottom: 0; }
 .downloads-name { color: #234; }
-.downloads-n { font-weight: 700; color: #155799; font-variant-numeric: tabular-nums; }
+.downloads-n { font-weight: 600; color: inherit; font-variant-numeric: tabular-nums; }
 .downloads-note {
   margin: 0.75rem 0 0;
   font-size: 0.88rem;
@@ -1989,44 +1989,42 @@ figure.creation-video-figure figcaption {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.28rem 0.4rem;
+  gap: 0.25rem 0.35rem;
   margin: 0.45rem 0 0;
-  color: #155799;
+  color: #5a6b64;
   font-size: 0.88rem;
+  font-weight: 400;
   line-height: 1.35;
 }
 .downloads-count-card {
   margin: 0.45rem 1rem 0.1rem !important;
   font-size: 0.82rem !important;
-  font-weight: 600;
-  color: #155799 !important;
+  font-weight: 400;
+  color: #5a6b64 !important;
 }
 .downloads-count-article {
   margin: 0 0 1rem;
-  padding: 0.45rem 0.7rem;
-  background: #f4f8f5;
-  border: 1px solid #dce6e0;
-  border-radius: 10px;
+  padding: 0;
+  background: none;
+  border: 0;
   font-size: 0.92rem;
-  width: fit-content;
+  width: auto;
   max-width: 100%;
 }
 .downloads-icon {
   flex: 0 0 auto;
-  width: 16px;
-  height: 16px;
-  color: #159957;
-}
-.downloads-count-card .downloads-icon {
   width: 14px;
   height: 14px;
+  color: #5a6b64;
 }
-.downloads-word { font-weight: 600; }
-.downloads-count-card .downloads-word { font-weight: 600; }
+.downloads-count-article .downloads-icon {
+  width: 15px;
+  height: 15px;
+}
+.downloads-word { font-weight: 400; }
 .downloads-source {
   color: #5a6b64;
   font-weight: 400;
-  font-size: 0.86em;
 }
 .downloads-link {
   color: inherit;

@@ -38,9 +38,9 @@
   <span class="downloads-n">{{ info.label }}</span>
   <span class="downloads-word">{{ word }}</span>
   {%- endif -%}
-  {%- unless include.compact -%}
-  <span class="downloads-source">des releases GitHub{% if shown > 1 or depot_list.size > 1 %} · {{ int_name }}{% endif %}</span>
-  {%- endunless -%}
+  {%- if shown > 1 or depot_list.size > 1 -%}
+  <span class="downloads-source">· {{ int_name }}</span>
+  {%- endif -%}
 </p>
   {%- endif -%}
 {%- endfor -%}

@@ -54,8 +54,12 @@ def format_fr(n: int) -> str:
     return f"{n:,}".replace(",", "\u202f")
 
 
+def format_date_fr(dt: datetime) -> str:
+    return f"{dt.day} {MONTHS_FR[dt.month - 1]} {dt.year}"
+
+
 def format_datetime_fr(dt: datetime) -> str:
-    return f"{dt.day} {MONTHS_FR[dt.month - 1]} {dt.year} à {dt:%H:%M}"
+    return f"{format_date_fr(dt)} à {dt:%H:%M}"
 
 
 def load_integrations() -> list[dict]:
@@ -206,6 +210,7 @@ def build() -> dict:
     return {
         "generated": now.isoformat(timespec="seconds"),
         "generated_fr": format_datetime_fr(now),
+        "generated_date_fr": format_date_fr(now),
         "timezone": "Europe/Paris",
         "source": "téléchargements des releases GitHub",
         "owner": OWNER,
