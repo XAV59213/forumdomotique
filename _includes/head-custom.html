@@ -25,8 +25,17 @@
   "url": {{ site.url | append: site.baseurl | append: "/" | jsonify }},
   "image": {{ site.url | append: site.baseurl | append: site.logo | jsonify }},
   "sameAs": [
+    {%- if site.social.links and site.social.links.size > 0 -%}
+      {%- for link in site.social.links %}
+    {{ link | jsonify }}{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    {%- else %}
     "https://github.com/XAV59213",
-    "https://forumdomotique.com/profile/106-xav59213/"
+    "https://forumdomotique.com/profile/106-xav59213/",
+    "https://www.linkedin.com/in/xavier-descamps-06926a220",
+    "https://www.facebook.com/xavdesca",
+    "https://x.com/des84155"
+    {%- endif %}
   ]
 }
 </script>
