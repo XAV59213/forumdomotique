@@ -27,18 +27,12 @@ seo:
     <h3>{% if item.page %}<a href="{{ item.page | relative_url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</h3>
     <p>{{ item.blurb }}</p>
     {% include auteur.html class="auteur-card" %}
+    {% include telechargements-compteur.html repo=item.repo compact=true linked=true %}
     <p class="repo-actions">
       <a href="https://github.com/XAV59213/{{ item.repo }}">Dépôt GitHub</a>
       <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=XAV59213&amp;repository={{ item.repo }}&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Ouvrir le dépôt {{ item.name }} dans HACS"></a>
     </p>
     {% include github-star.html repo=item.repo compact=true %}
-    {% assign dl = nil %}
-    {% for d in site.data.telechargements.liste %}
-      {% if d.repo == item.repo %}{% assign dl = d %}{% endif %}
-    {% endfor %}
-    {% if dl %}
-    <p class="downloads-card">{{ dl.label }} téléchargements</p>
-    {% endif %}
     {% if item.related %}
     <ul class="integration-related">
       {% for r in item.related %}
@@ -49,5 +43,7 @@ seo:
   </article>
 {% endfor %}
 </div>
+
+{% include telechargements-tableau.html %}
 
 Tous les projets : [github.com/XAV59213](https://github.com/XAV59213).

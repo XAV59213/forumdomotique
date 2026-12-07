@@ -150,6 +150,7 @@
       {% if is_article and page.audience_key and page.layout != "ha-release" and page.layout != "ha-dev" %}
         {% include audience-mention.html page=page class="audience-article" %}
       {% endif %}
+      {% include telechargements-compteur.html %}
       {% if page.section == "actualites" and page.canonical_url %}
       <p class="ha-note">Cette page conserve l’archive du message publié sur le forum. <a href="{{ page.canonical_url }}">Voir l’article détaillé</a> dans la section Actualité Home Assistant.</p>
       {% endif %}

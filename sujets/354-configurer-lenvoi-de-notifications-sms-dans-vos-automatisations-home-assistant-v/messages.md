@@ -4,6 +4,7 @@ description: "1. Installe et configure l’intégration Free Mobile SMS XA (HACS
 image: /sujets/354-configurer-lenvoi-de-notifications-sms-dans-vos-automatisations-home-assistant-v/images/og-partage.jpg
 date: 2025-08-24
 github_repo: freesmsxa
+depot: freesmsxa
 seo:
   title: "Notifications SMS des automatisations – Free Mobile | XAV59213"
 ---

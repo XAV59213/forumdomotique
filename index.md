@@ -136,6 +136,7 @@ Mes dépôts GitHub / HACS, clairement séparés des réponses dans les sujets d
     <h3>{{ item.name }}</h3>
     <p>{{ item.blurb }}</p>
     {% include auteur.html class="auteur-card" %}
+    {% include telechargements-compteur.html repo=item.repo compact=true %}
   </a>
 {% endfor %}
 </div>

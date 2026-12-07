@@ -4,6 +4,7 @@ description: "Je vous présente Chauffage Électrique Fil Pilote FR , une intég
 image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/og-partage.jpg
 date: 2025-12-09
 github_repo: chauffage
+depot: chauffage
 pdf: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/integration-chauffage.pdf
 seo:
   title: "Chauffage Électrique Fil Pilote FR – intégration | XAV59213"

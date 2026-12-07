@@ -5,6 +5,7 @@ image: /sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisa
 
 date: 2026-09-27
 github_repo: freebox_homexa
+depot: freebox_homexa
 cover_alt: "Freebox Homexa — Guide utilisateur, de l’installation à l’utilisation"
 pdf: /sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/guide-freebox-homexa-v28824.pdf
 canonical_url: https://xav59213.github.io/forumdomotique/contenus/guides/guide-utilisateur-freebox-homexa/article.html

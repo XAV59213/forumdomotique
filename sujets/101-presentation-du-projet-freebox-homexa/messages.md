@@ -4,6 +4,7 @@ description: "Je suis ravi de vous présenter freebox homexa , un projet open-so
 image: /sujets/101-presentation-du-projet-freebox-homexa/images/og-partage.jpg
 date: 2025-04-28
 github_repo: freebox_homexa
+depot: freebox_homexa
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/101-pr%C3%A9sentation-du-projet-freebox_homexa/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freebox_homexa">Dépôt HACS : Freebox Homexa</a></p>
 

@@ -4,6 +4,7 @@ description: "Je vous présente une petite intégration personnalisée que j’a
 image: /sujets/193-integration-home-assistant-saints-du-jour/images/banner-saintdujour.png
 date: 2025-06-07
 github_repo: saintdujour
+depot: saintdujour
 pdf: /sujets/193-integration-home-assistant-saints-du-jour/integration-saintdujour.pdf
 ---
 {% raw %}

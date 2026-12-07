@@ -4,6 +4,7 @@ description: "Les fans d’espace vont aimer 🚀 Je vous présente Starship Tra
 image: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/images/banner-starship.jpg
 date: 2026-11-20
 github_repo: starship_tracker
+depot: starship_tracker
 pdf: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/integration-starship_tracker.pdf
 seo:
   title: "Starship Tracker – lancements SpaceX dans HA | XAV59213"

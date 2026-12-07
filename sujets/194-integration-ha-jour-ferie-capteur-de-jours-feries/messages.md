@@ -4,6 +4,7 @@ description: "Je vous propose une intégration Home Assistant permettant d'affic
 image: /sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/images/banner-jourferier.png
 date: 2025-06-07
 github_repo: jourferier
+depot: jourferier
 pdf: /sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/integration-jourferier.pdf
 ---
 {% raw %}

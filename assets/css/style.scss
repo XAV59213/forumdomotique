@@ -1941,7 +1941,7 @@ figure.creation-video-figure figcaption {
   .apropos-figure { max-width: 18rem; margin-bottom: 1.4rem; }
 }
 
-/* Téléchargements des intégrations (sujet 4097, au 21 novembre 2026) */
+/* Téléchargements des intégrations (relevé automatique des releases GitHub) */
 .downloads-bloc {
   max-width: 42rem;
   margin: 1.6rem 0 0;
@@ -1985,11 +1985,137 @@ figure.creation-video-figure figcaption {
   line-height: 1.45;
 }
 .downloads-note a { font-weight: 700; }
-.downloads-card {
-  margin: 0.45rem 1rem 0 !important;
-  font-size: 0.88rem !important;
-  font-weight: 700;
+.downloads-count {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.28rem 0.4rem;
+  margin: 0.45rem 0 0;
+  color: #155799;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+.downloads-count-card {
+  margin: 0.45rem 1rem 0.1rem !important;
+  font-size: 0.82rem !important;
+  font-weight: 600;
   color: #155799 !important;
+}
+.downloads-count-article {
+  margin: 0 0 1rem;
+  padding: 0.45rem 0.7rem;
+  background: #f4f8f5;
+  border: 1px solid #dce6e0;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  width: fit-content;
+  max-width: 100%;
+}
+.downloads-icon {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  color: #159957;
+}
+.downloads-count-card .downloads-icon {
+  width: 14px;
+  height: 14px;
+}
+.downloads-word { font-weight: 600; }
+.downloads-count-card .downloads-word { font-weight: 600; }
+.downloads-source {
+  color: #5a6b64;
+  font-weight: 400;
+  font-size: 0.86em;
+}
+.downloads-link {
+  color: inherit;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+.downloads-link:hover,
+.downloads-link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.feature-card .downloads-count-card .downloads-link {
+  pointer-events: auto;
+}
+.downloads-table-wrap {
+  margin: 2rem 0 1.5rem;
+}
+.downloads-table-wrap h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.25rem;
+}
+.downloads-table-wrap .downloads-note { margin-top: 0.2rem; }
+.downloads-table-scroll { overflow-x: auto; margin-top: 0.85rem; }
+.main-content table.downloads-table,
+.downloads-table {
+  display: table;
+  width: 100%;
+  overflow: visible;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  word-break: normal;
+}
+.main-content table.downloads-table th,
+.main-content table.downloads-table td,
+.downloads-table th,
+.downloads-table td {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border: 0;
+  border-bottom: 1px solid #e3ece6;
+  vertical-align: middle;
+}
+.main-content table.downloads-table th,
+.downloads-table th {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #5a6b64;
+  font-weight: 700;
+  background: #f4f8f5;
+}
+.downloads-table td.downloads-n {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.downloads-table tbody tr:hover { background: #f8fbf9; }
+@media (max-width: 600px) {
+  .main-content table.downloads-table thead,
+  .downloads-table thead { display: none; }
+  .main-content table.downloads-table tr,
+  .downloads-table tr {
+    display: block;
+    margin: 0 0 0.75rem;
+    border: 1px solid #dce6e0;
+    border-radius: 10px;
+    padding: 0.35rem 0.2rem;
+    background: #fff;
+  }
+  .main-content table.downloads-table td,
+  .downloads-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.8rem;
+    border: 0;
+    padding: 0.28rem 0.7rem;
+  }
+  .downloads-table td::before {
+    content: attr(data-label);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #5a6b64;
+    font-weight: 700;
+    flex: 0 0 auto;
+  }
+  .downloads-count-article { width: auto; }
 }
 .home-tagline .downloads-bloc-home {
   max-width: 36rem;

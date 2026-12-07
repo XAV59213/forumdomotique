@@ -4,6 +4,7 @@ description: "Dans ce tutoriel, nous allons créer un tableau de bord interactif
 image: /sujets/90-creer-un-tableau-de-bord-de-gestion-de-piscine-dans-home-assistant/images/og-partage.jpg
 date: 2025-04-27
 github_repo: piscinexa
+depot: piscinexa
 seo:
   title: "Tableau de bord piscine dans Home Assistant | XAV59213"
 ---

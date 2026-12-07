@@ -4,6 +4,7 @@ description: "Grok Automation Suggester est une intégration personnalisée pour
 image: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/images/Capturedcrandu2025-06-0711-23-20.png
 date: 2025-06-07
 github_repo: grok_automation_suggester
+depot: grok_automation_suggester
 seo:
   title: "Grok Automation Suggester – automatisations IA | XAV59213"
 pdf: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/integration-grok_automation_suggester.pdf

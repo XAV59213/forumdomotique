@@ -4,6 +4,7 @@ description: "Date Countdown est une intégration personnalisée pour Home Assis
 image: /sujets/196-integration-date-countdown-suivi-devenements-personnels-dans-home-assistant/images/og-partage.jpg
 date: 2025-06-07
 github_repo: date_countdown
+depot: date_countdown
 seo:
   title: "Date Countdown – vos événements dans Home Assistant | XAV59213"
 ---

@@ -4,6 +4,7 @@ description: "Bonne nouvelle : Freebox Homexa est enfin dans la bibliothèque HA
 image: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/images/IMG_7808.png
 date: 2026-11-02
 github_repo: freebox_homexa
+depot: freebox_homexa
 pdf: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/integration-freebox_homexa.pdf
 seo:
   title: "Freebox Homexa dans HACS par défaut – nouveautés | XAV59213"

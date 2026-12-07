@@ -6,6 +6,7 @@ cover_alt: "Nuki Accès XA — Codes Keypad, locations et maison principale, vis
 date: 2026-12-06
 seo:
   title: "Nuki Accès XA : le Keypad, enfin géré par Home Assistant | XAV59213"
+depot: nuki_accesxa
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4117-nuki-acc%C3%A8s-xa-le-keypad-enfin-g%C3%A9r%C3%A9-par-home-assistant/">Lire et commenter sur Forum Domotique</a></p>
 

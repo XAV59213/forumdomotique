@@ -6,6 +6,7 @@ image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
 github_repo: nuki_accesxa
+depot: nuki_accesxa
 permalink: /mes-integrations/nuki-accesxa/
 tags:
   - domotique

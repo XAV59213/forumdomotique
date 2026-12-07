@@ -4,6 +4,7 @@ description: "🏠 Freebox Homexa passe en 28.8.64 !. Publication de XAV59213 su
 image: /sujets/4063-freebox-homexa-passe-en-28864/images/og-partage.jpg
 date: 2026-10-25
 github_repo: freebox_homexa
+depot: freebox_homexa
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4063-%F0%9F%8F%A0-freebox-homexa-passe-en-28864/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freebox_homexa">Dépôt HACS : Freebox Homexa</a></p>
 

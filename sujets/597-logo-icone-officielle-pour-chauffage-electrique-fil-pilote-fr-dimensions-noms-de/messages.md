@@ -5,6 +5,7 @@ image: /assets/images/vignettes-themes/chauffage.jpg
 
 date: 2025-12-09
 github_repo: chauffage
+depot: chauffage
 cover_alt: "Vignette de rubrique Chauffage — XAV59213, Forum Domotique"
 seo:
   title: "Logo et icône Chauffage Fil Pilote FR – dimensions | XAV59213"

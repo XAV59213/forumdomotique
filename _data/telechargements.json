@@ -1,0 +1,308 @@
+{
+  "generated": "2026-12-07T18:35:54+01:00",
+  "generated_fr": "7 décembre 2026 à 18:35",
+  "timezone": "Europe/Paris",
+  "source": "téléchargements des releases GitHub",
+  "owner": "XAV59213",
+  "total": 5411,
+  "total_label": "5 411",
+  "official_hacs": 8,
+  "depots": {
+    "nuki_accesxa": {
+      "repo": "nuki_accesxa",
+      "name": "Nuki Accès XA",
+      "page": "/mes-integrations/nuki-accesxa/",
+      "official": false,
+      "has_downloads": true,
+      "downloads": 37,
+      "label": "37",
+      "release_count": 15,
+      "asset_count": 15,
+      "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
+    },
+    "freebox_homexa": {
+      "repo": "freebox_homexa",
+      "name": "Freebox Homexa",
+      "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 2370,
+      "label": "2 370",
+      "release_count": 152,
+      "asset_count": 48,
+      "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
+    },
+    "chauffage": {
+      "repo": "chauffage",
+      "name": "Chauffage fil pilote FR",
+      "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 554,
+      "label": "554",
+      "release_count": 112,
+      "asset_count": 80,
+      "releases_url": "https://github.com/XAV59213/chauffage/releases"
+    },
+    "freesmsxa": {
+      "repo": "freesmsxa",
+      "name": "Free Mobile SMS XA",
+      "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 897,
+      "label": "897",
+      "release_count": 26,
+      "asset_count": 9,
+      "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
+    },
+    "jourferier": {
+      "repo": "jourferier",
+      "name": "Jour Férié",
+      "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 284,
+      "label": "284",
+      "release_count": 26,
+      "asset_count": 10,
+      "releases_url": "https://github.com/XAV59213/jourferier/releases"
+    },
+    "saintdujour": {
+      "repo": "saintdujour",
+      "name": "Saints du Jour",
+      "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 873,
+      "label": "873",
+      "release_count": 24,
+      "asset_count": 11,
+      "releases_url": "https://github.com/XAV59213/saintdujour/releases"
+    },
+    "phase_lune": {
+      "repo": "phase_lune",
+      "name": "Phase de la Lune",
+      "page": "/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 129,
+      "label": "129",
+      "release_count": 21,
+      "asset_count": 21,
+      "releases_url": "https://github.com/XAV59213/phase_lune/releases"
+    },
+    "starship_tracker": {
+      "repo": "starship_tracker",
+      "name": "Starship Tracker",
+      "page": "/sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 129,
+      "label": "129",
+      "release_count": 47,
+      "asset_count": 40,
+      "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
+    },
+    "date_countdown": {
+      "repo": "date_countdown",
+      "name": "Souvenirs et Célébrations",
+      "page": "/sujets/4093-integration-home-assistant-souvenirs-et-celebrations/messages.html",
+      "official": true,
+      "has_downloads": true,
+      "downloads": 84,
+      "label": "84",
+      "release_count": 45,
+      "asset_count": 15,
+      "releases_url": "https://github.com/XAV59213/date_countdown/releases"
+    },
+    "maison3d": {
+      "repo": "maison3d",
+      "name": "Maison 3D",
+      "page": "/sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html",
+      "official": false,
+      "has_downloads": true,
+      "downloads": 3,
+      "label": "3",
+      "release_count": 33,
+      "asset_count": 2,
+      "releases_url": "https://github.com/XAV59213/maison3d/releases"
+    },
+    "piscinexa": {
+      "repo": "piscinexa",
+      "name": "Piscinexa",
+      "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
+      "official": false,
+      "has_downloads": true,
+      "downloads": 29,
+      "label": "29",
+      "release_count": 10,
+      "asset_count": 8,
+      "releases_url": "https://github.com/XAV59213/piscinexa/releases"
+    },
+    "grok_automation_suggester": {
+      "repo": "grok_automation_suggester",
+      "name": "Grok Automation Suggester",
+      "page": "/sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/messages.html",
+      "official": false,
+      "has_downloads": true,
+      "downloads": 16,
+      "label": "16",
+      "release_count": 12,
+      "asset_count": 5,
+      "releases_url": "https://github.com/XAV59213/grok_automation_suggester/releases"
+    },
+    "alexa_devices_custom": {
+      "repo": "alexa_devices_custom",
+      "name": "Alexa Devices Custom",
+      "page": "",
+      "official": false,
+      "has_downloads": true,
+      "downloads": 4,
+      "label": "4",
+      "release_count": 8,
+      "asset_count": 2,
+      "releases_url": "https://github.com/XAV59213/alexa_devices_custom/releases"
+    },
+    "spacexha": {
+      "repo": "spacexha",
+      "name": "SpaceX Lancements et Starman",
+      "page": "",
+      "official": false,
+      "has_downloads": true,
+      "downloads": 2,
+      "label": "2",
+      "release_count": 4,
+      "asset_count": 2,
+      "releases_url": "https://github.com/XAV59213/spacexha/releases"
+    }
+  },
+  "liste": [
+    {
+      "repo": "freebox_homexa",
+      "name": "Freebox Homexa",
+      "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
+      "official": true,
+      "downloads": 2370,
+      "label": "2 370",
+      "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
+    },
+    {
+      "repo": "freesmsxa",
+      "name": "Free Mobile SMS XA",
+      "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
+      "official": true,
+      "downloads": 897,
+      "label": "897",
+      "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
+    },
+    {
+      "repo": "saintdujour",
+      "name": "Saints du Jour",
+      "page": "/sujets/193-integration-home-assistant-saints-du-jour/messages.html",
+      "official": true,
+      "downloads": 873,
+      "label": "873",
+      "releases_url": "https://github.com/XAV59213/saintdujour/releases"
+    },
+    {
+      "repo": "chauffage",
+      "name": "Chauffage fil pilote FR",
+      "page": "/sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/messages.html",
+      "official": true,
+      "downloads": 554,
+      "label": "554",
+      "releases_url": "https://github.com/XAV59213/chauffage/releases"
+    },
+    {
+      "repo": "jourferier",
+      "name": "Jour Férié",
+      "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
+      "official": true,
+      "downloads": 284,
+      "label": "284",
+      "releases_url": "https://github.com/XAV59213/jourferier/releases"
+    },
+    {
+      "repo": "phase_lune",
+      "name": "Phase de la Lune",
+      "page": "/sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/messages.html",
+      "official": true,
+      "downloads": 129,
+      "label": "129",
+      "releases_url": "https://github.com/XAV59213/phase_lune/releases"
+    },
+    {
+      "repo": "starship_tracker",
+      "name": "Starship Tracker",
+      "page": "/sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/messages.html",
+      "official": true,
+      "downloads": 129,
+      "label": "129",
+      "releases_url": "https://github.com/XAV59213/starship_tracker/releases"
+    },
+    {
+      "repo": "date_countdown",
+      "name": "Souvenirs et Célébrations",
+      "page": "/sujets/4093-integration-home-assistant-souvenirs-et-celebrations/messages.html",
+      "official": true,
+      "downloads": 84,
+      "label": "84",
+      "releases_url": "https://github.com/XAV59213/date_countdown/releases"
+    },
+    {
+      "repo": "nuki_accesxa",
+      "name": "Nuki Accès XA",
+      "page": "/mes-integrations/nuki-accesxa/",
+      "official": false,
+      "downloads": 37,
+      "label": "37",
+      "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
+    },
+    {
+      "repo": "piscinexa",
+      "name": "Piscinexa",
+      "page": "/sujets/133-projet-piscine-besoin-de-testeur/messages.html",
+      "official": false,
+      "downloads": 29,
+      "label": "29",
+      "releases_url": "https://github.com/XAV59213/piscinexa/releases"
+    },
+    {
+      "repo": "grok_automation_suggester",
+      "name": "Grok Automation Suggester",
+      "page": "/sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/messages.html",
+      "official": false,
+      "downloads": 16,
+      "label": "16",
+      "releases_url": "https://github.com/XAV59213/grok_automation_suggester/releases"
+    },
+    {
+      "repo": "alexa_devices_custom",
+      "name": "Alexa Devices Custom",
+      "page": "",
+      "official": false,
+      "downloads": 4,
+      "label": "4",
+      "releases_url": "https://github.com/XAV59213/alexa_devices_custom/releases"
+    },
+    {
+      "repo": "maison3d",
+      "name": "Maison 3D",
+      "page": "/sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html",
+      "official": false,
+      "downloads": 3,
+      "label": "3",
+      "releases_url": "https://github.com/XAV59213/maison3d/releases"
+    },
+    {
+      "repo": "spacexha",
+      "name": "SpaceX Lancements et Starman",
+      "page": "",
+      "official": false,
+      "downloads": 2,
+      "label": "2",
+      "releases_url": "https://github.com/XAV59213/spacexha/releases"
+    }
+  ]
+}

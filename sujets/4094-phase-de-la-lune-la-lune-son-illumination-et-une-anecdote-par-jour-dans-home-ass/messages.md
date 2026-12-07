@@ -4,6 +4,7 @@ description: "Après Saints du Jour et Jour Férié, voici une nouvelle petite i
 image: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/images/og-partage.jpg
 date: 2026-11-20
 github_repo: phase_lune
+depot: phase_lune
 pdf: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/integration-phase_lune.pdf
 seo:
   title: "Phase de la Lune – intégration Home Assistant | XAV59213"
