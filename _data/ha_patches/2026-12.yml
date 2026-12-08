@@ -7,7 +7,7 @@
     - i: "MQTT"
       t: "Home Assistant ne perd plus tous ses abonnements après une situation de concurrence lors d’un désabonnement à un sujet générique (wildcard)."
     - i: "Freebox"
-      t: "Les entités passent en « indisponible » tant que les données du routeur ne peuvent pas être actualisées, au lieu d’afficher des valeurs figées."
+      t: "Les entités passent en « indisponible » tant que les données du routeur ne peuvent pas être actualisées."
     - i: "Template"
       t: "Les options d’inclinaison des volets template sont rétablies."
     - i: "Automatisations"
