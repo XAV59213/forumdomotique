@@ -1,0 +1,22 @@
+- v: "2026.12.1"
+  date: 2026-12-07
+  date_fr: "7 décembre 2026"
+  fixes: 56
+  summary: "Première corrective de la 2026.12 : le retour des options d’inclinaison des volets template, un correctif MQTT important sur les abonnements, des entités Freebox signalées indisponibles quand le routeur ne peut pas être actualisé, et une série d’ajustements KNX, Shelly, IPP et iCloud. C’est la version stable la plus récente au 8 décembre 2026."
+  notable:
+    - i: "MQTT"
+      t: "Home Assistant ne perd plus tous ses abonnements après une situation de concurrence lors d’un désabonnement à un sujet générique (wildcard)."
+    - i: "Freebox"
+      t: "Les entités passent en « indisponible » tant que les données du routeur ne peuvent pas être actualisées, au lieu d’afficher des valeurs figées."
+    - i: "Template"
+      t: "Les options d’inclinaison des volets template sont rétablies."
+    - i: "Automatisations"
+      t: "Un déclencheur numeric_state n’écrase plus la trace des autres exécutions ; le pas minimal de luminosité du sélecteur d’action des lumières est corrigé."
+    - i: "KNX"
+      t: "Suggestions d’entités affinées : préfixe de nom seulement quand il est partagé entre appareils, et un canal suggéré une seule fois pour plusieurs plateformes."
+    - i: "Shelly"
+      t: "La prise en charge de la position des volets RPC suit les changements de calibration ; le logo Shelly s’affiche sur les dossiers du navigateur multimédia."
+    - i: "Imprimantes IPP, Sauvegardes, Matter, UniFi"
+      t: "Échecs TLS expliqués à la configuration et repli sur d’anciennes suites de chiffrement pour les imprimantes IPPS ; nom d’archive apps_local accepté pour le dossier des add-ons locaux ; capteur de contact Matter promu entité principale ; échelle de température des appareils UniFi corrigée."
+    - i: "iCloud, SwitchBot Cloud, Alexa Devices, Music Assistant, Motionblinds"
+      t: "Sessions rejetées pendant la configuration récupérées ; télécommandes manquantes de retour ; éléments de liste ajoutés à la voix qui n’apparaissent plus en dernier ; lecture sur le lecteur choisi même s’il fait partie d’un groupe ; plus d’erreur RuntimeError à la fermeture."

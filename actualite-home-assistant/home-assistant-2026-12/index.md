@@ -189,7 +189,7 @@ La liste officielle compte une quarantaine d’entrées. Celles qui méritent le
 
 ## 🩹 Versions correctives
 
-Après chaque version mensuelle, Home Assistant publie des versions correctives (en principe une par semaine, le vendredi) qui ne contiennent que des corrections de bugs et des mises à jour de bibliothèques. Au moment où j’écris, la **2026.12.0** est la seule version publiée (le 2 décembre 2026 à 19 h 57, heure de Paris) ; le détail des correctives de la **2026.12** apparaîtra ici, au fil de leur sortie, d’après la liste officielle des changements.
+Après chaque version mensuelle, Home Assistant publie des versions correctives (en principe une par semaine) qui ne contiennent que des corrections de bugs et des mises à jour de bibliothèques. Voici le détail de celles de la **2026.12**, d’après la liste officielle des changements ; il s’enrichira au fil des sorties. Le nombre indiqué compte tous les changements listés, mises à jour de bibliothèques comprises.
 
 {% include ha-patches.html key="2026-12" %}
 
