@@ -10,6 +10,26 @@ pdf: /sujets/110-free-mobile-sms-xa-integration-home-assistant/integration-frees
 seo:
   title: "Free Mobile SMS XA : intégration Home Assistant | XAV59213"
   og_title_sync: true
+faq:
+  - q: "Où trouver l’identifiant et la clé API Free Mobile ?"
+    a: "Dans l’espace abonné Free Mobile, sous « Gérer mes options » : on active « Notifications par SMS », puis on copie l’identifiant utilisateur et la clé API. Il s’agit de la clé des notifications SMS, pas du mot de passe du compte."
+  - q: "Peut-on envoyer un SMS à un autre numéro que le sien ?"
+    a: "Non. L’API Free Mobile envoie uniquement à la ligne du compte configuré. Pour plusieurs destinataires, il faut une entrée par ligne, avec ses propres identifiants."
+  - q: "Comment envoyer un SMS depuis une automatisation ?"
+    a: "Depuis Home Assistant 2024.6, avec `notify.send_message` sur l’entité `notify` créée par l’intégration. L’action `freesmsxa.send_sms` reste disponible comme alternative."
+  - q: "L’envoi fonctionne-t-il sans Internet ?"
+    a: "Non. Chaque envoi utilise le service cloud de Free Mobile."
+  - q: "Que signifie l’erreur HTTP 402 ?"
+    a: "Elle indique une limitation du quota de Free Mobile. Il faut attendre avant de réessayer et éviter une automatisation qui répète les envois en boucle."
+  - q: "Les textes des SMS sont-ils conservés ?"
+    a: "Le journal local garde les 50 derniers envois (date, statut, longueur, erreur), mais plus le texte des messages. Les diagnostics masquent la clé API."
+cas_usage:
+  - titre: "Être prévenu d’une alarme ou d’un événement de la maison"
+    texte: "Une automatisation envoie un SMS avec `notify.send_message` quand un événement se produit. Le README donne l’exemple d’une alarme activée."
+  - titre: "Envoyer un SMS depuis le tableau de bord"
+    texte: "La carte native « Envoyer un SMS » (`custom:freesmsxa-send-card`) permet d’écrire et d’envoyer un message depuis Lovelace. Elle limite le texte à 160 caractères."
+  - titre: "Suivre le quota et les erreurs"
+    texte: "Le capteur d’état expose le total d’envois, ceux du jour, l’état du quota (`ok` ou `throttled`) et la dernière erreur. Les événements `freesmsxa_sms_sent` et `freesmsxa_sms_failed` peuvent déclencher d’autres automatisations."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/110-%F0%9F%93%A8-free-mobile-sms-xa-int%C3%A9gration-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freesmsxa">Dépôt HACS : Free Mobile SMS XA</a></p>
 

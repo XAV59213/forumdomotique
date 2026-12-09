@@ -11,6 +11,26 @@ short_title: "Jour Férié"
 seo:
   title: "Jour Férié : capteur de jours fériés pour Home Assistant | XAV59213"
   og_title_sync: true
+faq:
+  - q: "Quelles entités l’intégration crée-t-elle ?"
+    a: "Un capteur `sensor.jour_ferie` (jour férié actuel, prochain jour férié, jours restants, prochain pont potentiel), deux capteurs binaires `binary_sensor.est_ferie` et `binary_sensor.demain_est_ferie`, et un calendrier `calendar.jour_ferie_calendar`."
+  - q: "Fonctionne-t-elle pour d’autres pays que la France ?"
+    a: "Oui. Le pays se choisit dans la liste de la bibliothèque Python `holidays`, la même que celle de Home Assistant. La France est la valeur par défaut. Une subdivision et la langue des noms de fêtes sont proposées lorsqu’elles existent."
+  - q: "À quoi sert l’option Alsace-Moselle ?"
+    a: "Pour la France, elle ajoute les deux jours fériés observés dans le Bas-Rhin, le Haut-Rhin et la Moselle : le Vendredi Saint et le 26 décembre (Saint Étienne). Elle est désactivée par défaut."
+  - q: "Les dates mobiles sont-elles mises à jour ?"
+    a: "Oui. Le lundi de Pâques, l’Ascension et le lundi de Pentecôte sont recalculés automatiquement chaque année."
+  - q: "Qu’est-ce que le « pont potentiel » ?"
+    a: "C’est l’attribut `prochain_pont_potentiel` du capteur : la date du prochain jour ouvré situé entre deux jours de repos (week-end ou jour férié), ou « Aucun »."
+  - q: "Quelle version de Home Assistant faut-il ?"
+    a: "Home Assistant 2024.6.0 ou plus récent. L’installation se fait dans HACS en cherchant « Jour Férié », puis dans Paramètres, Appareils et services."
+cas_usage:
+  - titre: "Bloquer un réveil ou une alarme les jours fériés"
+    texte: "Le capteur binaire `est_ferie` vaut « on » un jour férié. Il peut servir de condition dans une automatisation, par exemple pour ne pas déclencher un réveil."
+  - titre: "Préparer la veille d’un jour férié"
+    texte: "Le capteur binaire `demain_est_ferie` permet de préparer la veille, par exemple le réveil, le chauffage ou la sortie des poubelles."
+  - titre: "Afficher les jours fériés sur un tableau de bord"
+    texte: "Le calendrier propose chaque jour férié comme événement d’une journée, et la carte native « Jours fériés » (`custom:jour-ferie-card`) indique le jour férié du moment et le prochain."
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/194-%F0%9F%87%AB%F0%9F%87%B7-int%C3%A9gration-ha-jour-f%C3%A9ri%C3%A9-capteur-de-jours-f%C3%A9ri%C3%A9s/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/jourferier">Dépôt HACS : Jour Férié</a></p>

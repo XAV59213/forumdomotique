@@ -3,9 +3,30 @@ title: "🎂 Intégration Home Assistant – Souvenirs et Célébrations"
 description: "Souvenirs et Célébrations est désormais dans la bibliothèque officielle de HACS : anniversaires, noces et dates qui comptent, avec des cartes Lovelace dédiées."
 image: /sujets/4093-integration-home-assistant-souvenirs-et-celebrations/images/banner-date_countdown.png
 date: 2026-11-20
+last_modified_at: 2026-12-09
 github_repo: date_countdown
 depot: date_countdown
 pdf: /sujets/4093-integration-home-assistant-souvenirs-et-celebrations/integration-date_countdown.pdf
+faq:
+  - q: "Quels types d’événements peut-on suivre ?"
+    a: "Six types : anniversaire, anniversaire de mariage (avec les noces), mémorial, promotion, événement spécial et retraite."
+  - q: "Faut-il écrire du YAML ?"
+    a: "Non. Tout se configure par l’interface : chaque événement correspond à une entrée distincte, avec son appareil. Le capteur principal a pour état le nombre de jours restants."
+  - q: "Que se passe-t-il pour un événement du 29 février ?"
+    a: "Les années non bissextiles, il est observé le 28 février. Les années bissextiles, il reste au 29 février. La date saisie n’est pas modifiée."
+  - q: "Comment être prévenu le jour de l’événement ?"
+    a: "Chaque événement peut envoyer une notification native le jour J, sans automatisation. Elle est désactivée par défaut et se règle dans Configurer les notifications : cibles, heure d’envoi (09:00 par défaut) et rappel quelques jours avant."
+  - q: "Quelle version de Home Assistant faut-il ?"
+    a: "Home Assistant 2024.7.0 ou plus récent. L’intégration s’installe avec HACS, comme dépôt personnalisé, puis s’ajoute dans Paramètres, Appareils et services."
+  - q: "Les noms sont-ils visibles dans les diagnostics ?"
+    a: "Non. Les noms et prénoms sont remplacés par `event_1`, `event_2`, etc., ainsi que les cibles de notification. Les dates restent visibles, donc le fichier est à relire avant tout partage."
+cas_usage:
+  - titre: "Suivre les anniversaires et les noces"
+    texte: "Pour un anniversaire, des entités donnent l’âge, l’âge au prochain anniversaire et la catégorie d’âge. Pour un mariage, elles donnent les années écoulées et les noces. La carte « Informations » affiche le prochain anniversaire."
+  - titre: "Garder le souvenir d’un proche"
+    texte: "Un mémorial indique l’âge qu’aurait eu la personne et les années depuis le décès. Une option permet de recevoir une notification distincte à la date anniversaire du décès."
+  - titre: "Préparer un départ à la retraite"
+    texte: "Pour une retraite, des entités donnent la date estimée, les années travaillées et la médaille du travail correspondante."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4093-%F0%9F%8E%82-int%C3%A9gration-home-assistant-souvenirs-et-c%C3%A9l%C3%A9brations/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/date_countdown">Dépôt HACS : Souvenirs et Célébrations</a></p>
 

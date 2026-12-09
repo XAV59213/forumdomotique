@@ -3,9 +3,28 @@ title: "🕊️ Intégration Home Assistant – Saints du Jour 🇫🇷"
 description: "Je vous présente une petite intégration personnalisée que j’ai développée pour Home Assistant : Saints du Jour Ce composant affiche automatiquement le…"
 image: /sujets/193-integration-home-assistant-saints-du-jour/images/banner-saintdujour.png
 date: 2025-06-07
+last_modified_at: 2026-12-09
 github_repo: saintdujour
 depot: saintdujour
 pdf: /sujets/193-integration-home-assistant-saints-du-jour/integration-saintdujour.pdf
+faq:
+  - q: "Faut-il ajouter un dépôt personnalisé dans HACS ?"
+    a: "Non. Saints du Jour fait partie de la liste HACS par défaut : il suffit de chercher « Saints du Jour », de la télécharger et de redémarrer Home Assistant."
+  - q: "Pourquoi ne vois-je que `update.saints_du_jour` après l’installation ?"
+    a: "HACS installe seulement les fichiers. L’entité `update.saints_du_jour` sert à la mise à jour du composant. Les capteurs n’apparaissent qu’après l’ajout de l’intégration dans Paramètres, Appareils et services."
+  - q: "L’intégration a-t-elle besoin d’Internet ?"
+    a: "Non. Le calendrier est embarqué dans l’intégration. Les capteurs sont recalculés chaque minute à partir de la date locale de Home Assistant."
+  - q: "Quels capteurs sont proposés ?"
+    a: "Deux capteurs : `sensor.saints_du_jour_saint_du_jour` et `sensor.saints_du_jour_saint_de_demain`, avec les attributs `saint_name`, `feast_day` et `offset_days`."
+  - q: "L’intégration gère-t-elle les fêtes mobiles ou plusieurs saints par jour ?"
+    a: "Non. Elle affiche un seul saint par jour, issu d’un calendrier français fixe : pas de fêtes mobiles comme Pâques, ni de calendriers régionaux. Les valeurs sont en français uniquement."
+  - q: "Que faire si le capteur affiche « Inconnu » ?"
+    a: "Vérifier le fuseau horaire et la date de Home Assistant dans Paramètres, Système, Général, puis ouvrir une issue sur GitHub en joignant les diagnostics."
+cas_usage:
+  - titre: "Souhaiter la fête du jour"
+    texte: "Une automatisation à 8 h peut envoyer une notification avec le saint du jour, et la carte `custom:saintdujour-card` peut l’afficher sur un écran mural."
+  - titre: "Anticiper la fête de demain"
+    texte: "Le capteur « Saint de demain » permet un rappel la veille, par exemple un message ou un bouquet à prévoir."
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/193-%F0%9F%95%8A%EF%B8%8F-int%C3%A9gration-home-assistant-saints-du-jour-%F0%9F%87%AB%F0%9F%87%B7/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/saintdujour">Dépôt HACS : Saints du Jour</a></p>

@@ -11,6 +11,20 @@ short_title: "Piscinexa"
 seo:
   title: "Piscinexa : gestion de piscine dans Home Assistant | XAV59213"
   og_title_sync: true
+faq:
+  - q: "Que permet de gérer Piscinexa ?"
+    a: "La qualité de l’eau de la piscine (pH, chlore, température, volume), la filtration et les recommandations de traitement. L’intégration calcule le volume d’eau, le temps de filtration recommandé et les quantités de pH et de chlore à ajouter."
+  - q: "Comment configurer Piscinexa ?"
+    a: "Dans Paramètres, Appareils et services, on ajoute l’intégration et on suit le flux de configuration : dimensions de la piscine, valeurs actuelles et cibles de pH et de chlore. L’installation manuelle consiste à copier le dossier `custom_components/piscinexa` puis à redémarrer Home Assistant."
+  - q: "Quels services et capteurs sont fournis ?"
+    a: "Deux services, `piscinexa.test_calcul` et `piscinexa.reset_valeurs`, un capteur de journal (`sensor.piscinexa_log`), des entrées numériques réglables depuis l’interface et des boutons intégrés."
+  - q: "Existe-t-il un tableau de bord prêt à l’emploi ?"
+    a: "Oui. Le dépôt fournit un fichier YAML, `piscine_dashboard_advanced.yaml`, à adapter dans Lovelace. L’interface de l’intégration est disponible en français et en anglais."
+cas_usage:
+  - titre: "Calculer la filtration et les traitements"
+    texte: "À partir des dimensions et des mesures de pH et de chlore, l’intégration indique le volume d’eau, le temps de filtration recommandé et les quantités de pH et de chlore à ajouter."
+  - titre: "Suivre sa piscine sur un tableau de bord"
+    texte: "Le tableau de bord YAML du dépôt réunit les entités de l’intégration. Un capteur de journal intégré complète l’ensemble."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/133-projet-piscine-besoin-de-testeur/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/piscinexa">Dépôt HACS : Piscinexa</a></p>
 

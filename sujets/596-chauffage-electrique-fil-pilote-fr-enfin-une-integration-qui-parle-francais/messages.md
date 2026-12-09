@@ -3,11 +3,32 @@ title: "Chauffage Électrique Fil Pilote FR – Enfin une intégration qui parle
 description: "Je vous présente Chauffage Électrique Fil Pilote FR , une intégration Home Assistant 100 % locale spécialement conçue pour les radiateurs à fil pilote 6…"
 image: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/images/og-partage.jpg
 date: 2025-12-09
+last_modified_at: 2026-12-09
 github_repo: chauffage
 depot: chauffage
 pdf: /sujets/596-chauffage-electrique-fil-pilote-fr-enfin-une-integration-qui-parle-francais/integration-chauffage.pdf
 seo:
   title: "Chauffage Électrique Fil Pilote FR – intégration | XAV59213"
+faq:
+  - q: "Avec quels radiateurs et quels modules fonctionne l’intégration ?"
+    a: "Avec les radiateurs électriques français à fil pilote. Le README cite le NodOn SIN-4-FP-21, Legrand et Delta Dore, des sondes Zigbee, et Zigbee2MQTT (relais `select`) ou ZHA (relais `climate`)."
+  - q: "L’intégration a-t-elle besoin du cloud ?"
+    a: "Non. Elle est décrite comme 100 % locale, sans aucun cloud."
+  - q: "Quels ordres fil pilote sont envoyés aux radiateurs ?"
+    a: "Les six ordres du fil pilote : Confort, Confort -1 °C, Confort -2 °C, Eco, Hors-gel et Arrêt. Le thermostat principal est virtuel et les envoie à tous les radiateurs équipés d’un relais."
+  - q: "Comment ajouter plusieurs radiateurs ?"
+    a: "On ajoute d’abord l’intégration pour créer le thermostat virtuel (sonde, calendrier, présence, fenêtres du salon, météo), puis on l’ajoute à nouveau pour chaque radiateur, avec son relais, sa sonde et la fenêtre de la pièce."
+  - q: "Que se passe-t-il quand une fenêtre est ouverte ?"
+    a: "Si la fenêtre du salon reste ouverte plus de 45 secondes, tous les radiateurs passent en mode fenêtre (Hors-gel par défaut, ou Eco ou Arrêt dans Configurer). Si elle est refermée avant 45 secondes, rien ne change. Une fenêtre ne fait que baisser l’ordre."
+  - q: "L’intégration protège-t-elle contre la surchauffe ?"
+    a: "Oui, depuis la version 3.1.54 : le thermostat central propose une consigne maximale de sécurité (23 °C) et une marge de surchauffe (2 °C). En cas de surchauffe pendant 3 minutes, l’arrêt est forcé et une notification est envoyée."
+cas_usage:
+  - titre: "Chauffer selon un calendrier et la présence"
+    texte: "En mode Auto, un calendrier actif donne le mode Confort. Quand le nombre de personnes présentes (capteur choisi) est à zéro, les radiateurs passent en Eco."
+  - titre: "Couper le chauffage hors saison"
+    texte: "Depuis la version 3.1.59, une coupure automatique hors saison de chauffe (du 15 octobre au 15 avril par défaut) et selon la température extérieure moyenne sur 24 h (seuil de 16 °C par défaut) met le fil pilote à l’arrêt."
+  - titre: "Comprendre les décisions de chaque radiateur"
+    texte: "Chaque radiateur garde ses 200 dernières décisions, avec l’auteur du changement (utilisateur, automatisation, thermostat central ou système). La carte Lovelace Chauffage Fil Pilote regroupe thermostat, radiateurs, températures, fenêtres, piles et consommation."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/596-chauffage-%C3%A9lectrique-fil-pilote-fr-enfin-une-int%C3%A9gration-qui-parle-fran%C3%A7ais/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/chauffage">Dépôt HACS : Chauffage Électrique Fil Pilote FR</a></p>
 

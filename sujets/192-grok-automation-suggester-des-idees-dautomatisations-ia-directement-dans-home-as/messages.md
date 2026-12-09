@@ -3,11 +3,30 @@ title: "🧠 Grok Automation Suggester – Des idées d’automatisations IA dir
 description: "Grok Automation Suggester est une intégration personnalisée pour Home Assistant qui utilise l'intelligence artificielle Grok de xAI pour vous suggérer des…"
 image: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/images/Capturedcrandu2025-06-0711-23-20.png
 date: 2025-06-07
+last_modified_at: 2026-12-09
 github_repo: grok_automation_suggester
 depot: grok_automation_suggester
 seo:
   title: "Grok Automation Suggester – automatisations IA | XAV59213"
 pdf: /sujets/192-grok-automation-suggester-des-idees-dautomatisations-ia-directement-dans-home-as/integration-grok_automation_suggester.pdf
+faq:
+  - q: "Faut-il une clé API ?"
+    a: "Oui, une clé API Grok, à obtenir sur console.x.ai. Le README indique qu’elle peut être gratuite ou premium. On la saisit à l’ajout de l’intégration, avec le modèle et le nombre maximal de tokens."
+  - q: "Comment installer Grok Automation Suggester ?"
+    a: "Avec HACS, en ajoutant `https://github.com/XAV59213/grok_automation_suggester` comme dépôt personnalisé, puis en installant l’intégration et en redémarrant Home Assistant. L’installation manuelle copie le dossier `custom_components/grok_automation_suggester/`."
+  - q: "Comment lancer la génération de suggestions ?"
+    a: "Avec le service `grok_automation_suggester.generate_suggestions`. Le paramètre `all_entities` analyse toutes les entités ou seulement les nouvelles, et `custom_prompt` oriente les suggestions."
+  - q: "Quels capteurs l’intégration fournit-elle ?"
+    a: "`sensor.grok_automation_suggestions`, qui contient les suggestions, et `sensor.grok_automation_status`, qui indique l’état de la connexion à l’API Grok. Les suggestions apparaissent aussi en notifications persistantes dans Home Assistant."
+  - q: "Peut-on guider les suggestions ?"
+    a: "Oui, avec un prompt personnalisé. Le README donne l’exemple « Crée des automatisations pour économiser l’énergie »."
+cas_usage:
+  - titre: "Recevoir une idée quand une nouvelle entité apparaît"
+    texte: "Le dépôt fournit une automatisation d’exemple, `grok_new_entity_automation.yaml`, qui déclenche une suggestion quand une nouvelle entité est détectée."
+  - titre: "Orienter les idées vers un objectif"
+    texte: "Avec `custom_prompt`, on demande par exemple des automatisations pour économiser l’énergie."
+  - titre: "Obtenir une automatisation prête à relire"
+    texte: "Le README montre une suggestion type : allumer la lampe du salon sur détection de mouvement, seulement le soir. Elle est à relire avant de l’utiliser."
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/192-%F0%9F%A7%A0-grok-automation-suggester-des-id%C3%A9es-dautomatisations-ia-directement-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/grok_automation_suggester">Dépôt HACS : Grok Automation Suggester</a></p>

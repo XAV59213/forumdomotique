@@ -3,11 +3,32 @@ title: "🚀 Starship Tracker – Suivez les lancements Starship de SpaceX dans 
 description: "Les fans d’espace vont aimer 🚀 Je vous présente Starship Tracker , une intégration Home Assistant qui suit le programme Starship de SpaceX : la prochaine…"
 image: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/images/banner-starship.jpg
 date: 2026-11-20
+last_modified_at: 2026-12-09
 github_repo: starship_tracker
 depot: starship_tracker
 pdf: /sujets/4095-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/integration-starship_tracker.pdf
 seo:
   title: "Starship Tracker – lancements SpaceX dans HA | XAV59213"
+faq:
+  - q: "Faut-il une clé API ?"
+    a: "Une clé NewsAPI gratuite est demandée à l’installation. Elle ne sert qu’au capteur d’actualités. Si NewsAPI échoue, l’intégration démarre quand même : le live et la prochaine mission fonctionnent, seul le capteur d’actualités est indisponible."
+  - q: "D’où viennent les données des lancements ?"
+    a: "Du site officiel de SpaceX : l’intégration lit le flux JSON public qui alimente la page des lancements, vérifié toutes les 5 minutes. Ce flux est interne au site, pas une API documentée, et peut changer sans préavis."
+  - q: "Comment être prévenu quand un lancement est en direct ?"
+    a: "L’intégration déclenche les événements `starship_tracker_live_started` et `starship_tracker_live_ended`, ainsi que `starship_tracker_launch_soon` à moins d’une heure du lancement. Aucune notification n’est envoyée sans une automatisation qui les utilise."
+  - q: "Quels capteurs l’intégration crée-t-elle ?"
+    a: "Un capteur binaire « Starship en direct », la prochaine mission, le compte à rebours, le statut de la mission, le dernier vol, les compteurs SpaceX, la liste des missions et les actualités Starship, ainsi qu’un bouton Rafraîchir."
+  - q: "Quelles chaînes YouTube sont suivies ?"
+    a: "Par défaut @UFOTINIK pour le français et @NASASpaceflight pour l’anglais, à partir du flux public de YouTube, sans clé, toutes les 10 minutes. Un filtre sur le titre (« starship » par défaut) s’applique. Le suivi de @StarBaseFR est facultatif."
+  - q: "Que faire si un capteur est indisponible ?"
+    a: "Cela signifie que spacex.com, NewsAPI ou YouTube est injoignable : le message figure dans le journal et les autres sources continuent de fonctionner."
+cas_usage:
+  - titre: "Être prévenu d’un direct Starship"
+    texte: "Une automatisation sur l’événement `starship_tracker_live_started` peut envoyer une notification avec le nom de la mission et le lien du direct."
+  - titre: "Suivre la prochaine mission et son compte à rebours"
+    texte: "Les capteurs de prochaine mission et de compte à rebours donnent la date, le site de lancement et le temps restant, et la carte Starship Tracker les regroupe sur un tableau de bord."
+  - titre: "Suivre les vidéos Starship en français et en anglais"
+    texte: "Chaque nouvelle vidéo correspondant au filtre déclenche l’événement `starship_tracker_youtube_video`, avec la langue, le titre et l’adresse, pour une notification par langue."
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4095-%F0%9F%9A%80-starship-tracker-suivez-les-lancements-starship-de-spacex-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/starship_tracker">Dépôt HACS : Starship Tracker</a></p>

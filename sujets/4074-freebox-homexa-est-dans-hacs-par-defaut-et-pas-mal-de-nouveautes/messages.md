@@ -9,6 +9,26 @@ depot: freebox_homexa
 pdf: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/integration-freebox_homexa.pdf
 seo:
   title: "Freebox Homexa dans HACS par défaut – nouveautés | XAV59213"
+faq:
+  - q: "Faut-il ajouter un dépôt personnalisé dans HACS ?"
+    a: "Non. Freebox Homexa est disponible dans la bibliothèque HACS : il suffit de chercher « Freebox Homexa », de la télécharger, de redémarrer Home Assistant puis d’ajouter l’intégration. Le dépôt personnalisé n’est plus nécessaire, et on peut le retirer sans perdre l’intégration."
+  - q: "Quels appareils Free l’intégration prend-elle en charge ?"
+    a: "La Freebox Server, la Freebox Home (interrupteurs, caméras, volets, détecteurs de mouvement, contacts, alarme), les répéteurs Wi-Fi Free (F-RP01A) et le Freebox Player (Devialet, Mini 4K, Pop)."
+  - q: "Faut-il copier un jeton dans le fichier de configuration ?"
+    a: "Non. Tout passe par l’interface : on indique l’hôte et le port HTTPS (443 par défaut), on valide l’appairage sur l’écran de la Freebox, puis on accorde les droits à l’application Home Assistant dans Freebox OS."
+  - q: "Pourquoi les entités passent-elles en indisponible ?"
+    a: "Quand la Freebox est injoignable, le journal affiche une seule fois « Freebox injoignable » et les entités Homexa deviennent indisponibles. Elles reviennent seules au retour de la Freebox. Pour une automatisation qui utilise `to:`, le README conseille d’ajouter `not_from: [unavailable, unknown]` afin qu’elle ne se relance pas à ce moment."
+  - q: "Pourquoi le bouton HDMI ne change-t-il pas l’entrée du téléviseur ?"
+    a: "Sur le Player, HDMI désigne la sortie vers le téléviseur (CEC One Touch Play) : elle réveille la TV, mais ne sélectionne pas HDMI 1, 2 ou 3."
+  - q: "Que faire si Home Assistant n’est pas sur le même sous-réseau que le Player ?"
+    a: "Le nom Freebox-Player.local ne se résout alors pas. Dans les options, le champ « Adresse du Player » permet d’indiquer l’adresse du Player, ou un nom que le DNS résout. Laissé vide, il ne change rien au comportement habituel."
+cas_usage:
+  - titre: "Piloter l’alarme et les équipements Freebox Home"
+    texte: "L’alarme propose trois modes comme l’application Free (Présent, Absent, Désarmé). Les interrupteurs, caméras, volets, détecteurs de mouvement et contacts de la Freebox Home sont détectés automatiquement."
+  - titre: "Savoir qui est connecté au Wi-Fi"
+    texte: "Le suivi des appareils du réseau (`device_tracker`) s’accompagne du niveau de signal Wi-Fi en dBm, de la bande, du SSID et du point d’accès ou répéteur. Les capteurs de signal peuvent être désactivés dans les options."
+  - titre: "Commander le Freebox Player depuis Home Assistant"
+    texte: "Volume, lecture et pause passent par l’API du Player, et l’entité `remote` envoie les touches et les sources (TV, HDMI, YouTube, Netflix). `media_player.play_media` peut aussi lire un fichier audio, par exemple une sirène ou une annonce."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4074-freebox-homexa-est-dans-hacs-par-d%C3%A9faut-%F0%9F%8E%89-et-pas-mal-de-nouveaut%C3%A9s/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freebox_homexa">Dépôt HACS : Freebox Homexa</a></p>
 
