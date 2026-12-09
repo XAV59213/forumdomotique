@@ -1,13 +1,34 @@
 ---
 title: "🌙 Phase de la Lune – La lune, son illumination et une anecdote par jour dans Home Assistant"
-description: "Après Saints du Jour et Jour Férié, voici une nouvelle petite intégration « culture et calendrier » pour Home Assistant : Phase de la Lune 🌙. Elle calcule…"
+description: "Phase de la Lune : intégration Home Assistant (HACS) qui calcule en local la phase, l’illumination et une anecdote du jour, sans API. Installation et FAQ."
 image: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/images/og-partage.jpg
 date: 2026-11-20
+last_modified_at: 2026-12-09
 github_repo: phase_lune
 depot: phase_lune
 pdf: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/integration-phase_lune.pdf
 seo:
   title: "Phase de la Lune – intégration Home Assistant | XAV59213"
+faq:
+  - q: "Faut-il une API ou un compte en ligne ?"
+    a: "Non. La phase de la lune, son illumination et le texte poétique sont calculés localement, sans API ni dépendance, et l’intégration n’utilise pas le réseau."
+  - q: "Comment installer Phase de la Lune ?"
+    a: "Dans HACS, ouvrez le menu, puis Dépôts personnalisés, ajoutez `https://github.com/XAV59213/phase_lune` en catégorie Intégration, installez Phase de la Lune et redémarrez Home Assistant. Il faut Home Assistant 2024.12 ou plus récent. Ajoutez ensuite l’intégration dans Paramètres, puis Appareils et services."
+  - q: "Quels capteurs l’intégration crée-t-elle ?"
+    a: "Quatre capteurs, regroupés sur un appareil de service « Phase de la Lune » : la phase (identifiant d’image en anglais), la phase en français, l’illumination en pourcentage et l’anecdote du jour. La carte Lovelace `custom:phase-lune-card`, chargée automatiquement par l’intégration, les affiche."
+  - q: "Pourquoi l’image de la lune est-elle inversée ?"
+    a: "Dans l’hémisphère sud, l’image est volontairement inversée (croissant et décroissant). Le pays se choisit à l’installation (France par défaut) et se modifie ensuite avec Configurer. Le nom de la phase et l’illumination sont les mêmes partout."
+  - q: "À quelle fréquence les valeurs sont-elles mises à jour ?"
+    a: "Le calcul est local et se fait toutes les 15 minutes. En cas d’erreur inattendue, les capteurs passent à « indisponible », puis reviennent au calcul suivant."
+  - q: "Quelle est la précision du calcul ?"
+    a: "La phase et l’illumination viennent de l’élongation vraie Lune-Soleil (formules de Meeus), vérifiées sur 249 instants officiels de l’USNO, avec un écart d’environ 2 minutes. Pour les quartiers, la pleine lune et la nouvelle lune, la phase couvre une fenêtre d’environ 11 à 14 heures autour de l’instant exact, ce qui peut donner un décalage d’un jour avec un calendrier. L’intégration est conçue pour les années 1950 à 2050."
+cas_usage:
+  - titre: "Afficher la lune du jour"
+    texte: "La carte `custom:phase-lune-card` montre la lune, la phase actuelle, un texte poétique et l’anecdote du jour, une pour chaque jour de l’année. Elle convient à un tableau de bord ou à une tablette murale."
+  - titre: "Être prévenu les nuits de pleine lune"
+    texte: "Une automatisation déclenchée quand le capteur de phase passe à `full_moon` peut envoyer une notification ou allumer un éclairage d’ambiance."
+  - titre: "Réduire l’éclairage du jardin les nuits sombres"
+    texte: "Le README donne l’exemple d’une automatisation qui ramène l’éclairage du jardin à 30 % quand l’illumination de la lune passe sous 10 %."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4094-%F0%9F%8C%99-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/phase_lune">Dépôt HACS : Phase de la Lune</a></p>
 

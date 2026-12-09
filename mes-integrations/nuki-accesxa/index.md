@@ -1,11 +1,11 @@
 ---
 title: "Nuki Accès XA : l’intégration Home Assistant (HACS) pour gérer les accès de votre Nuki"
 short_title: "Nuki Accès XA"
-description: "Nuki Accès XA, intégration HACS 0.13.1 : codes Keypad par séjour, profils d’accès, cartes Lovelace et blueprints via l’API Nuki Web. Installation, limites et appel à contribuer."
+description: "Nuki Accès XA : intégration HACS qui crée et supprime les codes du Keypad Nuki (séjours, profils, famille) dans Home Assistant via l’API Nuki Web."
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 github_repo: nuki_accesxa
 depot: nuki_accesxa
 permalink: /mes-integrations/nuki-accesxa/
@@ -18,6 +18,27 @@ tags:
   - location
 seo:
   title: "Nuki Accès XA : intégration HACS pour les codes Keypad Nuki | XAV59213"
+faq_inline: true
+faq:
+  - q: "Faut-il un Bridge Nuki ?"
+    a: "Non avec un Smart Lock Pro, qui intègre le Wi-Fi : l’API Nuki Web fonctionne sans Bridge. Il en faut un pour un modèle plus ancien, sans Wi-Fi."
+  - q: "Mes codes existants sont-ils modifiés ou supprimés ?"
+    a: "Non. Seuls les codes Keypad dont le nom commence par `NA-` (préfixe configurable) sont gérés par l’intégration. Les autres sont affichés dans l’onglet Autorisations, mais jamais modifiés ni supprimés, sauf si vous activez l’option de gestion des autorisations existantes et confirmez chaque action."
+  - q: "Combien de codes le Keypad peut-il contenir ?"
+    a: "Le Keypad accepte 200 codes. L’intégration s’arrête à 190 pour garder une marge, et une réparation signale que la limite approche dès 180 codes sur la serrure."
+  - q: "Peut-on ouvrir la porte depuis Home Assistant avec cette intégration ?"
+    a: "Seulement si vous activez l’entité `lock` (ou le service `lock_action`) avec un jeton d’API qui a la portée `smartlock.action`. C’est désactivé par défaut : l’entité `lock` est facultative."
+  - q: "Pourquoi un code créé n’apparaît-il pas tout de suite sur le Keypad ?"
+    a: "L’API Nuki est asynchrone : un code créé devient visible environ 15 à 20 secondes plus tard. L’intégration attend et évite les doublons."
+  - q: "L’intégration fonctionne-t-elle sans connexion Internet ?"
+    a: "Non. Elle dépend de l’API Nuki Web (connectivité cloud) : il faut un compte Nuki Web et un jeton d’API."
+cas_usage:
+  - titre: "Louer un logement"
+    texte: "Chaque séjour réservé dans un calendrier Home Assistant (Airbnb, Booking, Google Agenda, CalDAV…) ou dans une adresse iCal produit un code Keypad à 6 chiffres. Il est créé quelques jours avant l’arrivée (2 jours par défaut), valable de l’arrivée au départ (16 h et 10 h par défaut, avec 30 minutes de marge), puis supprimé."
+  - titre: "Gérer les accès d’une maison principale"
+    texte: "Sans réservation, des profils donnent à chacun un code limité à une plage horaire. Le README cite par exemple le ménage le mardi et le vendredi de 9 h à 12 h, ou une infirmière tous les jours de 7 h à 8 h. Chaque passage est notifié et inscrit à l’historique, et un interrupteur suspend un profil pendant les vacances sans perdre son code."
+  - titre: "Programmer le code du ménage entre deux séjours"
+    texte: "Le profil Ménage est programmé automatiquement du départ (avec un délai) jusqu’à l’arrivée suivante, avec une heure de fin au plus tard et une durée maximale."
 ---
 {% assign nuki_version = site.data.integrations | where: "repo", "nuki_accesxa" | map: "version" | first %}
 
@@ -247,6 +268,10 @@ C’est l’invitation de Xavier : l’intégration avance vite, et elle sera me
 <div class="ha-note">
 <p>🔒 <strong>Dans une issue, n’écris jamais</strong> : ton jeton d’API Nuki, un code PIN, un nom de personne, une adresse réelle ou l’identifiant d’une serrure. Utilise plutôt le téléchargement des <strong>diagnostics</strong> de l’intégration, dont les valeurs sont masquées.</p>
 </div>
+
+{% include cas-usage.html %}
+
+{% include faq.html %}
 
 ## Pour aller plus loin
 

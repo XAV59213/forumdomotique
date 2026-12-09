@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&display=swap">
-    {% seo title=false %}
+    {% capture seo_out %}{% seo title=false %}{% endcapture %}
     {% if page.seo.title %}
       {% assign doc_title = page.seo.title %}
     {% elsif page.title == site.title %}
@@ -50,6 +50,8 @@
       {% endif %}
     {% endif %}
     <title>{{ doc_title | escape }}</title>
+    {% include seo-og-sync.html %}
+    {{ seo_out }}
     {% assign robots_content = page.robots %}
     {% if page.url contains '/brouillons/' %}
       {% assign robots_content = page.robots | default: 'noindex, nofollow' %}
@@ -68,6 +70,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
     {% include seo-jsonld.html %}
+    {% include jsonld-faq.html %}
   </head>
   {% assign is_article = false %}
   {% assign is_editorial = false %}
@@ -151,6 +154,7 @@
         {% include audience-mention.html page=page class="audience-article" %}
       {% endif %}
       {% include telechargements-compteur.html %}
+      {% include forum-ha-lien.html %}
       {% if page.section == "actualites" and page.canonical_url %}
       <p class="ha-note">Cette page conserve l’archive du message publié sur le forum. <a href="{{ page.canonical_url }}">Voir l’article détaillé</a> dans la section Actualité Home Assistant.</p>
       {% endif %}
@@ -186,6 +190,10 @@
       {% if is_editorial %}<div class="article-body">{% endif %}
       {{ don_before }}
       {% if is_editorial %}</div>{% endif %}
+      {% unless page.faq_inline %}
+        {% include cas-usage.html %}
+        {% include faq.html %}
+      {% endunless %}
       {% if page.layout != "ha-release" %}
         {% include github-star.html %}
         {% include github-activity.html %}

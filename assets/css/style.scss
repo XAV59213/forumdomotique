@@ -2823,3 +2823,14 @@ $hd-brown: #3d1c04;
 img.img-opt { height: auto; }
 .ha-figure img.img-opt { width: auto; }
 .photo-slide video.ha-gallery-video { display: block; max-height: 360px; max-width: 100%; width: auto; height: auto; margin: 0 auto; border-radius: 6px; }
+
+/* ——— Questions fréquentes, cas d’usage et lien vers le forum Home Assistant ——— */
+.page-faq, .page-cas-usage { margin: 2.2rem 0 1.6rem; }
+.page-faq h2, .page-cas-usage h2 { margin-bottom: 0.8rem; }
+.faq-item, .cas-usage-item { background: #fff; border: 1px solid #dfe6e3; border-left: 4px solid #5a6b64; border-radius: 0 10px 10px 0; padding: 0.7rem 1rem; margin: 0 0 0.7rem; }
+.faq-item h3, .cas-usage-item h3 { margin: 0 0 0.35rem; font-size: 1.05rem; line-height: 1.35; color: #24312c; }
+.faq-item p, .cas-usage-item p { margin: 0.3rem 0; font-size: 0.97rem; }
+.faq-item p:last-child, .cas-usage-item p:last-child { margin-bottom: 0; }
+.forum-ha-lien { margin: 0.4rem 0 1rem; font-size: 0.95rem; }
+.forum-ha-lien a { font-weight: 600; }
+.forum-ha-lien span { color: #5a6b64; }

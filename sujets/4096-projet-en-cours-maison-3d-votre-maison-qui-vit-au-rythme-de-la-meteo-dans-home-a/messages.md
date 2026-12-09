@@ -1,14 +1,35 @@
 ---
 title: "🏡 [Projet en cours] Maison 3D – Votre maison qui vit au rythme de la météo dans Home Assistant"
-description: "Aujourd’hui, je vous présente un projet un peu à part, plus visuel que les autres : Maison 3D 🏡. C’est une intégration Home Assistant qui affiche une…"
+description: "Maison 3D : intégration Home Assistant (HACS) qui anime la photo de votre maison selon la météo, les saisons et la lune. Installation, capteurs et FAQ."
 image: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/images/og-partage.jpg
 date: 2026-11-20
+last_modified_at: 2026-12-09
 github_repo: maison3d
 depot: maison3d
 pdf: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/integration-maison3d.pdf
 seo:
   title: "Maison 3D – votre maison au rythme de la météo | XAV59213"
 short_title: "Maison 3D"
+faq:
+  - q: "Dans quelle catégorie HACS faut-il installer Maison 3D ?"
+    a: "Dans la catégorie Intégration, et non Carte ou Dashboard. Ajoutez le dépôt personnalisé `https://github.com/XAV59213/maison3d`, installez Maison 3D, redémarrez Home Assistant, puis ajoutez l’intégration dans Paramètres, Appareils et services."
+  - q: "La vue est-elle vraiment en 3D ?"
+    a: "Maison 3D propose deux vues complémentaires : une photo réelle de la propriété animée par des effets météo, et une maquette Three.js en 3D, indépendante, avec zoom, rotation et édition d’objets. La photo reste une image fixe animée, pas un modèle 3D rotatif, et la maquette ne reproduit pas encore exactement la photographie."
+  - q: "Quels capteurs faut-il configurer ?"
+    a: "La météo (`weather.*`) et le soleil (`sun.sun`) fournissent les données de base. Les autres capteurs sont facultatifs et enrichissent l’animation : phase lunaire, température, vent, pluie, neige et nuages."
+  - q: "Peut-on utiliser sa propre photo de maison ?"
+    a: "Oui. Par exemple, déposez `ma-maison.jpg` dans `/config/www/maison3d/`, puis renseignez `/local/maison3d/ma-maison.jpg` comme image principale. L’image officielle livrée est utilisée si aucune image n’est renseignée ou si l’adresse choisie est inaccessible."
+  - q: "Faut-il une connexion Internet pour la vue 3D ?"
+    a: "Non. Three.js est embarqué localement dans l’intégration : aucune connexion Internet n’est nécessaire."
+  - q: "Comment voir un effet météo sans attendre le bon temps ?"
+    a: "Le mode test, dans le menu Images / météo, force une météo, un moment du jour, une saison ou une phase de lune sans toucher aux capteurs. Il n’est gardé qu’en mémoire : un rechargement rend la main à Home Assistant."
+cas_usage:
+  - titre: "Un tableau de bord qui suit la météo"
+    texte: "La carte `custom:maison3d-card` affiche la photo de la propriété avec la pluie, la neige, les nuages, le vent, les orages, les saisons et la lune, selon les capteurs de Home Assistant."
+  - titre: "Voir les lumières extérieures allumées la nuit"
+    texte: "Les entités `light.*` ou `switch.*` placées sur la photo y affichent un halo la nuit, seulement quand elles sont allumées. Allumer ou éteindre d’un clic est une option, désactivée par défaut."
+  - titre: "Voir le givre quand il gèle"
+    texte: "Quand le capteur de température extérieure passe à 0 °C ou moins, du givre gagne les bords de la photo ; l’effet est plus marqué à mesure qu’il fait plus froid."
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4096-%F0%9F%8F%A1-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-m%C3%A9t%C3%A9o-dans-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/maison3d">Dépôt HACS : Maison 3D</a></p>
 

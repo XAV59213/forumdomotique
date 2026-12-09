@@ -1,10 +1,11 @@
 ---
 title: "Frigate sous Docker dans un LXC Proxmox avec un Coral USB : le guide complet (et pourquoi j’ai quitté l’installation community-scripts)"
 short_title: "Frigate sous Docker dans un LXC Proxmox + Coral USB"
-description: "Installer Frigate 0.18.3 avec Docker dans un LXC Proxmox VE 9 et un Coral USB : toutes les commandes à copier-coller, la sécurité du port 5000, Home Assistant et la mise à jour en une commande."
+description: "Frigate 0.18.3 dans Docker, dans un LXC Proxmox VE 9 avec un Coral USB : commandes à copier, sécurité du port 5000, Home Assistant et mise à jour simple."
 image: /contenus/guides/frigate-docker-lxc-proxmox-coral-usb/images/couverture-frigate-docker-lxc-proxmox.jpg
 cover_alt: "Couverture : Frigate en Docker dans un LXC Proxmox avec Coral USB, le guide complet"
 date: 2026-12-02
+last_modified_at: 2026-12-09
 section: guides
 tags:
   - domotique
@@ -17,6 +18,27 @@ tags:
 pdf: /contenus/guides/frigate-docker-lxc-proxmox-coral-usb/frigate-docker-lxc-proxmox-coral-usb.pdf
 seo:
   title: "Frigate sous Docker dans un LXC Proxmox avec Coral USB | XAV59213"
+faq_inline: true
+faq:
+  - q: "Pourquoi un LXC privilégié ?"
+    a: "Parce que le Coral USB passe mal dans un LXC non privilégié. La documentation de Frigate dit d’ailleurs que beaucoup de monde utilise un LXC privilégié pour que les périphériques traversent LXC puis Docker."
+  - q: "Pourquoi passer tout `/dev/bus/usb` et pas juste le Coral ?"
+    a: "Parce que le Coral change d’identité USB une fois initialisé (`1a6e:089a` avant, `18d1:9302` après). En passant tout le dossier, il reste visible dans les deux cas."
+  - q: "Peut-on garder l’ancien Frigate pendant le test ?"
+    a: "Oui, mais **éteint** quand le nouveau tourne : les deux se partageraient le même Coral."
+  - q: "Frigate est-il officiellement supporté dans un LXC ?"
+    a: "Non : la documentation de Frigate dit qu’il [ne l’est pas](https://docs.frigate.video/frigate/installation) et que le montage peut être complexe. Ce guide décrit ce qui marche chez moi."
+  - q: "Mes enregistrements survivent-ils à une mise à jour, ou à la suppression du LXC ?"
+    a: "Oui : ils sont sur un dossier de l’hôte (`/mnt/frigate-media`), monté dans le LXC."
+  - q: "Qu’est-ce que tu retiens du passage à Docker ?"
+    a: "Ce que je retiens : la simplicité pour mettre à jour Frigate. Le 2 décembre 2026, une commande a suffi : 273 s de téléchargement, 11,9 s de redémarrage, puis le rechargement de l’intégration Frigate dans Home Assistant (trois points, puis Recharger)."
+cas_usage:
+  - titre: "Remplacer une installation community-scripts impossible à mettre à jour"
+    texte: "Le script community-scripts crée une installation native, sans Docker, qu’il ne sait pas mettre à jour sur place. Avec Docker dans un LXC Proxmox, on migre l’ancienne configuration (étape 4) et les enregistrements restent sur un dossier de l’hôte, même si l’on détruit le LXC (étape 8)."
+  - titre: "Mettre Frigate à jour avec une seule commande"
+    texte: "Un numéro de version à changer dans `docker-compose.yml`, puis `docker compose pull && docker compose up -d` : la configuration et les enregistrements sont conservés (étape 9)."
+  - titre: "Brancher Frigate à un Home Assistant installé sur une autre machine"
+    texte: "Home Assistant se connecte à Frigate avec l’app Frigate Proxy et l’intégration Frigate, par le port 5000 du réseau local, qui ne doit jamais être redirigé sur la box (étape 7 et section sécurité)."
 ---
 
 <p class="ha-kicker">Guide · Proxmox · Docker · Frigate · Coral USB</p>
@@ -61,7 +83,8 @@ Dans ce guide, je te montre pourquoi j’ai changé, puis **toutes les étapes q
 - [Étape 8 : finaliser, et supprimer l’ancien Frigate](#etape-8)
 - [Étape 9 : mettre à jour Frigate plus tard](#etape-9)
 - [Les pièges que j’ai rencontrés (dépannage)](#pieges)
-- [FAQ](#faq)
+- [Cas d’usage](#cas-usage)
+- [Questions fréquentes](#faq)
 - [Sources](#sources)
 
 <h2 id="pourquoi">Pourquoi j’ai quitté l’installation community-scripts</h2>
@@ -524,25 +547,9 @@ Pour une prochaine mise à jour, remplace le numéro de version dans la ligne `i
 | **`frigate.db: file changed as we read it`** pendant la copie de la configuration | L’ancien Frigate tournait encore. **Éteins-le** avant de copier. |
 | Les avertissements « locale » pendant l’installation de Docker | **Sans gravité** (étape 3). |
 
-<h2 id="faq">FAQ</h2>
+{% include cas-usage.html %}
 
-**Pourquoi un LXC privilégié ?**
-Parce que le Coral USB passe mal dans un LXC non privilégié. La documentation de Frigate dit d’ailleurs que beaucoup de monde utilise un LXC privilégié pour que les périphériques traversent LXC puis Docker.
-
-**Pourquoi passer tout `/dev/bus/usb` et pas juste le Coral ?**
-Parce que le Coral change d’identité USB une fois initialisé (`1a6e:089a` avant, `18d1:9302` après). En passant tout le dossier, il reste visible dans les deux cas.
-
-**Peut-on garder l’ancien Frigate pendant le test ?**
-Oui, mais **éteint** quand le nouveau tourne : les deux se partageraient le même Coral.
-
-**Frigate est-il officiellement supporté dans un LXC ?**
-Non : la documentation de Frigate dit qu’il [ne l’est pas](https://docs.frigate.video/frigate/installation) et que le montage peut être complexe. Ce guide décrit ce qui marche chez moi.
-
-**Mes enregistrements survivent-ils à une mise à jour, ou à la suppression du LXC ?**
-Oui : ils sont sur un dossier de l’hôte (`/mnt/frigate-media`), monté dans le LXC.
-
-**Qu’est-ce que tu retiens du passage à Docker ?**
-Ce que je retiens : la simplicité pour mettre à jour Frigate. Le 2 décembre 2026, une commande a suffi : 273 s de téléchargement, 11,9 s de redémarrage, puis le rechargement de l’intégration Frigate dans Home Assistant (trois points, puis Recharger).
+{% include faq.html %}
 
 ## Conclusion
 
