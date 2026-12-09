@@ -20,7 +20,7 @@
   official: true
   blurb: Toute votre Freebox dans Home Assistant, désormais dans la bibliothèque officielle
     de HACS.
-  image: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/images/IMG_7808.png
+  image: /assets/images/cartes/freebox-homexa-28.8.113.png
   page: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html
   forum_ha: https://community.home-assistant.io/t/custom-integration-freebox-homexa-freebox-server-home-alarm-and-player-in-home-assistant-hacs/1038366
   related:

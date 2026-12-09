@@ -208,7 +208,7 @@ Voici le parcours que je te propose, dans l’ordre, une fois cette page lue :
     <p>Une petite astuce de menu, très utile dès que l’on a plus d’une instance.</p>
   </a>
   <a class="feature-card" href="{{ '/mes-integrations/' | relative_url }}">
-    <img class="card-thumb" src="{{ '/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/images/IMG_7808.png' | relative_url }}" alt="Aperçu de l’intégration Freebox Homexa" loading="lazy" width="280" height="140">
+    <img class="card-thumb" src="{{ '/assets/images/cartes/freebox-homexa-28.8.113.png' | relative_url }}" alt="Aperçu de l’intégration Freebox Homexa" loading="lazy" width="280" height="140">
     <div class="tag">5. Mes intégrations</div>
     <h3>Les ponts que je développe</h3>
     <p>Freebox Homexa, chauffage fil pilote, SMS, jours fériés… à installer depuis le Marketplace.</p>

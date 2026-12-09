@@ -36,7 +36,7 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
   </div>
 </article>
 <article class="hero-slide" data-slide>
-  {% include card-img.html src="/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/images/IMG_7808.png" alt="Carte Freebox Homexa dans un tableau de bord Home Assistant" class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
+  {% include card-img.html src="/assets/images/cartes/freebox-homexa-28.8.113.png" alt="Carte Freebox Homexa dans un tableau de bord Home Assistant" class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
   <div class="hero-caption">
     <div class="tag">HACS officiel</div>
     <h2><a href="sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html">Freebox Homexa</a></h2>
