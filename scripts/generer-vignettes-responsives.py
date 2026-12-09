@@ -7,7 +7,7 @@ Pour chaque entrée de _data/vignettes_cartes.yml :
 Les clés card_srcset et wide_srcset (liste « url largeur_w ») sont ajoutées à l'entrée.
 Les originaux et les vignettes existantes ne sont jamais modifiés ni supprimés.
 
-Usage : python3 scripts/generer-vignettes-responsives.py
+Usage : python3 scripts/generer-vignettes-responsives.py [--forcer]
 Dépendance : Pillow.
 """
 import os
@@ -18,7 +18,8 @@ from PIL import Image
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 YML = os.path.join(RACINE, "_data", "vignettes_cartes.yml")
 LARGEURS = {"card": (400, 640), "wide": (640, 960)}
-QUALITE = 80
+QUALITE = 72  # 80 jusqu’à la série perf-a11y-1 ; 72 : environ 20 % plus léger, sans dégradation visible
+FORCER = "--forcer" in sys.argv  # recalcule aussi les versions réduites déjà présentes (jamais les WebP de base)
 
 # Entrées sans vignette (image d'origine déjà au bon format) : { clé: (WebP source, JPEG de repli) }
 ENTREES_EXTRA = {
@@ -43,7 +44,7 @@ def reduire(src_url, largeur, suffixe):
         base = re.sub(r"\.webp$", "", src_url)
         url = f"{base}-{largeur}.webp"
         dest = chemin(url)
-        if not os.path.exists(dest):
+        if FORCER or not os.path.exists(dest):
             nh = round(h * largeur / w)
             im2 = im.convert("RGB").resize((largeur, nh), Image.LANCZOS)
             im2.save(dest, "WEBP", quality=QUALITE, method=6)
