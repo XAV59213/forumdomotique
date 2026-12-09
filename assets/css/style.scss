@@ -1424,7 +1424,7 @@ $ha-navy: #0b3a57;
 .feature-card-az h3 { color: #9a3f16; }
 .feature-card .tag-az,
 .tag-az {
-  color: #c45c26;
+  color: #ad5121; /* 4,65:1 sur #f8efe8 */
   background: #f8efe8;
 }
 .az-badge {
@@ -1436,7 +1436,7 @@ $ha-navy: #0b3a57;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #fff;
-  background: #c45c26;
+  background: #b95724; /* blanc dessus : 4,7:1 */
   border-radius: 999px;
   vertical-align: middle;
 }
@@ -1452,8 +1452,8 @@ $ha-navy: #0b3a57;
   border-radius: 12px;
   padding: 1.1rem 1.2rem 1.3rem;
 }
-.featured-creations .kicker { color: #c45c26; }
-.featured-creations .hero-btn { background: #c45c26; }
+.featured-creations .kicker { color: #ad5121; }
+.featured-creations .hero-btn { background: #b95724; }
 .featured-creations .hero-btn:hover { background: #9a3f16; }
 .featured-creations .featured-copy h2 a { color: #9a3f16; }
 .creation-video {
@@ -1489,7 +1489,7 @@ $ha-navy: #0b3a57;
   align-items: center;
   gap: 0.55rem;
   padding: 0.6rem 1.1rem;
-  background: #5F7FFF;
+  background: #3b62ff; /* blanc dessus : 4,8:1 */
   color: #fff;
   border-radius: 12px;
   text-decoration: none;
@@ -1499,15 +1499,15 @@ $ha-navy: #0b3a57;
   box-shadow: 0 2px 6px rgba(40, 60, 160, 0.25);
   transition: transform 0.15s ease, background 0.15s ease;
 }
-.don-block .don-cta a:hover { background: #4d6ef5; transform: translateY(-1px); }
+.don-block .don-cta a:hover { background: #2f52e0; transform: translateY(-1px); }
 .don-block .don-cta a:focus-visible {
-  outline: 3px solid #5F7FFF;
+  outline: 3px solid #3b62ff;
   outline-offset: 3px;
 }
 .don-block .don-cup { font-size: 1.3rem; }
 .don-block .don-name {
   font-weight: 600;
-  opacity: 0.9;
+  opacity: 1; /* 0,9 faisait tomber le contraste du blanc sur le bleu à 4,2:1 */
   padding-left: 0.55rem;
   border-left: 1px solid rgba(255, 255, 255, 0.45);
 }
@@ -1566,13 +1566,13 @@ $ha-navy: #0b3a57;
   outline-offset: 3px;
 }
 .soutien-btn-bmc {
-  background: #5F7FFF;
+  background: #3b62ff; /* blanc dessus : 4,8:1 */
   color: #fff;
   box-shadow: 0 2px 6px rgba(40, 60, 160, 0.25);
 }
-.soutien-btn-bmc:hover { background: #4d6ef5; transform: translateY(-1px); color: #fff; }
+.soutien-btn-bmc:hover { background: #2f52e0; transform: translateY(-1px); color: #fff; }
 .soutien-btn-bmc:focus-visible {
-  outline: 3px solid #5F7FFF;
+  outline: 3px solid #3b62ff;
   outline-offset: 3px;
 }
 @media (max-width: 700px) {
@@ -2869,3 +2869,58 @@ img.img-opt { height: auto; }
 .forum-ha-lien { margin: 0.4rem 0 1rem; font-size: 0.95rem; }
 .forum-ha-lien a { font-weight: 600; }
 .forum-ha-lien span { color: #5a6b64; }
+
+/* ——— Accessibilité (série perf-a11y-2) ———————————————————————————— */
+
+/* Coloration syntaxique : mêmes teintes, assombries pour un contraste d’au moins 4,5:1
+   sur le fond des blocs de code (#f3f6fa, le plus clair des cas : #f8f8f8 donne un peu plus). */
+.highlight .cm, .highlight .c1, .highlight .cs, .highlight .c, .highlight .cd { color: #707060; } /* était #998 */
+.highlight .cp, .highlight .gh, .highlight .bp { color: #6f6f6f; }                                  /* était #999 */
+.highlight .go { color: #6e6e6e; }                                                                  /* était #888 */
+.highlight .gu { color: #6f6f6f; }                                                                  /* était #aaa */
+.highlight .mf, .highlight .mh, .highlight .il, .highlight .mi, .highlight .mo,
+.highlight .m, .highlight .mb, .highlight .mx { color: #007a7a; }                                   /* était #099 */
+.highlight .sr { color: #007f20; }                                                                  /* était #009926 */
+.highlight .na, .highlight .no, .highlight .vc, .highlight .vg, .highlight .vi, .highlight .nv { color: #007b7b; } /* était #008080 */
+.highlight .nb { color: #00779f; }                                                                  /* était #0086b3 */
+.highlight .sb, .highlight .sc, .highlight .sd, .highlight .s2, .highlight .se, .highlight .sh,
+.highlight .si, .highlight .sx, .highlight .s1, .highlight .s { color: #cc103f; }                   /* était #d14 */
+
+/* Liens dans le texte courant : soulignés (un lien ne se distingue pas par la couleur seule).
+   Les boutons, cartes et liens à classe ne sont pas concernés. */
+.main-content p a:not([class]),
+.main-content li a:not([class]),
+.main-content td a:not([class]),
+.main-content dd a:not([class]),
+.main-content figcaption a:not([class]) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.main-content .feature-card a:not([class]),
+.main-content .hero-slide a:not([class]),
+.main-content .carousel a:not([class]),
+.main-content .repo-actions a,
+.main-content .integration-related a,
+.main-content .fil-ariane a,
+.main-content .ha-prevnext a,
+.main-content .card-grid-wrap a:not([class]) {
+  text-decoration: none;
+}
+.main-content .integration-related a:hover { text-decoration: underline; }
+
+/* Zones cliquables d’au moins 24 px de haut, sans changer la mise en page (marges négatives). */
+.downloads-link,
+.integration-related a {
+  display: inline-flex;
+  align-items: baseline;
+  min-height: 24px;
+  box-sizing: border-box;
+  padding-block: 3px;
+  margin-block: -3px;
+}
+.integration-related a { display: inline-block; }
+.repo-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
