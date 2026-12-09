@@ -3,12 +3,14 @@ title: "## 🇫🇷 [Intégration HA] Jour Férié – Capteur de jours fériés
 description: "Je vous propose une intégration Home Assistant permettant d'afficher si aujourd’hui est un jour férié en France , et d’indiquer le prochain jour férié…"
 image: /sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/images/banner-jourferier.png
 date: 2025-06-07
+last_modified_at: 2026-12-09
 github_repo: jourferier
 depot: jourferier
 pdf: /sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/integration-jourferier.pdf
 short_title: "Jour Férié"
 seo:
   title: "Jour Férié : capteur de jours fériés pour Home Assistant | XAV59213"
+  og_title_sync: true
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/194-%F0%9F%87%AB%F0%9F%87%B7-int%C3%A9gration-ha-jour-f%C3%A9ri%C3%A9-capteur-de-jours-f%C3%A9ri%C3%A9s/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/jourferier">Dépôt HACS : Jour Férié</a></p>

@@ -3,9 +3,13 @@ title: "📨 Free Mobile SMS XA – Intégration Home Assistant"
 description: "Free Mobile SMS XA simplifie l'envoi de notifications SMS via l'API Free Mobile dans Home Assistant Objectif : Rendre l'intégration facile , intuitive…"
 image: /sujets/110-free-mobile-sms-xa-integration-home-assistant/images/banner-freesmsxa.png
 date: 2025-05-03
+last_modified_at: 2026-12-09
 github_repo: freesmsxa
 depot: freesmsxa
 pdf: /sujets/110-free-mobile-sms-xa-integration-home-assistant/integration-freesmsxa.pdf
+seo:
+  title: "Free Mobile SMS XA : intégration Home Assistant | XAV59213"
+  og_title_sync: true
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/110-%F0%9F%93%A8-free-mobile-sms-xa-int%C3%A9gration-home-assistant/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/freesmsxa">Dépôt HACS : Free Mobile SMS XA</a></p>
 
