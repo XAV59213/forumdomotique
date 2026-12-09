@@ -18,7 +18,7 @@ Ici, je rassemble mes publications pour les lire confortablement, et je renvoie 
 <div class="hero-frame">
 <div class="carousel-track" data-track>
 <article class="hero-slide" data-slide>
-  {% include card-img.html src="/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/cover-nuki-smart-lock-pro-5-og.jpg" alt="Nuki Smart Lock Pro de 5e génération installée à l’intérieur d’une porte blanche, anneau lumineux bleu allumé, sous la poignée." class="hero-photo" width=1200 height=630 loading="eager" fetchpriority="high" kind="wide" %}
+  {% include card-img.html src="/contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/images/cover-nuki-smart-lock-pro-5-og.jpg" alt="Nuki Smart Lock Pro de 5e génération installée à l’intérieur d’une porte blanche, anneau lumineux bleu allumé, sous la poignée." class="hero-photo" width=1200 height=630 loading="lazy" kind="wide" %}
   <div class="hero-caption">
     <div class="tag">Test produit</div>
     <h2><a href="contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html">Test Nuki Smart Lock Pro 5e génération</a></h2>

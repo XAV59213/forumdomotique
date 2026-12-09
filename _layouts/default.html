@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#155799">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&display=swap">
+    <link rel="preload" href="{{ '/assets/fonts/opensans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     {% capture seo_out %}{% seo title=false %}{% endcapture %}
     {% if page.seo.title %}
       {% assign doc_title = page.seo.title %}
@@ -69,6 +67,7 @@
     {% endif %}
     <meta property="og:image:alt" content="{{ page.cover_alt | default: page.title | escape }}">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    {% if page.home %}{% include critical-home.html %}{% endif %}
     {% include head-custom.html %}
     {% include seo-jsonld.html %}
     {% include jsonld-faq.html %}
