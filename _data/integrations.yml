@@ -10,6 +10,7 @@
     Nuki Web.
   image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
   page: /mes-integrations/nuki-accesxa/
+  forum_ha: https://community.home-assistant.io/t/custom-integration-nuki-acces-xa-automatic-nuki-keypad-codes-for-your-home-and-rentals-hacs/1038619
   related:
   - title: "Test : Nuki Smart Lock Pro 5e génération"
     url: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
@@ -21,6 +22,7 @@
     de HACS.
   image: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/images/IMG_7808.png
   page: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html
+  forum_ha: https://community.home-assistant.io/t/custom-integration-freebox-homexa-freebox-server-home-alarm-and-player-in-home-assistant-hacs/1038366
   related:
   - title: Présentation du projet
     url: /sujets/101-presentation-du-projet-freebox-homexa/messages.html
@@ -49,6 +51,7 @@
   blurb: Recevez les alertes de la maison par SMS, gratuitement, avec l’option Free.
   image: /sujets/110-free-mobile-sms-xa-integration-home-assistant/images/banner-freesmsxa.png
   page: /sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html
+  forum_ha: https://community.home-assistant.io/t/custom-integration-free-mobile-sms-xa-sms-notifications-via-free-mobile-hacs-france/1038368
   related:
   - title: Envoyer des SMS depuis le dashboard
     url: /sujets/353-envoyer-des-sms-depuis-le-dashboard-home-assistant-avec-lintegration-free-mobile/messages.html

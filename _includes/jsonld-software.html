@@ -8,6 +8,8 @@
   Rien n’est inventé : pas d’aggregateRating ni de review. Le bloc décrit
   l’entité (nom, version, dépôt, gratuité) ; il ne garantit aucun résultat
   enrichi. Version : champ version: de _data/integrations.yml.
+  sameAs : le dépôt GitHub, et la discussion sur le forum Home Assistant quand
+  le champ forum_ha: est renseigné dans _data/integrations.yml.
   Surcharges facultatives en front matter : software_name, software_description, software_version,
   software_category, software_os.
 {%- endcomment -%}
@@ -52,7 +54,7 @@
   "downloadUrl": {{ sw_repo_url | append: "/releases" | jsonify }},
   "installUrl": {{ sw_hacs | jsonify }},
   "codeRepository": {{ sw_repo_url | jsonify }},
-  "sameAs": [{{ sw_repo_url | jsonify }}],
+  "sameAs": [{{ sw_repo_url | jsonify }}{% if sw_item.forum_ha %}, {{ sw_item.forum_ha | jsonify }}{% endif %}],
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": 0, "priceCurrency": "EUR" },
   "author": {
