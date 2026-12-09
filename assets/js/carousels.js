@@ -64,11 +64,27 @@
       });
     }
 
+    // Une diapositive est « visible » si elle dépasse d’au moins quelques pixels dans la zone affichée
+    // (cartes en défilement : plusieurs cartes sont visibles en même temps et doivent rester cliquables).
+    function isVisible(s) {
+      var t = track.getBoundingClientRect();
+      if (!t.width) return true;
+      var r = s.getBoundingClientRect();
+      return r.right > t.left + 8 && r.left < t.right - 8;
+    }
+
     function sync() {
       var i = closestIndex(track);
       slides.forEach(function (s, n) {
-        if (n === i) s.removeAttribute("aria-hidden");
-        else s.setAttribute("aria-hidden", "true");
+        if (n === i || isVisible(s)) {
+          // diapositive active ou visible à l’écran : exposée et utilisable au clavier
+          s.removeAttribute("aria-hidden");
+          s.removeAttribute("inert");
+        } else {
+          // diapositive hors écran : masquée aux lecteurs d’écran et retirée de l’ordre de tabulation
+          s.setAttribute("aria-hidden", "true");
+          s.setAttribute("inert", "");
+        }
       });
       dots.forEach(function (d, n) {
         if (n === i) d.setAttribute("aria-current", "true");
@@ -147,6 +163,8 @@
         restartAuto();
       }
     });
+
+    window.addEventListener("resize", sync, { passive: true });
 
     document.addEventListener("visibilitychange", function () {
       if (document.hidden) stopAuto();
