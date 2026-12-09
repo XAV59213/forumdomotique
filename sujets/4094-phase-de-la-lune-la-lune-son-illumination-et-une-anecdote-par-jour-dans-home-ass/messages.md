@@ -9,6 +9,7 @@ depot: phase_lune
 pdf: /sujets/4094-phase-de-la-lune-la-lune-son-illumination-et-une-anecdote-par-jour-dans-home-ass/integration-phase_lune.pdf
 seo:
   title: "Phase de la Lune – intégration Home Assistant | XAV59213"
+  og_title_sync: true
 faq:
   - q: "Faut-il une API ou un compte en ligne ?"
     a: "Non. La phase de la lune, son illumination et le texte poétique sont calculés localement, sans API ni dépendance, et l’intégration n’utilise pas le réseau."

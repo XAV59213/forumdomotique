@@ -9,6 +9,7 @@ depot: maison3d
 pdf: /sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/integration-maison3d.pdf
 seo:
   title: "Maison 3D – votre maison au rythme de la météo | XAV59213"
+  og_title_sync: true
 short_title: "Maison 3D"
 faq:
   - q: "Dans quelle catégorie HACS faut-il installer Maison 3D ?"
