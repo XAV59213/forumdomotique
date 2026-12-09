@@ -158,7 +158,7 @@ Chaque mise à jour mensuelle de Home Assistant expliquée en français : nouvea
 
 {% include ha-cards.html items=ha_releases_2025 label="Versions Home Assistant de 2025" carousel=true %}
 
-<p class="ha-more"><a class="hero-btn" href="{{ '/actualite-home-assistant/' | relative_url }}">Toutes les versions de Home Assistant →</a></p>
+<p class="ha-more"><a class="hero-btn" href="{{ '/actualite-home-assistant/' | relative_url }}">Toutes les versions de Home Assistant {% include fleche-droite.html %}</a></p>
 
 ## Actualité HA développement
 
@@ -173,7 +173,7 @@ Les bêtas de Home Assistant suivies depuis le canal de développement : ce qui 
 
 {% include ha-dev-cards.html items=ha_dev_2025 label="Cycles bêta Home Assistant de 2025" carousel=true %}
 
-<p class="ha-more hd-more"><a class="hero-btn" href="{{ '/actualite-ha-dev/' | relative_url }}">Tous les cycles bêta →</a></p>
+<p class="ha-more hd-more"><a class="hero-btn" href="{{ '/actualite-ha-dev/' | relative_url }}">Tous les cycles bêta {% include fleche-droite.html %}</a></p>
 
 {% include prochains-tests.html lead="Les essais que je prépare en ce moment, avant leur publication." %}
 

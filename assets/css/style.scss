@@ -2944,3 +2944,13 @@ img.img-opt { height: auto; }
   align-items: center;
   min-height: 24px;
 }
+
+/* Flèche droite en SVG (remplace le caractère → de l’accueil) : taille du texte, alignée sur la ligne de base. */
+.fleche-svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  overflow: visible;
+}
+.fleche-wrap { white-space: nowrap; }
