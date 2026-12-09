@@ -7,10 +7,11 @@
 {% else %}
 <div class="feature-grid ha-grid">
 {% endif %}
+{% if include.carousel %}{% assign card_sizes = "(max-width: 412px) calc(100vw - 100px), 298px" %}{% else %}{% assign card_sizes = "(max-width: 540px) calc(100vw - 50px), 346px" %}{% endif %}
 {% for p in items %}
   <a class="feature-card ha-card" href="{{ p.url | relative_url }}"{% if include.carousel %} data-slide{% endif %}>
     {% assign card_alt = p.cover_alt | default: p.short_title | default: p.title %}
-    {% include card-img.html src=p.image alt=card_alt class="card-thumb" width=280 height=147 loading="lazy" kind="card" %}
+    {% include card-img.html src=p.image alt=card_alt class="card-thumb" width=280 height=147 loading="lazy" kind="card" sizes=card_sizes %}
     <div class="tag">Version {{ p.version }} · {{ p.month }}</div>
     <h3>{{ p.short_title | default: p.title }}</h3>
     <p>{{ p.excerpt_fr | default: p.description }}</p>

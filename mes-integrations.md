@@ -20,7 +20,7 @@ seo:
 {% for item in site.data.integrations %}
   <article class="feature-card">
     {% if item.image %}
-    {% if forloop.first %}{% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="eager" fetchpriority="high" kind="card" %}{% else %}{% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="lazy" kind="card" %}{% endif %}
+    {% if forloop.first %}{% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="eager" fetchpriority="high" kind="card" sizes="(max-width: 540px) calc(100vw - 50px), 346px" %}{% else %}{% include card-img.html src=item.image alt=item.name class="card-thumb" width=280 height=140 loading="lazy" kind="card" sizes="(max-width: 540px) calc(100vw - 50px), 346px" %}{% endif %}
     {% endif %}
     {% if item.nouveau %}<span class="card-nouveau">Nouveau</span>{% endif %}
     <div class="tag">{% if item.official %}HACS officiel{% else %}Dépôt HACS personnalisé{% endif %}{% if item.version %} · version {{ item.version }}{% endif %}</div>
@@ -30,7 +30,7 @@ seo:
     {% include telechargements-compteur.html repo=item.repo compact=true linked=true %}
     <p class="repo-actions">
       <a href="https://github.com/XAV59213/{{ item.repo }}">Dépôt GitHub</a>
-      <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=XAV59213&amp;repository={{ item.repo }}&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Ouvrir le dépôt {{ item.name }} dans HACS"></a>
+      <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=XAV59213&amp;repository={{ item.repo }}&amp;category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" width="248" height="28" alt="Ouvrir le dépôt {{ item.name }} dans HACS"></a>
     </p>
     {% include github-star.html repo=item.repo compact=true %}
     {% if item.related %}

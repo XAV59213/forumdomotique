@@ -138,7 +138,7 @@
     <a class="feature-card{% if rp.section == 'creations' %} feature-card-az{% endif %}" href="{{ rp.url | relative_url }}">
       {%- if rp.image %}
       {%- assign card_alt = rp.cover_alt | default: rp.product | default: rtitle -%}
-      {% include card-img.html src=rp.image alt=card_alt class="card-thumb" width=280 height=140 loading="lazy" kind="card" %}
+      {% include card-img.html src=rp.image alt=card_alt class="card-thumb" width=280 height=140 loading="lazy" kind="card" sizes="(max-width: 540px) calc(100vw - 50px), 346px" %}
       {%- endif %}
       <div class="tag{% if rp.section == 'coin-bistrot' %} tag-bistrot{% endif %}{% if rp.section == 'creations' %} tag-az{% endif %}">{{ rub }}</div>
       <h3>{{ rtitle | escape }}</h3>
