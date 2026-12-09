@@ -16,7 +16,7 @@
     url: /contenus/tests/test-nuki-smart-lock-pro-5-installation-usages/article.html
 - name: Freebox Homexa
   repo: freebox_homexa
-  version: "28.8.112"
+  version: "28.8.113"
   official: true
   blurb: Toute votre Freebox dans Home Assistant, désormais dans la bibliothèque officielle
     de HACS.

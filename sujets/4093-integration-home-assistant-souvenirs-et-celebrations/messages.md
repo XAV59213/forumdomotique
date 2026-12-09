@@ -27,6 +27,9 @@ cas_usage:
     texte: "Un mémorial indique l’âge qu’aurait eu la personne et les années depuis le décès. Une option permet de recevoir une notification distincte à la date anniversaire du décès."
   - titre: "Préparer un départ à la retraite"
     texte: "Pour une retraite, des entités donnent la date estimée, les années travaillées et la médaille du travail correspondante."
+seo:
+  title: "Souvenirs et Célébrations : intégration Home Assistant | XAV59213"
+  og_title_sync: true
 ---
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/4093-%F0%9F%8E%82-int%C3%A9gration-home-assistant-souvenirs-et-c%C3%A9l%C3%A9brations/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/date_countdown">Dépôt HACS : Souvenirs et Célébrations</a></p>
 

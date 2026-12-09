@@ -25,6 +25,9 @@ cas_usage:
     texte: "Une automatisation à 8 h peut envoyer une notification avec le saint du jour, et la carte `custom:saintdujour-card` peut l’afficher sur un écran mural."
   - titre: "Anticiper la fête de demain"
     texte: "Le capteur « Saint de demain » permet un rappel la veille, par exemple un message ou un bouquet à prévoir."
+seo:
+  title: "Saints du Jour : intégration Home Assistant | XAV59213"
+  og_title_sync: true
 ---
 {% raw %}
 <p class="forum-cta"><a href="https://forumdomotique.com/forums/topic/193-%F0%9F%95%8A%EF%B8%8F-int%C3%A9gration-home-assistant-saints-du-jour-%F0%9F%87%AB%F0%9F%87%B7/">Lire et commenter sur Forum Domotique</a> · <a href="https://github.com/XAV59213/saintdujour">Dépôt HACS : Saints du Jour</a></p>
