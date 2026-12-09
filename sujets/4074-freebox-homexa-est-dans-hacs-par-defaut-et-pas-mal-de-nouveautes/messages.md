@@ -9,6 +9,7 @@ depot: freebox_homexa
 pdf: /sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/integration-freebox_homexa.pdf
 seo:
   title: "Freebox Homexa dans HACS par défaut – nouveautés | XAV59213"
+  og_title_sync: true
 faq:
   - q: "Faut-il ajouter un dépôt personnalisé dans HACS ?"
     a: "Non. Freebox Homexa est disponible dans la bibliothèque HACS : il suffit de chercher « Freebox Homexa », de la télécharger, de redémarrer Home Assistant puis d’ajouter l’intégration. Le dépôt personnalisé n’est plus nécessaire, et on peut le retirer sans perdre l’intégration."
