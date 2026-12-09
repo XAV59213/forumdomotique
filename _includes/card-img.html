@@ -1,6 +1,8 @@
 {%- comment -%}
   Vignette redimensionnée (WebP + JPEG) pour cartes et carrousels.
-  Paramètres : src, alt, class, width, height, loading, fetchpriority, kind (card|wide).
+  Paramètres : src, alt, class, width, height, loading, fetchpriority, kind (card|wide), sizes.
+  Si l’entrée de _data/vignettes_cartes.yml porte une liste srcset (card_srcset / wide_srcset),
+  le WebP est proposé en plusieurs largeurs ; le JPEG reste le repli.
 {%- endcomment -%}
 {%- assign ci_src = include.src | default: "" | strip -%}
 {%- assign ci_key = ci_src | remove_first: "/" -%}
@@ -14,16 +16,20 @@
   {%- if ci_kind == "wide" -%}
     {%- assign ci_webp = ci_v.wide_webp -%}
     {%- assign ci_jpg = ci_v.wide_jpg -%}
+    {%- assign ci_srcset = ci_v.wide_srcset | default: ci_webp -%}
+    {%- assign ci_sizes = include.sizes | default: "(max-width: 700px) 100vw, 800px" -%}
     {%- if ci_width == nil -%}{%- assign ci_width = ci_v.wide_w -%}{%- endif -%}
     {%- if ci_height == nil -%}{%- assign ci_height = ci_v.wide_h -%}{%- endif -%}
   {%- else -%}
     {%- assign ci_webp = ci_v.card_webp -%}
     {%- assign ci_jpg = ci_v.card_jpg -%}
+    {%- assign ci_srcset = ci_v.card_srcset | default: ci_webp -%}
+    {%- assign ci_sizes = include.sizes | default: "(max-width: 700px) 100vw, 400px" -%}
     {%- if ci_width == nil -%}{%- assign ci_width = ci_v.card_w | default: 800 -%}{%- endif -%}
     {%- if ci_height == nil -%}{%- assign ci_height = ci_v.card_h | default: 450 -%}{%- endif -%}
   {%- endif -%}
   <picture class="{{ ci_class }}-wrap">
-    <source type="image/webp" srcset="{{ ci_webp | relative_url }}">
+    <source type="image/webp" srcset="{% if ci_srcset == ci_webp %}{{ ci_webp | relative_url }}{% else %}{% assign ci_items = ci_srcset | split: ", " %}{% for ci_it in ci_items %}{% assign ci_pair = ci_it | split: " " %}{{ ci_pair[0] | relative_url }} {{ ci_pair[1] }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}"{% if ci_srcset != ci_webp %} sizes="{{ ci_sizes }}"{% endif %}>
     <img class="{{ ci_class }}" src="{{ ci_jpg | relative_url }}" alt="{{ include.alt | escape }}" width="{{ ci_width }}" height="{{ ci_height }}" loading="{{ ci_loading }}" decoding="async"{% if include.fetchpriority %} fetchpriority="{{ include.fetchpriority }}"{% endif %}>
   </picture>
 {%- else -%}
