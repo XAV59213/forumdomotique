@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-09T14:34:31+01:00",
-  "generated_fr": "9 décembre 2026 à 14:34",
-  "generated_date_fr": "9 décembre 2026",
+  "generated": "2026-12-10T04:04:18+01:00",
+  "generated_fr": "10 décembre 2026 à 04:04",
+  "generated_date_fr": "10 décembre 2026",
   "timezone": "Europe/Paris",
   "source": "téléchargements des releases GitHub",
   "owner": "XAV59213",
-  "total": 5597,
-  "total_label": "5 597",
+  "total": 5638,
+  "total_label": "5 638",
   "official_hacs": 8,
   "depots": {
     "nuki_accesxa": {
@@ -15,8 +15,8 @@
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
       "has_downloads": true,
-      "downloads": 38,
-      "label": "38",
+      "downloads": 41,
+      "label": "41",
       "release_count": 15,
       "asset_count": 15,
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
@@ -27,8 +27,8 @@
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 2544,
-      "label": "2 544",
+      "downloads": 2579,
+      "label": "2 579",
       "release_count": 153,
       "asset_count": 49,
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
@@ -51,8 +51,8 @@
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 904,
-      "label": "904",
+      "downloads": 906,
+      "label": "906",
       "release_count": 26,
       "asset_count": 9,
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
@@ -63,8 +63,8 @@
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
       "has_downloads": true,
-      "downloads": 284,
-      "label": "284",
+      "downloads": 285,
+      "label": "285",
       "release_count": 26,
       "asset_count": 10,
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
@@ -160,8 +160,8 @@
       "name": "Freebox Homexa",
       "page": "/sujets/4074-freebox-homexa-est-dans-hacs-par-defaut-et-pas-mal-de-nouveautes/messages.html",
       "official": true,
-      "downloads": 2544,
-      "label": "2 544",
+      "downloads": 2579,
+      "label": "2 579",
       "releases_url": "https://github.com/XAV59213/freebox_homexa/releases"
     },
     {
@@ -169,8 +169,8 @@
       "name": "Free Mobile SMS XA",
       "page": "/sujets/110-free-mobile-sms-xa-integration-home-assistant/messages.html",
       "official": true,
-      "downloads": 904,
-      "label": "904",
+      "downloads": 906,
+      "label": "906",
       "releases_url": "https://github.com/XAV59213/freesmsxa/releases"
     },
     {
@@ -196,8 +196,8 @@
       "name": "Jour Férié",
       "page": "/sujets/194-integration-ha-jour-ferie-capteur-de-jours-feries/messages.html",
       "official": true,
-      "downloads": 284,
-      "label": "284",
+      "downloads": 285,
+      "label": "285",
       "releases_url": "https://github.com/XAV59213/jourferier/releases"
     },
     {
@@ -232,8 +232,8 @@
       "name": "Nuki Accès XA",
       "page": "/mes-integrations/nuki-accesxa/",
       "official": false,
-      "downloads": 38,
-      "label": "38",
+      "downloads": 41,
+      "label": "41",
       "releases_url": "https://github.com/XAV59213/nuki_accesxa/releases"
     },
     {
