@@ -2,7 +2,7 @@
   date: 2026-12-07
   date_fr: "7 décembre 2026"
   fixes: 56
-  summary: "Première corrective de la 2026.12 : le retour des options d’inclinaison des volets template, un correctif MQTT important sur les abonnements, des entités Freebox signalées indisponibles quand le routeur ne peut pas être actualisé, et une série d’ajustements KNX, Shelly, IPP et iCloud. C’est la version stable la plus récente au 8 décembre 2026."
+  summary: "Première corrective de la 2026.12 : le retour des options d’inclinaison des volets template, un correctif MQTT important sur les abonnements, des entités Freebox signalées indisponibles quand le routeur ne peut pas être actualisé, et une série d’ajustements KNX, Shelly, IPP et iCloud."
   notable:
     - i: "MQTT"
       t: "Home Assistant ne perd plus tous ses abonnements après une situation de concurrence lors d’un désabonnement à un sujet générique (wildcard)."
@@ -20,3 +20,22 @@
       t: "Échecs TLS expliqués à la configuration et repli sur d’anciennes suites de chiffrement pour les imprimantes IPPS ; nom d’archive apps_local accepté pour le dossier des add-ons locaux ; capteur de contact Matter promu entité principale ; échelle de température des appareils UniFi corrigée."
     - i: "iCloud, SwitchBot Cloud, Alexa Devices, Music Assistant, Motionblinds"
       t: "Sessions rejetées pendant la configuration récupérées ; télécommandes manquantes de retour ; éléments de liste ajoutés à la voix qui n’apparaissent plus en dernier ; lecture sur le lecteur choisi même s’il fait partie d’un groupe ; plus d’erreur RuntimeError à la fermeture."
+- v: "2026.12.2"
+  date: 2026-12-10
+  date_fr: "10 décembre 2026"
+  fixes: 31
+  summary: "Corrective de sécurité critique, publiée en urgence : Home Assistant remplace la bibliothèque JSON orjson, touchée par des failles critiques révélées par Trail of Bits, par meteorjson, sa version corrigée. Elle apporte aussi plusieurs correctifs MQTT, Google Assistant et Home Assistant Link. Les notes officielles demandent de passer en 2026.12.2 ou plus récent dès que possible."
+  security:
+    - "orjson remplacé par meteorjson, un fork maintenu par Trail of Bits qui contient les correctifs des failles critiques divulguées dans orjson (PR #197772)."
+    - "laundrify : la réauthentification enregistre désormais le nouveau jeton d’accès."
+  notable:
+    - i: "MQTT"
+      t: "La découverte d’un appareil ne saute plus de composants après une mise à jour mise en file d’attente ; l’appareil est conservé tant qu’il a des entités désactivées ; une entité désactivée puis supprimée n’est plus suivie."
+    - i: "Google Assistant"
+      t: "L’envoi d’une notification n’annule plus une synchronisation Google en attente ; l’attribut obsolète des chauffe-eau n’est plus utilisé."
+    - i: "Home Assistant Link (cloud)"
+      t: "Les appareils sont resynchronisés quand le signalement d’un état reçoit une erreur 404."
+    - i: "ESPHome"
+      t: "Un multiplicateur de volume vocal (volume_multiplier) à zéro est ramené par défaut à 1,0."
+    - i: "MELCloud Home, Minut Point, Fujitsu Infrared"
+      t: "MELCloud Home utilise sa propre session client ; champs de version des appareils Minut Point corrigés ; attribut climatique obsolète retiré de Fujitsu Infrared."
