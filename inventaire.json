@@ -2511,6 +2511,17 @@
       "folder": "sujets/4117-nuki-acces-xa-le-keypad-enfin-gere-par-home-assistant",
       "n_images": 0,
       "started_by_xavier": true
+    },
+    {
+      "topic_id": "4125",
+      "title": "Faille orjson : Home Assistant 2026.12.2 corrige la vulnérabilité, mettez à jour dès maintenant",
+      "category": "Home Assistant",
+      "n_posts": 1,
+      "first_date": "2026-12-11T06:31:00Z",
+      "url": "https://forumdomotique.com/forums/topic/4125-faille-orjson-home-assistant-2026122-corrige-la-vuln%C3%A9rabilit%C3%A9-mettez-%C3%A0-jour-d%C3%A8s-maintenant/",
+      "folder": "sujets/4125-faille-orjson-home-assistant-2026-12-2-corrige-la-vulnerabilite-mettez-a-jour-des-maintenant",
+      "n_images": 1,
+      "started_by_xavier": true
     }
   ],
   "cms": [
