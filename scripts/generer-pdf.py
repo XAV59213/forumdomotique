@@ -23,6 +23,8 @@ from dataclasses import dataclass, field
 from html import unescape
 from pathlib import Path
 
+from pdf_sans_ascii85 import optimize_pdf
+
 import markdown
 import yaml
 from bs4 import BeautifulSoup, Comment, NavigableString, Tag
@@ -1344,6 +1346,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             build_pdf(a)
             shrink_if_needed(a)
+            optimize_pdf(a.pdf_path)
         except Exception as exc:
             a.issues.append(f"échec de génération : {exc}")
             print(f"  ERREUR : {exc}")

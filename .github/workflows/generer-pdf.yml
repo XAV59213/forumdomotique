@@ -16,6 +16,7 @@ on:
       - "_data/integrations.yml"
       - "guides.md"
       - "scripts/generer-pdf.py"
+      - "scripts/pdf_sans_ascii85.py"
       - "scripts/requirements-pdf.txt"
       - ".github/workflows/generer-pdf.yml"
 
