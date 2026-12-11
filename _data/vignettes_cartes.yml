@@ -1162,3 +1162,15 @@
   wide_w: 1200
   wide_h: 630
   wide_srcset: "/mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa-640.webp 640w, /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa-960.webp 960w, /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.webp 1200w"
+
+"contenus/actualites/faille-orjson-home-assistant-2026-12-2-mise-a-jour-securite/images/couverture-faille-orjson-home-assistant-og.jpg":
+  card_webp: /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-card.webp
+  card_jpg: /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-card.jpg
+  wide_webp: /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-wide.webp
+  wide_jpg: /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-wide.jpg
+  card_w: 800
+  card_h: 450
+  card_srcset: "/assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-card-400.webp 400w, /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-card-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-card.webp 800w"
+  wide_w: 1200
+  wide_h: 630
+  wide_srcset: "/assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-wide-640.webp 640w, /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-wide-960.webp 960w, /assets/images/vignettes-cartes/contenus-actualites-faille-orjson-couverture-wide.webp 1200w"

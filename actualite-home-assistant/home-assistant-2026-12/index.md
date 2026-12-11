@@ -45,6 +45,10 @@ gallery:
 
 Il y a des versions qui ajoutent des fonctions, et d’autres qui changent la façon dont on touche sa maison du bout des doigts. La **2026.12**, sortie le **2 décembre 2026** et dernière version de l’année, est de la seconde espèce. Son titre officiel, « *Under cover* », annonce la couleur : le **dialogue des volets est redessiné de zéro**, et l’on commande désormais un volet en **attrapant son dessin**. Frenck, qui en a fait sa nouveauté préférée, rappelle que l’ancien curseur à l’envers « n’a jamais eu beaucoup de sens pour une porte de garage ». Autour de ce morceau de choix : des **boutons qui comprennent le double appui et l’appui long**, quelle que soit leur marque, une **voix nouvelle génération** à essayer dans Labs, un **lecteur de caméra** enfin identique partout, des **batteries mesurées** dans le tableau Énergie, et **15 nouvelles intégrations**. Et, sans rien avoir à faire, vous verrez **Home Assistant Cloud devenir Home Assistant Link**.
 
+<div class="ha-callout" markdown="1">
+**Mise à jour de sécurité du 10 décembre 2026 :** si vous êtes en 2026.12.0 ou 2026.12.1, passez en **2026.12.2 ou plus récent**. Cette version corrige des failles critiques dans la bibliothèque orjson, et l’accès distant Home Assistant Link a été désactivé sur les versions 2026.12.1 et antérieures en attendant. [Lire l’article : faille orjson, ce qu’il faut faire]({{ '/contenus/actualites/faille-orjson-home-assistant-2026-12-2-mise-a-jour-securite/article.html' | relative_url }}).
+</div>
+
 <div class="ha-callout info" markdown="1">
 **En bref**
 - 🪟 **Volets** : un dialogue qui dessine votre volet et se commande en l’attrapant, des positions favorites, des volets ouverts affichés en bleu.
