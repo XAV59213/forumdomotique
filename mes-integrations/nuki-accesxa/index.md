@@ -5,7 +5,7 @@ description: "Nuki Accès XA : intégration HACS qui crée et supprime les codes
 image: /mes-integrations/nuki-accesxa/images/couverture-nuki-accesxa.jpg
 cover_alt: "Couverture : Nuki Accès XA, l’intégration HACS qui gère les accès de votre Nuki dans Home Assistant"
 date: 2026-12-06
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 github_repo: nuki_accesxa
 depot: nuki_accesxa
 permalink: /mes-integrations/nuki-accesxa/
@@ -30,6 +30,8 @@ faq:
     a: "Seulement si vous activez l’entité `lock` (ou le service `lock_action`) avec un jeton d’API qui a la portée `smartlock.action`. C’est désactivé par défaut : l’entité `lock` est facultative."
   - q: "Pourquoi un code créé n’apparaît-il pas tout de suite sur le Keypad ?"
     a: "L’API Nuki est asynchrone : un code créé devient visible environ 15 à 20 secondes plus tard. L’intégration attend et évite les doublons."
+  - q: "Comment installer les blueprints de Nuki Accès XA ?"
+    a: "HACS n’installe pas les blueprints. Le dépôt en fournit quinze, pour la maison principale, la location ou tous les logements : on les importe un par un avec les liens « Importer dans Home Assistant » de la section Les blueprints de cette page, puis on crée une automatisation à partir de chacun."
   - q: "L’intégration fonctionne-t-elle sans connexion Internet ?"
     a: "Non. Elle dépend de l’API Nuki Web (connectivité cloud) : il faut un compte Nuki Web et un jeton d’API."
 cas_usage:
@@ -145,7 +147,7 @@ Les séjours de voyageurs ne sont pas photographiés. Aucun code et aucun nom n�
 - **Cinq cartes Lovelace** avec éditeur visuel, enregistrées automatiquement : carte principale, calendrier, carte géographique, historique des passages et vue d’ensemble (avec une page Statut).
 - **Toutes les autorisations de la serrure en lecture seule** : comptes de l’application, codes Keypad, empreintes (rattachées à un code Keypad), télécommandes Fob, badges NFC. Rien n’est modifié sans que vous l’autorisiez dans les options.
 - **État de la serrure** : verrouillée ou non, porte, batterie, connexion, firmware, journal d’activité. L’entité `lock` est **facultative** et désactivée par défaut.
-- **14 blueprints** d’automatisation : batterie faible, message d’accueil, rappel de fin d’accès, tentatives Keypad refusées, nouvelle autorisation créée hors intégration, porte restée ouverte, télécommande utilisée, sonnerie de l’Opener, etc.
+- **15 blueprints** d’automatisation, présentés plus bas dans [Les blueprints de Nuki Accès XA](#les-blueprints-de-nuki-accès-xa) : batterie faible, message d’accueil, rappel de fin d’accès, tentatives Keypad refusées, nouvelle autorisation créée hors intégration, porte restée ouverte, télécommande utilisée, sonnerie de l’Opener, etc.
 - **Une interface en français et en anglais**, et un capteur « Résumé (Assist) » avec une phrase prête à être lue par la voix.
 
 <figure class="ha-figure">
@@ -218,11 +220,122 @@ automation:
 ```
 {% endraw %}
 
-Le dépôt propose aussi le blueprint **Message d’accueil**, qui fait la même chose sans écrire de YAML, et qui prévient l’agent d’entretien entre deux séjours. Les blueprints ne s’installent pas avec HACS : on les importe par leur adresse, depuis les boutons du [README](https://github.com/XAV59213/nuki_accesxa#blueprints).
+Le dépôt propose aussi le blueprint **Message d’accueil**, qui fait la même chose sans écrire de YAML, et qui prévient l’agent d’entretien entre deux séjours. Les blueprints ne s’installent pas avec HACS : on les importe par leur adresse, depuis les liens de la section [Les blueprints de Nuki Accès XA](#les-blueprints-de-nuki-accès-xa) ou les boutons du [README](https://github.com/XAV59213/nuki_accesxa#blueprints).
 
 <div class="ha-note">
 <p>🔒 Ce message contient le code du Keypad : choisis un service de notification qui arrive vraiment à la bonne personne. Dans Home Assistant, les états, les attributs, les événements et les journaux de l’intégration ne contiennent jamais un code ; seul un administrateur peut le lire, à la demande.</p>
 </div>
+
+## Les blueprints de Nuki Accès XA
+
+Un blueprint est un modèle d’automatisation prêt à l’emploi : on l’importe dans Home Assistant, on remplit quelques réglages, et l’automatisation est créée sans écrire une ligne de YAML. Nuki Accès XA en fournit **quinze**, rangés dans le dossier [`blueprints/automation/nuki_accesxa/`](https://github.com/XAV59213/nuki_accesxa/tree/main/blueprints/automation/nuki_accesxa) du dépôt.
+
+Comme le précise le README, **HACS n’installe pas les blueprints** : on les importe un par un avec les liens ci-dessous, qui ouvrent l’import directement dans ton Home Assistant. Ensuite, il suffit de créer une automatisation à partir du blueprint et de choisir l’action à exécuter (une notification, une lumière, une sirène…).
+
+Chaque blueprint indique à quel usage il s’adresse : **maison principale**, **location** ou **tous types**. Leurs noms, descriptions et réglages sont en français et en anglais, et chacun propose un réglage *Langue du message* (français par défaut). Ils demandent Home Assistant 2026.8.0 ou plus récent.
+
+<figure class="ha-figure">
+  <a href="images/blueprints-liste-home-assistant.jpg" aria-label="Agrandir l’image : Les quinze blueprints Nuki Accès XA importés dans Home Assistant, dans Paramètres → Automatisations et scènes → Blueprints.">
+  <picture>
+    <source type="image/webp" srcset="images/blueprints-liste-home-assistant.webp">
+    <img src="images/blueprints-liste-home-assistant.jpg" alt="Liste des blueprints dans Home Assistant, filtrée sur « Nuki » : les quinze blueprints Nuki Accès XA avec leur étiquette Maison principale, Tous types ou Location, leur type Automatisation, leur nom de fichier et le nombre d’automatisations en cours" width="1658" height="1072" style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  </picture>
+  </a>
+  <figcaption>Les quinze blueprints Nuki Accès XA importés dans Home Assistant, dans Paramètres → Automatisations et scènes → Blueprints. <span class="credit">Capture : installation de Xavier.</span> Touchez ou cliquez sur l’image pour l’ouvrir en taille réelle.</figcaption>
+</figure>
+
+### Pour une maison principale
+
+- **Retour des enfants** : prévient au retour d’un enfant (son code Keypad, son empreinte, son badge, son application ou, à défaut, sa présence) et alerte s’il n’est « pas encore rentré » après l’heure prévue. On peut le limiter à un seul enfant. *Utile pour :* savoir que les enfants sont bien rentrés, sans avoir à le demander.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fchild_return.yaml">Importer « Retour des enfants » dans Home Assistant</a>
+
+- **Arrivée ou départ d’un membre de la famille** : envoie une notification quand une personne de la famille arrive ou part, et quand plus personne n’est à la maison. *Utile pour :* suivre les allées et venues de la famille, et savoir quand la maison est vide.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Ffamily_presence.yaml">Importer « Arrivée ou départ d’un membre de la famille » dans Home Assistant</a>
+
+- **Verrouillage automatique à la sortie** : réagit quand la serrure a été verrouillée parce que toute la famille est partie, quand le verrouillage a échoué, quand la porte est restée ouverte ou quand une personne de passage est estimée à l’intérieur. Par défaut, il signale l’échec et la porte restée ouverte. *Utile pour :* être prévenu si la porte n’a pas pu être verrouillée au départ de tout le monde.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fauto_lock.yaml">Importer « Verrouillage automatique à la sortie » dans Home Assistant</a>
+
+- **Visite manquée ou passage hors créneau** : prévient quand une visite attendue (médecin, infirmier, ménage, gardien) n’a pas eu lieu pendant son créneau, ou quand un accès sert en dehors de son créneau. *Utile pour :* savoir qu’un intervenant n’est pas venu, ou qu’un accès a servi à une heure inhabituelle.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fhousehold_alert.yaml">Importer « Visite manquée ou passage hors créneau » dans Home Assistant</a>
+
+- **Rappel avant la fin d’un accès** : prévient quelques jours avant la date de fin d’un profil d’accès (3 jours à 9 h par défaut), pour le prolonger ou le laisser expirer. *Utile pour :* ne pas être surpris par un code qui cesse de fonctionner.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fprofile_expiry_reminder.yaml">Importer « Rappel avant la fin d’un accès » dans Home Assistant</a>
+
+- **Sécurité de nuit** : réagit au mode nuit : entrée pendant la nuit, porte ouverte ou verrouillage impossible au début de la nuit, porte restée ouverte trop longtemps. On choisit les situations à signaler et les actions : lumière, sirène, caméra ou message. *Utile pour :* réagir tout de suite à une entrée ou à une porte ouverte pendant la nuit.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fnight_security.yaml">Importer « Sécurité de nuit » dans Home Assistant</a>
+
+<figure class="ha-figure">
+  <a href="images/blueprint-child-return.jpg" aria-label="Agrandir l’image : Maison principale : les réglages du blueprint « Retour des enfants ».">
+  <picture>
+    <source type="image/webp" srcset="images/blueprint-child-return.webp">
+    <img src="images/blueprint-child-return.jpg" alt="Réglages du blueprint « Retour des enfants », pour une maison principale, dans Home Assistant : choix facultatif d’un seul enfant, événements à suivre (retour et retard, retour seulement ou retard seulement), actions à exécuter et langue du message" width="1658" height="1072" style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  </picture>
+  </a>
+  <figcaption>Maison principale : les réglages du blueprint « Retour des enfants ». <span class="credit">Capture : installation de Xavier.</span> Touchez ou cliquez sur l’image pour l’ouvrir en taille réelle.</figcaption>
+</figure>
+
+<figure class="ha-figure">
+  <a href="images/blueprint-automatisation-depuis-blueprint.jpg" aria-label="Agrandir l’image : Une automatisation créée à partir du blueprint « Arrivée ou départ d’un membre de la famille ».">
+  <picture>
+    <source type="image/webp" srcset="images/blueprint-automatisation-depuis-blueprint.webp">
+    <img src="images/blueprint-automatisation-depuis-blueprint.jpg" alt="Automatisation créée dans Home Assistant à partir du blueprint « Arrivée ou départ d’un membre de la famille » : blueprint utilisé, notification à envoyer (service flouté) et langue du message" width="1658" height="1072" style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  </picture>
+  </a>
+  <figcaption>Une automatisation créée à partir du blueprint « Arrivée ou départ d’un membre de la famille ». <span class="credit">Capture : installation de Xavier.</span> Touchez ou cliquez sur l’image pour l’ouvrir en taille réelle.</figcaption>
+</figure>
+
+### Pour une location
+
+- **Message d’accueil avec carte et liens** : prépare le message d’accueil du voyageur (code, adresse, liens Google Maps, Waze et Plans), à la création du code ou à l’arrivée, et le transmet à l’action d’envoi de ton choix. Une option prévient aussi l’agent d’entretien quand le code du ménage est programmé entre deux séjours. *Utile pour :* envoyer aux voyageurs un message complet, sans écrire de YAML.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fwelcome_message.yaml">Importer « Message d’accueil avec carte et liens » dans Home Assistant</a>
+
+- **Code ménage par séjour** : prévient quand le code ménage d’un séjour est créé, mis à jour, supprimé, ignoré ou régénéré. Le message ne contient jamais le code, seulement les dates de validité. Il faut d’abord activer l’option *Code ménage par séjour* de la location. *Utile pour :* suivre le code du ménage sans jamais le faire circuler dans une notification.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fcleaner_code.yaml">Importer « Code ménage par séjour » dans Home Assistant</a>
+
+<figure class="ha-figure">
+  <a href="images/blueprint-welcome-message-2.jpg" aria-label="Agrandir l’image : Location : les réglages du blueprint « Message d’accueil avec carte et liens ».">
+  <picture>
+    <source type="image/webp" srcset="images/blueprint-welcome-message-2.webp">
+    <img src="images/blueprint-welcome-message-2.jpg" alt="Réglages du blueprint « Message d’accueil avec carte et liens », pour une location, dans Home Assistant : identifiant du logement, moment d’envoi, début et fin du message, action d’envoi et langue du message" width="1658" height="1072" style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  </picture>
+  </a>
+  <figcaption>Location : les réglages du blueprint « Message d’accueil avec carte et liens ». <span class="credit">Capture : installation de Xavier.</span> Touchez ou cliquez sur l’image pour l’ouvrir en taille réelle.</figcaption>
+</figure>
+
+### Pour tous les logements
+
+- **Batterie faible (serrure et Keypad)** : prévient quand la batterie de la serrure ou du Keypad devient critique, puis rappelle tous les N jours (2 par défaut) tant que le problème dure. *Utile pour :* changer les piles avant que la serrure ne tombe en panne.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Flow_battery.yaml">Importer « Batterie faible (serrure et Keypad) » dans Home Assistant</a>
+
+- **Tentatives Keypad refusées** : alerte après un nombre de codes, d’empreintes ou de badges refusés dans un laps de temps (3 refus en 10 minutes par défaut). Le code saisi n’est jamais transmis. *Utile pour :* repérer une possible tentative d’intrusion.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Finvalid_code.yaml">Importer « Tentatives Keypad refusées » dans Home Assistant</a>
+
+- **Nouvelle autorisation hors intégration** : prévient quand un compte de l’application, un code Keypad, une télécommande ou un badge est créé en dehors de Nuki Accès XA, par exemple depuis l’application Nuki. *Utile pour :* savoir tout de suite qu’un accès a été ajouté sans passer par l’intégration.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Funmanaged_auth.yaml">Importer « Nouvelle autorisation hors intégration » dans Home Assistant</a>
+
+- **Porte restée ouverte** : prévient quand la porte reste ouverte plus longtemps que le délai réglé (5 minutes par défaut), avec des rappels. On peut se limiter aux alertes renforcées (mode nuit, tout le monde parti, mode vacances, location vide). *Utile pour :* ne pas laisser la porte ouverte sans le savoir.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fdoor_left_open.yaml">Importer « Porte restée ouverte » dans Home Assistant</a>
+
+- **Porte ouverte alors que verrouillée** : prévient quand le détecteur de porte signale une porte ouverte alors que la serrure est verrouillée, une seule fois tant que cet état dure. *Utile pour :* repérer un état inhabituel : porte forcée ou détecteur à recaler.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fdoor_locked_open.yaml">Importer « Porte ouverte alors que verrouillée » dans Home Assistant</a>
+
+- **Télécommande utilisée** : déclenche une scène, une arrivée ou une notification quand une télécommande Nuki Fob est utilisée. *Utile pour :* lancer une scène d’arrivée, par exemple, quand on ouvre avec la télécommande.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Ffob_used.yaml">Importer « Télécommande utilisée » dans Home Assistant</a>
+
+- **Sonnerie (Nuki Opener)** : réagit quand le Nuki Opener détecte une sonnerie à l’interphone : notification, carillon ou caméra. Deux options : seulement si la sonnerie est coupée, et proposer le bouton *Créer un code 2 h* sur la notification (maison principale). *Utile pour :* être prévenu d’une visite, même quand la sonnerie de l’interphone est coupée.<br>
+  <a class="bp-import" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FXAV59213%2Fnuki_accesxa%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fnuki_accesxa%2Fring.yaml">Importer « Sonnerie (Nuki Opener) » dans Home Assistant</a>
+
+<figure class="ha-figure">
+  <a href="images/blueprint-low-battery.jpg" aria-label="Agrandir l’image : Tous types : les réglages du blueprint « Batterie faible (serrure et Keypad) ».">
+  <picture>
+    <source type="image/webp" srcset="images/blueprint-low-battery.webp">
+    <img src="images/blueprint-low-battery.jpg" alt="Réglages du blueprint « Batterie faible (serrure et Keypad) », pour tous types de logement, dans Home Assistant : capteurs batterie critique, notification à envoyer, répétition en jours et langue du message" width="1658" height="1072" style="max-width:100%;height:auto" loading="lazy" decoding="async">
+  </picture>
+  </a>
+  <figcaption>Tous types : les réglages du blueprint « Batterie faible (serrure et Keypad) ». <span class="credit">Capture : installation de Xavier.</span> Touchez ou cliquez sur l’image pour l’ouvrir en taille réelle.</figcaption>
+</figure>
+
+Tous ces blueprints sont aussi présentés, avec leurs boutons d’import, dans la [section Blueprints du README](https://github.com/XAV59213/nuki_accesxa#blueprints).
 
 ## Confidentialité et sécurité
 
