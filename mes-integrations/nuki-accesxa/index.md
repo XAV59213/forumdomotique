@@ -234,6 +234,8 @@ Comme le précise le README, **HACS n’installe pas les blueprints** : on les i
 
 Chaque blueprint indique à quel usage il s’adresse : **maison principale**, **location** ou **tous types**. Leurs noms, descriptions et réglages sont en français et en anglais, et chacun propose un réglage *Langue du message* (français par défaut). Ils demandent Home Assistant 2026.8.0 ou plus récent.
 
+Les traductions sont les bienvenues : n’hésite pas à ouvrir une [issue](https://github.com/XAV59213/nuki_accesxa/issues/new) ou une [pull request](https://github.com/XAV59213/nuki_accesxa/pulls) sur le dépôt nuki_accesxa pour proposer une autre langue.
+
 <figure class="ha-figure">
   <a href="images/blueprints-liste-home-assistant.jpg" aria-label="Agrandir l’image : Les quinze blueprints Nuki Accès XA importés dans Home Assistant, dans Paramètres → Automatisations et scènes → Blueprints.">
   <picture>
